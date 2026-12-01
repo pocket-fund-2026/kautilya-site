@@ -651,7 +651,7 @@ export default function BlogWhatIsAPrivatePlacementMemorandum() {
             <li>17 CFR 230.501(a), <a href="https://www.law.cornell.edu/cfr/text/17/230.501" target="_blank" rel="noopener noreferrer">law.cornell.edu</a> (accessed 4 November 2026). Source of the accredited-investor thresholds. The SEC verification-effort point is from its 2013 adopting release 33-9415.</li>
           </ul>
           <h3>Labelled inference, not data</h3>
-          <p>This piece describes the general structure and purpose of a private placement memorandum, and the exemption logic behind private offerings, as commonly practiced across jurisdictions, not as figures from a specific published dataset. Not legal or investment advice, and not a substitute for a securities attorney reviewing any specific offering — exemption categories, disclosure thresholds, and filing requirements vary by jurisdiction.</p>
+          <p>Kautilya&apos;s account of how a private placement memorandum is structured, and why private offerings are exempt from registration, is an inference from common practice across jurisdictions, not a figure from a published dataset. The US numbers in this guide are sourced: the Rule 506(b) limit of 35 non-accredited investors and the 15-day Form D deadline come from the U.S. Securities and Exchange Commission, and the $1,000,000 net worth test comes from 17 CFR 230.501(a), all listed above (accessed 17 October to 4 November 2026). This is not legal or investment advice, and not a substitute for a securities attorney reviewing a specific offering: exemption categories, disclosure thresholds and filing requirements vary by jurisdiction.</p>
         </div>
 
         {/* CTA */}

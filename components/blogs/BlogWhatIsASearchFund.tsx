@@ -543,7 +543,7 @@ export default function BlogWhatIsASearchFund() {
           <h3>Kautilya&apos;s own calculations, not disclosed figures</h3>
           <p>Every rupee conversion on this page, at ~₹96.6/$1 (July 2026). Engagement values in the outside-the-US section are from kautilya-pe.com&apos;s portfolio.</p>
           <h3>Labelled inference, not data</h3>
-          <p>The three consequences listed in &ldquo;What This Looks Like Outside the US&rdquo; are Kautilya&apos;s structural reasoning. No India-specific search fund dataset exists, and none is claimed.</p>
+          <p>Kautilya&apos;s three consequences for search funds outside the US, listed in &ldquo;What This Looks Like Outside the US&rdquo;, are an inference from how the model is structured, not a published finding. No India-specific search fund dataset exists, and none is claimed. The sourced search fund data cited above has a different scope: the Stanford Graduate School of Business 2026 Search Fund Study covers funds formed in the US and Canada since 1984, and the median 20-month time to acquisition comes from Pacific Lake Partners, citing 2024 Stanford data.</p>
           <h3>Open items</h3>
           <ul>
             <li>Headline return figures from the Stanford 2026 Search Fund Study were not retrieved in this pass and are therefore not quoted. Returns are discussed here only through the verified vesting hurdles.</li>

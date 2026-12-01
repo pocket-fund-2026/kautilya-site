@@ -636,8 +636,8 @@ a.deal-card { cursor: pointer; }
   overflow: hidden;
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  line-clamp: 4;
-  -webkit-line-clamp: 4;
+  line-clamp: 7;
+  -webkit-line-clamp: 7;
 }
 
 .stories-timeline-cta {
@@ -2026,6 +2026,11 @@ a.deal-card { cursor: pointer; }
   .stories-timeline-card {
     width: 260px;
     min-height: 420px;   /* = CARD_HEIGHT in StoriesTimeline.tsx */
+  }
+
+  /* narrower cards wrap the excerpt to 6 lines; a shorter image keeps them inside CARD_HEIGHT */
+  .stories-timeline-visual {
+    height: 108px;
   }
 
   .stories-timeline-card-shell,

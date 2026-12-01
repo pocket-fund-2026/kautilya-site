@@ -929,7 +929,12 @@ export default function ApproachContent() {
           <div className="section-eyebrow">What We Do</div>
           <h2 className="services-headline">Four ways to work with us.</h2>
           <p className="services-sub">
-            Some clients come before they have found a deal. Some come mid-process when something
+            Kautilya, a buy-side M&amp;A advisory firm, offers four services: Fractional M&amp;A, which
+            runs an acquisition from mandate to close; Fractional CFO, which rebuilds the books and
+            forecasting of a business after it is bought; Forensic Due Diligence, which traces a
+            seller&apos;s numbers back to source before the buyer signs; and Buyer Presence, which
+            builds the buyer&apos;s website, acquisition messaging and LinkedIn page. To date Kautilya
+            has closed 8 deals for buyers and contacted 10,000+ founders. Some clients come before they have found a deal. Some come mid-process when something
             does not feel right. Some come after close, needing someone who understands the
             business they just bought to help them run it.
           </p>

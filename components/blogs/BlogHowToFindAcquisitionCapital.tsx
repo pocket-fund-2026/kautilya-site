@@ -556,7 +556,7 @@ export default function BlogHowToFindAcquisitionCapital() {
             <li>US Small Business Administration, 7(a) lending programme overview &mdash; reference for the SBA acquisition-lending structure described.</li>
           </ul>
           <h3>Labelled inference, not data</h3>
-          <p>The characterisation of local relationship capital, the absence of an SBA equivalent in most non-US markets, and the recommended minimum of twelve seller conversations are structural reasoning and field experience, not a published dataset. Not investment advice.</p>
+          <p>Three points in Kautilya&apos;s guide to acquisition capital are structural reasoning and field experience, not a published dataset: the characterisation of local relationship capital, the absence of an SBA equivalent in most non-US markets, and the recommended minimum of twelve seller conversations. The international search fund figures are different: the 2024 data point of 681 qualifying funds, a 35.1% aggregate pre-tax IRR and 4.5x return on invested capital is referenced to Stanford Graduate School of Business search fund studies, listed above. Not investment advice.</p>
         </div>
 
         {/* CTA */}

@@ -43,7 +43,7 @@ const phases: Phase[] = [
     tag: 'EDITION ZERO',
     title: 'Where it all started: a Sunday newsletter about buying small businesses.',
     excerpt:
-      'This Is Bizness launched as a weekly breakdown of five small businesses.',
+      'This Is Bizness launched in May 2023 as Dev Shah’s Sunday newsletter, breaking down five small businesses a week, mostly $5K to $10K listings from Acquire.com and Microns.io.',
     position: 'top',
     accent: '#c6e8f2',
     surface: 'linear-gradient(172deg, #0b485d 0%, #0b485d 52%, #0b485d 100%)',
@@ -56,7 +56,7 @@ const phases: Phase[] = [
     tag: 'FIRST ACQUISITION',
     title: 'Sourcely: an AI student tool acquired for $4K with $500 MRR.',
     excerpt:
-      'Dev and his partner Elman acquired Sourcely, an AI-powered source-finding tool for students, at an 8x MRR multiple — and grew it to $4.5K MRR in five months.',
+      'Dev Shah and Elman Mansimov bought Sourcely, an AI source-finding tool for students, in May 2023 for $4,000, an 8x MRR multiple, and grew it from $500 to $4.5K MRR in five months.',
     position: 'bottom',
     accent: '#c6e8f2',
     surface: 'linear-gradient(172deg, #0b485d 0%, #0b485d 52%, #0b485d 100%)',
@@ -69,7 +69,7 @@ const phases: Phase[] = [
     tag: 'THE POCKET FUND',
     title: 'A student-led fund buying businesses for under $5,000.',
     excerpt:
-      'Pocket Fund launched as a student initiative focused on acquisition entrepreneurship: buying, operating, and selling small online businesses.',
+      'Pocket Fund began in October 2023 as a student-led $5,000 search fund: buy an online business for under $5,000, run it for 12 to 18 months, then sell at a targeted 5x valuation.',
     position: 'top',
     accent: '#c6e8f2',
     surface: 'linear-gradient(172deg, #0b485d 0%, #0b485d 52%, #0b485d 100%)',
@@ -83,7 +83,7 @@ const phases: Phase[] = [
     tag: '2023 REVIEW',
     title: 'From a broken ankle to $150K: a year that changed everything.',
     excerpt:
-      'Sourcely grew to a $150K+ valuation in 5 months. A VC internship in SF. And a decision to go all in on building — even if it meant leaving college.',
+      'Dev Shah’s 2023 review: Sourcely grew to a $150K+ valuation in five months, a VC internship in San Francisco followed, and he chose to skip the next college semester to build.',
     position: 'bottom',
     accent: '#c6e8f2',
     surface: 'linear-gradient(172deg, #0b485d 0%, #0b485d 52%, #0b485d 100%)',
@@ -96,7 +96,7 @@ const phases: Phase[] = [
     tag: 'COLLEGE STARTUPS',
     title: 'Why college is the best launchpad for your first business.',
     excerpt:
-      'Reduced startup costs, AI tools, and a generation-wide shift toward entrepreneurship make college the best time to build.',
+      'A February 2024 case for starting up in college, citing 5.5 million new US business applications filed in 2023, cheaper no-code tools and AI that raises what one person can do.',
     position: 'top',
     accent: '#c6e8f2',
     surface: 'linear-gradient(172deg, #0b485d 0%, #0b485d 52%, #0b485d 100%)',
@@ -109,7 +109,7 @@ const phases: Phase[] = [
     tag: 'POCKET DEALS',
     title: 'Breaking down a $15K micro-SaaS supporting children with autism.',
     excerpt:
-      'A micro-SaaS offering visual schedules and step-by-step guidance for children with autism, at a $15K asking price.',
+      'Pocket Deals #1, from May 2024, covers an iOS micro-SaaS for children with autism: $6,000 revenue and profit over 12 months, offered at $15,000, or 2.5x revenue.',
     position: 'bottom',
     accent: '#c6e8f2',
     surface: 'linear-gradient(172deg, #0b485d 0%, #0b485d 52%, #0b485d 100%)',
@@ -122,7 +122,7 @@ const phases: Phase[] = [
     tag: 'DEAL SOURCING',
     title: 'Five filters for spotting real opportunities in a sea of listings.',
     excerpt:
-      'After acquiring six micro-startups, five practical strategies emerged for filtering quality deals from marketplace noise.',
+      'Written in June 2024 after six micro-startup acquisitions: about 90 to 95% of marketplace listings are stale or weak, and each closed deal took reviewing at least 100 to 200 businesses.',
     position: 'top',
     accent: '#c6e8f2',
     surface: 'linear-gradient(172deg, #0b485d 0%, #0b485d 52%, #0b485d 100%)',
@@ -136,7 +136,7 @@ const phases: Phase[] = [
     tag: 'HIDDEN VALUE',
     title: 'The best acquisitions are the ones nobody else sees coming.',
     excerpt:
-      'An under-monetized newsletter becomes a case study in how strategic improvements can dramatically increase business value.',
+      'A January 2025 case study: a friend bought a newsletter with 5,000 monthly readers and no revenue, added sponsorships and a product, and took it to $2,500 a month.',
     position: 'bottom',
     accent: '#c6e8f2',
     surface: 'linear-gradient(172deg, #0b485d 0%, #0b485d 52%, #0b485d 100%)',
@@ -149,7 +149,7 @@ const phases: Phase[] = [
     tag: 'SEARCH FUNDS',
     title: 'How a Stanford model from the 1980s became a new asset class.',
     excerpt:
-      'From Stanford MBA experiment to distinct asset class: the search fund model and its evolution across institutional and self-funded approaches.',
+      'The search fund model began at Stanford GSB in the early 1980s, and Jim Southern raised a fund in 1984. This November 2025 piece traces core, self-funded and hybrid searches.',
     position: 'top',
     accent: '#c6e8f2',
     surface: 'linear-gradient(172deg, #0b485d 0%, #0b485d 52%, #0b485d 100%)',
@@ -163,7 +163,7 @@ const phases: Phase[] = [
     tag: 'DEAL CLOSING',
     title: 'Five deals. Six months. $200K closed. Here is what we learned.',
     excerpt:
-      'The team shifted from buying businesses to advising entrepreneurs on acquisitions, closing five deals totaling $200K.',
+      'Five advisory deals closed in six months, totalling about $200K: Runify ($110K), Dino Games ($39K), Note Companion ($30K), SmartPrompt ($12K) and a finance newsletter ($8K).',
     position: 'bottom',
     accent: '#c6e8f2',
     surface: 'linear-gradient(172deg, #0b485d 0%, #0b485d 52%, #0b485d 100%)',
@@ -361,9 +361,11 @@ export default function StoriesTimeline() {
           </h1>
           <div className="stories-timeline-header-row">
             <p className="stories-timeline-intro section-body">
-              What started as a weekly breakdown of five small businesses became a community,
-              then a fund, then a firm. Every edition, every deal sourced, every lesson learned
-              in public &mdash; documented from day one.
+              Kautilya Stories is the public deal journal of Kautilya, a buy-side acquisition
+              advisory firm. It starts in May 2023, when Dev Shah launched This Is Bizness, a weekly
+              breakdown of five small businesses. The newsletter became a community, then Pocket
+              Fund, a student-led fund, then a firm that reported five advisory deals worth $200K
+              in February 2026. Every edition, deal and lesson is documented in public.
             </p>
             <div className="stories-timeline-hint" aria-hidden="true">
               <span>Drag or swipe to explore</span>
