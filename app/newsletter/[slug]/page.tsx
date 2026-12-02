@@ -19,6 +19,7 @@ import NewsletterScarcityPremiumWhyOneKolkataMallWasWorth3250Crore from '@/compo
 import NewsletterJswEnergyKskMahanadiAcquisitionCreditorsKept26Percent from '@/components/newsletters/NewsletterJswEnergyKskMahanadiAcquisitionCreditorsKept26Percent';
 import NewsletterDisciplinedIntoASaleWhyA1GrowthYearMadePeoplestrongBuyable from '@/components/newsletters/NewsletterDisciplinedIntoASaleWhyA1GrowthYearMadePeoplestrongBuyable';
 import NewsletterWhereTheMoneyActuallyGoesWhy2100CroreIsMostlyNotAPayout from '@/components/newsletters/NewsletterWhereTheMoneyActuallyGoesWhy2100CroreIsMostlyNotAPayout';
+import NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell155Crore from '@/components/newsletters/NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell155Crore';
 
 const BASE = 'https://www.kautilya-pe.com';
 
@@ -41,6 +42,7 @@ const NEWSLETTER_COMPONENTS: Record<NewsletterSlug, React.ComponentType> = {
   'jsw-energy-ksk-mahanadi-acquisition-creditors-kept-26-percent': NewsletterJswEnergyKskMahanadiAcquisitionCreditorsKept26Percent,
   'disciplined-into-a-sale-why-a-1-growth-year-made-peoplestrong-buyable': NewsletterDisciplinedIntoASaleWhyA1GrowthYearMadePeoplestrongBuyable,
   'where-the-money-actually-goes-why-2100-crore-is-mostly-not-a-payout': NewsletterWhereTheMoneyActuallyGoesWhy2100CroreIsMostlyNotAPayout,
+  'the-tiny-deal-the-market-disliked-why-itcs-stock-fell-155-crore': NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell155Crore,
 };
 
 type Props = {

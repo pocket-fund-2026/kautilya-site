@@ -17,6 +17,7 @@ export const NEWSLETTER_SLUGS = [
   'jsw-energy-ksk-mahanadi-acquisition-creditors-kept-26-percent',
   'disciplined-into-a-sale-why-a-1-growth-year-made-peoplestrong-buyable',
   'where-the-money-actually-goes-why-2100-crore-is-mostly-not-a-payout',
+  'the-tiny-deal-the-market-disliked-why-itcs-stock-fell-155-crore',
 ] as const;
 
 export type NewsletterSlug = (typeof NEWSLETTER_SLUGS)[number];
@@ -1331,6 +1332,51 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
       { name: 'Nido Home Finance' },
       { name: 'Edelweiss Financial Services' },
       { name: 'Salisbury Investments' },
+    ],
+  },
+  'the-tiny-deal-the-market-disliked-why-itcs-stock-fell-155-crore': {
+    title: 'Why ITC Hotels\' Stock Fell 5% on a ₹ 155 Crore Hotel Deal | Kautilya',
+    description: 'Why did ITC Hotels\' stock fall about 5% on a ₹ 155 crore deal? It bought the Welcomhotel Ahmedabad it already ran. The market judged capital use, not size.',
+    author: 'Kautilya PE',
+    datePublished: '2026-12-02',
+    dealDate: '2026-07-16',
+    category: 'Deal Teardowns',
+    readTime: '6 min',
+    wordCount: 3943,
+    keywords: [
+      'ITC Hotels GHK acquisition',
+      'Welcomhotel Ahmedabad',
+      'ITC Hotels share price fall',
+      'managed to owned hotel conversion',
+      'hotel cost per key India',
+      'Indian hotel acquisitions 2026',
+      'ITC Hotels capital allocation',
+      'primary and secondary share purchase',
+      'cash-free debt-free acquisition',
+      'EPS-accretive acquisition',
+      'Ahmedabad hotel market',
+    ],
+    faqs: [
+      {
+        q: 'How much did ITC Hotels pay for Welcomhotel Ahmedabad?',
+        a: 'ITC Hotels bought 100% of GHK Hospitality & Infrastructures, the owner of the 130-key Welcomhotel Ahmedabad, for ₹ 155 crore (about $16.1M) on a cash-free, debt-free basis. That is about ₹ 1.19 crore per key.',
+      },
+      {
+        q: 'Why did ITC Hotels\' stock fall after the deal?',
+        a: 'The stock fell about 5% on the July signing and about 3% on the September completion. The newsletter reads this as a verdict on capital allocation rather than on the hotel: no RevPAR, occupancy or return metrics were disclosed, owning is riskier than managing for a fee, and investors questioned whether buying single owned hotels is the best use of a newly listed company\'s cash.',
+      },
+      {
+        q: 'What is the difference between a managed hotel and an owned hotel?',
+        a: 'Under a management contract, an operator runs the hotel for the owner and takes a fee, usually a percentage of revenue, without owning the building or bearing its ups and downs. An owner keeps the hotel\'s whole profit and any rise in the property\'s value, and carries the risk that goes with them.',
+      },
+      {
+        q: 'What does cash-free, debt-free mean in this deal?',
+        a: 'The ₹ 155 crore was set on a cash-free, debt-free basis, so the price values the hotel operations and property themselves, with the target\'s cash and borrowings stripped out and settled separately.',
+      },
+      {
+        q: 'Is the ITC–GHK deal EPS-accretive?',
+        a: 'ITC says the deal is earnings-accretive in its first full year. That means it is expected to add to earnings per share, but it does not disclose the return on capital, the yield or the payback period, and no RevPAR or occupancy figures were published.',
+      },
     ],
   },
 };
