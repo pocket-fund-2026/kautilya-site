@@ -466,6 +466,8 @@ export default function BlogSearchFundVsSelfFundedSearchVsIndependentSponsor() {
 </ul>
 </div>
 
+        <p className="related-reading">Related reading: how a buyer is advised, in our guide to <Link href="/blog/buy-side-m-a-advisory-what-it-is-and-how-it-works">buy-side M&amp;A advisory</Link>, and the cash-light route in <Link href="/blog/how-to-buy-a-business-with-no-money-down">buying a business with no money down</Link>.</p>
+
         <div className="story-coda">
 <p className="coda-text">Ready to work out which route fits your savings, your risk appetite and the business you want to run? Start the conversation with the Kautilya team.</p>
           <Link href="/engage" className="coda-link">Begin the Conversation</Link>

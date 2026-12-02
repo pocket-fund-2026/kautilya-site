@@ -482,6 +482,8 @@ export default function NewsletterCVCAavasFinanciers() {
         </div>
 
         {/* CTA */}
+        <p className="related-reading">Related reading: <Link href="/newsletter/jsw-energy-ksk-mahanadi-acquisition-creditors-kept-26-percent">how creditors kept 26% in JSW Energy&apos;s KSK Mahanadi deal</Link>, and how smaller buyers fund deals in <Link href="/blog/how-to-buy-a-business-with-no-money-down">buying a business with no money down</Link>.</p>
+
         <div className="story-coda">
           <p className="coda-text">
             Every Kautilya Teardown tags buyer, target, structure, and score the same way, so you

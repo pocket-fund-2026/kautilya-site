@@ -364,13 +364,13 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
   },
   'what-is-sell-side-ma-advisory': {
     title: 'Sell-Side M&A Advisory: How It Works, and How Buyers Should Deal With It',
-    seoTitle: "Sell-Side Advisory: Process, Fees and a Buyer's Playbook",
+    seoTitle: "Sell-Side Advisory in India: Process, Fees and a Buyer's Playbook",
     subtitle: 'How sell-side advisors run a company sale, what they charge, and what a buyer should do at each stage',
     description:
       'How a sell-side M&A advisor runs a company sale, what they charge, and how a buyer should handle the teaser, CIM, IOI, LOI and auction at each stage.',
     author: 'Dev Shah',
     datePublished: '2026-09-16',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-02',
     category: 'Seller Guides',
     readTime: '11 min',
     wordCount: 3250,
@@ -382,6 +382,7 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
       'M&A advisor vs business broker',
       // Explainer / beginner intent
       'what is sell-side advisory',
+      'sell side advisory in India',
       'sell-side advisory explained',
       'how does selling a business with an advisor work',
       'sell side vs buy side advisory',
@@ -406,6 +407,10 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
       'how long does selling a business take with an advisor',
     ],
     faqs: [
+      {
+        q: 'What is sell-side advisory in India?',
+        a: 'It is an M&A advisor representing the owner of an Indian company in a sale: valuation, marketing materials, confidential buyer outreach, negotiation and closing. The process matches the global one, but listed targets, very large deals, foreign buyers and schemes of arrangement bring SEBI, CCI, FEMA and NCLT rules into the timeline. Most unlisted private sales fall below those triggers.',
+      },
       {
         q: 'Does the sell-side advisor work for the buyer?',
         a: "No. The sell-side advisor is hired and paid by the seller, and the success fee usually rises with the sale price. Treat their numbers as the seller's case, and check every important figure against the underlying statements yourself.",
@@ -646,7 +651,7 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
     description: 'Do you need buy-side M&A advisory? A neutral guide to what advisors do, the 7-step process, how retainers and success fees work, and when to skip one.',
     author: 'Dev Shah',
     datePublished: '2026-10-12',
-    dateModified: '2026-11-11',
+    dateModified: '2026-12-02',
     category: 'M&A Advisory',
     readTime: '10 min',
     wordCount: 2322,

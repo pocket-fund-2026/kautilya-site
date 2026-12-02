@@ -262,13 +262,13 @@ export default function BlogBuySideMAAdvisoryWhatItIsAndHowItWorks() {
         </div>
         <h1>Do You Need Buy-Side M&amp;A Advisory? What It Does, the 7 Steps and the Fees</h1>
         <div className="subtitle">A Plain-Language Guide for Business Buyers</div>
-        <p className="blog-author-byline">By <a href="/team">Dev Shah</a>&nbsp;&nbsp;·&nbsp;&nbsp;12 October 2026&nbsp;&nbsp;·&nbsp;&nbsp;Updated 11 November 2026</p>
+        <p className="blog-author-byline">By <a href="/team">Dev Shah</a>&nbsp;&nbsp;·&nbsp;&nbsp;12 October 2026&nbsp;&nbsp;·&nbsp;&nbsp;Updated 2 December 2026</p>
         <div className="hero-line" />
       </div>
 
       <article className="story-body">
 
-<p>Buy-side M&amp;A advisory is a service that helps a company, investor, or individual buy a business. The advisor represents the buyer. They help decide what to acquire, find and screen targets, value them, negotiate the terms, and coordinate the work needed to close.</p>
+<p>Buy side M&amp;A advisory (also written buy-side advisory) is a service that helps a company, investor, or individual buy a business, in India or anywhere else. The advisor represents the buyer. They help decide what to acquire, find and screen targets, value them, negotiate the terms, and coordinate the work needed to close.</p>
 
 <div className="key-takeaways">
 <div className="phase-label">Key Takeaways</div>

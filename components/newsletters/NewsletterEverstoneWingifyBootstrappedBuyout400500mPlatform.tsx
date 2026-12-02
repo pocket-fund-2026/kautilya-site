@@ -400,6 +400,8 @@ export default function NewsletterEverstoneWingifyBootstrappedBuyout400500mPlatf
 <p>The India Deal Sheet is published every Wednesday and Saturday, and past teardowns are collected in the <Link href="/newsletter">Kautilya Newsletter</Link>. Analysis is for informational purposes. Not investment advice.</p>
 </div>
 
+        <p className="related-reading">Related reading: how a buyer is advised, in our guide to <Link href="/blog/buy-side-m-a-advisory-what-it-is-and-how-it-works">buy-side M&amp;A advisory</Link>; how deals get funded, in <Link href="/blog/how-to-buy-a-business-with-no-money-down">buying a business with no money down</Link>; and <Link href="/newsletter/jsw-energy-ksk-mahanadi-acquisition-creditors-kept-26-percent">how creditors kept 26% in JSW Energy&apos;s KSK Mahanadi deal</Link>.</p>
+
         <div className="story-coda">
 <p className="coda-text">Ready to start a conversation? 20 minutes. One call. No commitment.</p>
           <Link href="/newsletter" className="coda-link">Read More Teardowns</Link>

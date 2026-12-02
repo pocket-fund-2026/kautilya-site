@@ -238,7 +238,7 @@ export default function BlogWhatIsSellSideMAAdvisory() {
         <div className="subtitle">
           How sell-side advisors run a company sale, what they charge, and what a buyer should do at each stage
         </div>
-        <p className="blog-author-byline">By <a href="/team">Dev Shah</a>&nbsp;&nbsp;·&nbsp;&nbsp;16 September 2026&nbsp;&nbsp;·&nbsp;&nbsp;Updated 23 November 2026</p>
+        <p className="blog-author-byline">By <a href="/team">Dev Shah</a>&nbsp;&nbsp;·&nbsp;&nbsp;16 September 2026&nbsp;&nbsp;·&nbsp;&nbsp;Updated 2 December 2026</p>
         <div className="hero-line" />
       </div>
 
@@ -627,6 +627,31 @@ export default function BlogWhatIsSellSideMAAdvisory() {
           vary by advisor and by deal.
         </p>
 
+        <h2>Sell-Side Advisory in India: What Changes</h2>
+        <p>
+          Sell-side advisory in India means hiring an M&amp;A advisor to run the sale of an Indian company: valuing it, preparing
+          the teaser and CIM, approaching buyers confidentially, and managing the deal to closing. The process is the same as
+          anywhere else. What differs is the law around the buyer, which sets how much of the work is regulatory and how much is
+          commercial.
+        </p>
+        <div className="deal-table-wrap">
+          <table className="deal-table">
+            <thead><tr><th>If you are selling&hellip;</th><th>What applies in India</th></tr></thead>
+            <tbody>
+              <tr><td>A listed company, or a controlling stake in one</td><td>The SEBI Takeover Regulations, 2011 apply to the buyer: crossing 25 percent of voting rights, or taking control, triggers a mandatory open offer for at least 26 percent of the shares, managed by a SEBI-registered merchant banker.</td></tr>
+              <tr><td>A very large business</td><td>Since 10 September 2024, deals above &#8377;2,000 crore need Competition Commission of India (CCI) approval when the target has substantial business operations in India. Small targets can qualify for a de minimis exemption.</td></tr>
+              <tr><td>To a foreign buyer</td><td>FEMA and the FDI rules apply. Some sectors are open under the automatic route and others need government approval, which can add time to closing.</td></tr>
+              <tr><td>Through a merger or scheme</td><td>Sections 230 to 232 of the Companies Act, 2013 apply, with approval from the National Company Law Tribunal (NCLT), shareholders and creditors.</td></tr>
+              <tr><td>A typical unlisted private company to an Indian buyer</td><td>None of the above usually applies. The work is valuation, buyer outreach, negotiation and structure, which is where an advisor earns the fee.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Most Indian owner-run businesses sit in that last row, so the practical questions are the same ones this guide covers:
+          whether you need a full advisor, how fees work, and how to handle buyers. If you are the buyer, see our guide to{' '}
+          <Link href="/blog/buy-side-m-a-advisory-what-it-is-and-how-it-works">buy-side M&amp;A advisory</Link>.
+        </p>
+
         <h2>Where to Start</h2>
         <p>
           Before speaking with any advisor, get clear answers to three questions: what the
@@ -649,6 +674,10 @@ export default function BlogWhatIsSellSideMAAdvisory() {
         <div className="blog-faq">
           <div className="phase-label" style={{ marginBottom: 20 }}>Frequently Asked Questions</div>
 
+          <div className="blog-faq-item">
+            <div className="blog-faq-q">What is sell-side advisory in India?</div>
+            <p className="blog-faq-a">It is an M&amp;A advisor representing the owner of an Indian company in a sale: valuation, marketing materials, confidential buyer outreach, negotiation and closing. The process matches the global one, but listed targets, very large deals, foreign buyers and schemes of arrangement bring SEBI, CCI, FEMA and NCLT rules into the timeline. Most unlisted private sales fall below those triggers.</p>
+          </div>
           <div className="blog-faq-item">
             <div className="blog-faq-q">Does the sell-side advisor work for the buyer?</div>
             <p className="blog-faq-a">No. The sell-side advisor is hired and paid by the seller, and the success fee usually rises with the sale price. Treat their numbers as the seller&apos;s case, and check every important figure against the underlying statements yourself.</p>

@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import EngageContent from './EngageContent';
 
 export const metadata: Metadata = {
+  // Short form page with no search value: kept out of the index and the sitemap.
+  robots: { index: false, follow: true },
   title: { absolute: 'Engage | Kautilya | Start Your Acquisition Mandate' },
   description:
     'Tell Kautilya your acquisition thesis and we\'ll show you how we\'d find it. Submit your mandate criteria or book a call to get started.',

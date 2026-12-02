@@ -69,13 +69,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ],
     },
     {
-      url: `${WWW}/engage`,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-      lastModified: '2026-05-01',
-      images: [`${WWW}/opengraph-image`],
-    },
-    {
       url: `${WWW}/faq`,
       changeFrequency: 'monthly',
       priority: 0.7,
