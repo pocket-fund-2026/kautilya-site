@@ -24,32 +24,44 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">WW2: Turning Point (iOS) · Effective 23 October 2026 · Applies to version 0.1.0 and later until this page says otherwise</p>
+  <p class="meta">WW2: Turning Point (iOS) · Effective 3 December 2026 · Applies to version 0.1.0 and later until this page says otherwise</p>
 
   <h2>The short version</h2>
-  <p>WW2: Turning Point does not collect any personal data. The game has no accounts and no sign-in. It contains no advertising, no analytics and no tracking. It does not send your data to us or to anyone else.</p>
+  <p>Playing on your own, WW2: Turning Point does not collect any personal data. It has no accounts, no advertising, no analytics and no tracking, and it does not send your data to us or to anyone else.</p>
+  <p>The one exception is <a href="#online-versus">Online Versus</a>, where you play a match against other people over the internet. It is in TestFlight test builds from version 1.1.0, and it uses Google Firebase as described below.</p>
 
   <h2>What stays on your device</h2>
-  <p>To let you resume a war, the game saves the following on your iPhone, inside the app's own storage:</p>
+  <p>The game saves the following on your iPhone, inside the app's own storage:</p>
   <ul>
     <li>your campaign save;</li>
     <li>story progress;</li>
-    <li>settings such as difficulty, speed, map style, label size and haptics.</li>
+    <li>settings such as difficulty, speed, map style, label size and haptics;</li>
+    <li>if you play Online Versus: your match record, your leaderboard name and your anonymous player ID.</li>
   </ul>
-  <p>This data never leaves your device through the game, and we cannot see it. Deleting the app deletes it. Your device's own backups (for example iCloud Backup, if you have it switched on) may include app data. Those backups are governed by Apple's terms and your settings, not by us.</p>
+  <p>Apart from what Online Versus sends (below), this data never leaves your device through the game, and we cannot see it. Deleting the app deletes it from your device. Your device's own backups (for example iCloud Backup, if you have it switched on) may include app data. Those backups are governed by Apple's terms and your settings, not by us.</p>
 
   <h2>Network use</h2>
-  <p>The game runs offline. All maps, story text and images are bundled with the app, and the game makes no network requests of its own.</p>
+  <p>Apart from Online Versus, the game runs offline. All maps, story text and images are bundled with the app, and the game makes no network requests of its own.</p>
   <p>Some screens contain links, such as the map-data credit and source notes on story cards. A link opens only when you tap it, and it opens outside the game. From then on, the website you visit has its own privacy practices.</p>
+
+  <h2 id="online-versus">Online Versus</h2>
+  <p>Online Versus connects to the internet only when you host or join a match, open the online leaderboard, or finish a match after setting a leaderboard name. It uses two Google Firebase services, Authentication and Realtime Database (the database is located in Singapore), over encrypted connections. The following is sent:</p>
+  <ul>
+    <li>an anonymous player ID that Firebase creates for you. There is no password, and you are not asked for an email address or your real name;</li>
+    <li>the match itself: the room code, the map and match settings, the country each player picks, the orders given during the match, and the game data the players' devices exchange to stay in step;</li>
+    <li>only if you type a leaderboard name: that name, your totals (matches, wins, losses, draws and points) and the time of the last update. Other players can see these, so do not use your real name.</li>
+  </ul>
+  <p>To provide these services Google also receives technical information such as your IP address. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. We do not use any of this for advertising, analytics or tracking.</p>
+  <p>Match records and leaderboard entries are not deleted automatically. To have yours removed, email us (below) with the room code or your leaderboard name.</p>
 
   <h2>Share card and Photos</h2>
   <p>When a war ends, you can create a share card image. The image is made on your device. It goes somewhere only if you choose a destination in the iOS share sheet, and we never receive it. If you choose "Save Image", iOS asks for permission to add the image to your Photos library. The game only adds that one image and does not read your library.</p>
 
   <h2>Children</h2>
-  <p>The game collects no data from anyone, including children.</p>
+  <p>Playing on your own collects no data from anyone, including children. Online Versus sends only what is listed above and does not ask for anyone's real name, age or contact details.</p>
 
   <h2>Third parties</h2>
-  <p>The game includes no third-party analytics, advertising or tracking software. Apple may collect data about downloads and crashes under its own privacy policy and your device settings. If you choose to share diagnostics with app developers in iOS Settings, Apple may pass crash reports to us. They do not identify you.</p>
+  <p>The game includes no third-party analytics, advertising or tracking software. Online Versus uses Google Firebase to run matches, as described above. If you test the game through TestFlight, Apple shares crash reports and any feedback you send with us under its TestFlight terms. Apple may collect data about downloads and crashes under its own privacy policy and your device settings. If you choose to share diagnostics with app developers in iOS Settings, Apple may pass crash reports to us. They do not identify you.</p>
 
   <h2>Changes</h2>
   <p>If a future version changes any of this, for example by adding online features, this page will be updated before that version is released. The effective date above will change too.</p>
