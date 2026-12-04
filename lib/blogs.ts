@@ -14,6 +14,7 @@ export const BLOG_SLUGS = [
   'search-fund-vs-self-funded-search-vs-independent-sponsor',
   'do-you-need-an-mba-for-a-search-fund-a-20-deal-buyer-vs-the-data',
   'should-you-start-a-search-fund',
+  'is-a-500k-sde-business-too-small-to-buy',
 ] as const;
 
 export type BlogSlug = (typeof BLOG_SLUGS)[number];
@@ -1106,6 +1107,69 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
     about: [
       'Search funds',
       'Entrepreneurship through acquisition',
+    ],
+  },
+  'is-a-500k-sde-business-too-small-to-buy': {
+    title: 'Is a $500K SDE Business Too Small to Buy? (2026)',
+    subtitle: 'Evan DiLeonardi bought one for $1.6 million. Here are the numbers, what went wrong, and why he now looks at $1 million of EBITDA and up',
+    description: 'Is a $500K SDE business too small to buy? A buyer who paid $1.6M for one probably wouldn’t again. See the SBA debt math and Q3 2026 multiples.',
+    author: 'Dev Shah',
+    datePublished: '2026-12-04',
+    category: 'Search Funds',
+    readTime: '8 min',
+    wordCount: 1987,
+    keywords: [
+      '500k SDE business',
+      'is a 500k SDE business worth buying',
+      'buying a business too small',
+      'minimum SDE to buy a business',
+      'SDE multiple for small business',
+      'SDE multiple by size',
+      'business valuation multiples by size',
+      'how big a business should I buy',
+      'is buying a business worth it',
+      'SBA debt service coverage ratio 1.25',
+      'SBA loan to buy a business',
+      'BizBuySell Insight Report Q3 2026',
+      'first acquisition mistakes',
+      'commercial cleaning business acquisition',
+      'Evan DiLeonardi',
+      'Inside Micro PE',
+    ],
+    faqs: [
+      {
+        q: 'Is a $500K SDE business a good business to buy?',
+        a: 'It can be, but it leaves little room for error. Once you pay a manager and an SBA loan, one lost customer or bad hire can take much of the cushion. Evan DiLeonardi bought one at about $475,000 of SDE and says he probably would not buy the same business again.',
+      },
+      {
+        q: 'How big a business should I buy first?',
+        a: 'Buy one big enough to pay a real manager and still cover the debt with room to spare. If you can only afford about $500,000 of SDE, plan as if you will lose a customer and replace a key person in year one.',
+      },
+      {
+        q: 'What multiple does a small business sell for?',
+        a: 'In BizBuySell’s Q3 2026 data, US businesses that sold for under $1 million averaged 2.30x cash flow. Those above $1 million averaged 3.73x. A business with around $500,000 of SDE sits near that line. Evan paid about 3.2x to 3.6x SDE for his.',
+      },
+      {
+        q: 'How much do I need to put down on a $1.6 million business with an SBA loan?',
+        a: 'For a first acquisition, the SBA requires a 10% equity injection, measured on total project cost. That is at least $160,000 on a $1.6 million price before closing costs. A full-standby seller note can cover up to half, which leaves at least $80,000 in cash.',
+      },
+      {
+        q: 'What debt service coverage does the SBA require to buy a business?',
+        a: 'Under SOP 50 10 8.1, which applies to loans numbered from 1 October 2026, most change-of-ownership loans must show 1.25x coverage on historical cash flow, up from 1.15x. Projected growth generally cannot make up a shortfall.',
+      },
+      {
+        q: 'What is the difference between SDE and EBITDA?',
+        a: 'SDE adds the owner’s salary and perks back to profit, so it shows what one owner-operator takes home. EBITDA assumes a paid manager is already in the numbers. To compare a $500,000 SDE business with a $1 million EBITDA one, subtract a market salary for whoever will run it.',
+      },
+      {
+        q: 'What size businesses do search funds buy?',
+        a: 'Much larger ones. The 2026 Stanford Search Fund Study puts the median purchase price for 2024 and 2025 at $16 million. That is far above the $1.8 million median for deals over $1 million in BizBuySell’s Q3 2026 data.',
+      },
+    ],
+    about: [
+      'Business acquisition',
+      'Seller\'s discretionary earnings',
+      'SBA 7(a) loan',
     ],
   },
 };

@@ -16,6 +16,7 @@ import BlogHowToBuyABusinessWithNoMoneyDown from '@/components/blogs/BlogHowToBu
 import BlogSearchFundVsSelfFundedSearchVsIndependentSponsor from '@/components/blogs/BlogSearchFundVsSelfFundedSearchVsIndependentSponsor';
 import BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData from '@/components/blogs/BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData';
 import BlogShouldYouStartASearchFund from '@/components/blogs/BlogShouldYouStartASearchFund';
+import BlogIsA500kSdeBusinessTooSmallToBuy from '@/components/blogs/BlogIsA500kSdeBusinessTooSmallToBuy';
 
 const BASE = 'https://www.kautilya-pe.com';
 
@@ -35,6 +36,7 @@ const BLOG_COMPONENTS: Record<BlogSlug, React.ComponentType> = {
   'search-fund-vs-self-funded-search-vs-independent-sponsor': BlogSearchFundVsSelfFundedSearchVsIndependentSponsor,
   'do-you-need-an-mba-for-a-search-fund-a-20-deal-buyer-vs-the-data': BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData,
   'should-you-start-a-search-fund': BlogShouldYouStartASearchFund,
+  'is-a-500k-sde-business-too-small-to-buy': BlogIsA500kSdeBusinessTooSmallToBuy,
 };
 
 type Props = {
