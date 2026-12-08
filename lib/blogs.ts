@@ -544,10 +544,11 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
     ],
   },
   'what-is-a-private-placement-memorandum': {
-    title: 'What Is a Private Placement Memorandum (PPM)? A Complete Guide',
+    title: 'What Is a Private Placement Memorandum (PPM)? The 7 Core Sections and the Legal Rules',
+    seoTitle: 'What Is a Private Placement Memorandum (PPM)? 7 Key Parts',
     subtitle: 'What a PPM Is, Why It Exists, What Goes Inside One, and How It Differs From a Prospectus or a Pitch Deck',
     description:
-      'A private placement memorandum (PPM) is the disclosure document for a private securities offering. What goes in one, SEC Rule 506(b) limits, and how it differs from a prospectus.',
+      'What is a private placement memorandum (PPM)? The 7 core sections inside one, the SEC Rule 506(b) legal limits, and how a PPM differs from a prospectus.',
     author: 'Dev Shah',
     datePublished: '2026-09-28',
     dateModified: '2026-11-04',

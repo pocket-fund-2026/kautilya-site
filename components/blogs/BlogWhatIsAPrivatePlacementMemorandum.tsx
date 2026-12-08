@@ -234,7 +234,7 @@ export default function BlogWhatIsAPrivatePlacementMemorandum() {
           <span className="meta-tag">Capital Raising</span>
           <span className="meta-tag">10 min read</span>
         </div>
-        <h1>What Is a Private Placement Memorandum (PPM)? A Complete Guide</h1>
+        <h1>What Is a Private Placement Memorandum (PPM)? The 7 Core Sections and the Legal Rules</h1>
         <div className="subtitle">
           What a PPM Is, Why It Exists, What Goes Inside One, and How It Differs From a Prospectus or a Pitch Deck
         </div>
