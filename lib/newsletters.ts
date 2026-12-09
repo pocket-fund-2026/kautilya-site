@@ -18,6 +18,7 @@ export const NEWSLETTER_SLUGS = [
   'disciplined-into-a-sale-why-a-1-growth-year-made-peoplestrong-buyable',
   'where-the-money-actually-goes-why-2100-crore-is-mostly-not-a-payout',
   'the-tiny-deal-the-market-disliked-why-itcs-stock-fell-155-crore',
+  'jindal-power-jhajjar-power-acquisition-teardown',
 ] as const;
 
 export type NewsletterSlug = (typeof NEWSLETTER_SLUGS)[number];
@@ -1377,6 +1378,70 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
         q: 'Is the ITC–GHK deal EPS-accretive?',
         a: 'ITC says the deal is earnings-accretive in its first full year. That means it is expected to add to earnings per share, but it does not disclose the return on capital, the yield or the payback period, and no RevPAR or occupancy figures were published.',
       },
+    ],
+  },
+  'jindal-power-jhajjar-power-acquisition-teardown': {
+    title: 'Jindal Power\'s Jhajjar Acquisition: Why a $1.2 Billion Plant Sold for Under $500 Million',
+    description: 'A $1.2B Haryana power plant sold for an estimated ₹3,500-4,000 Cr. Jindal Power won Jhajjar through exclusivity, not an auction. The price is a press estimate.',
+    author: 'Kautilya PE',
+    datePublished: '2026-12-09',
+    dealDate: '2025-10-10',
+    category: 'Deal Teardowns',
+    readTime: '10 min',
+    wordCount: 3784,
+    keywords: [
+      'Jindal Power Jhajjar Power acquisition',
+      'Apraava Energy Jhajjar sale',
+      'Jhajjar 1320 MW thermal plant',
+      'discount to replacement cost',
+      'buying operating infrastructure below build cost',
+      'bilateral deal vs auction',
+      'exclusivity agreement M&A',
+      'Sev.en Global Jhajjar bid',
+      'India thermal power consolidation',
+      'CLP India exit Apraava',
+      'contracted power plant valuation',
+      'India M&A deal teardown',
+      'Jindal Power thermal fleet 5,620 MW',
+      'Jindal Power Jhajjar deal price and EBITDA multiple',
+    ],
+    faqs: [
+      {
+        q: 'What did Jindal Power buy in the Jhajjar deal?',
+        a: 'Jindal Power bought 100% of Jhajjar Power, a 1,320 MW (2x660 MW) supercritical coal plant in Jhajjar, Haryana, commissioned in 2012, through its wholly owned subsidiary Jindal Jhajjar Power. The deal covered all equity and compulsorily convertible preference shares and also included Apraava Renewable Energy and the Kohima-Mariani transmission line.',
+      },
+      {
+        q: 'How much did Jindal Power pay for Jhajjar Power?',
+        a: 'The price was never officially disclosed. Press estimates put it at about ₹3,500 to 4,000 crore, under $500 million, against an original build cost of about $1.2 billion in 2012. Every price-based figure in the teardown is therefore directional.',
+      },
+      {
+        q: 'Why did Jindal win the deal without an auction?',
+        a: 'Jindal signed an exclusivity agreement with Apraava earlier in 2025, beating a competing bid from the Czech investor Sev.en Global, and then negotiated one-on-one. Exclusivity avoided a bidding war that would have eroded the discount, and gave the seller speed and certainty.',
+      },
+      {
+        q: 'How was the Jhajjar acquisition financed?',
+        a: 'About ₹2,100 crore of acquisition debt, a ₹1,500 crore term loan plus notes, rated AA+, with the rest funded by Jindal. That is roughly 3.4x the plant\'s ₹620 crore EBITDA, and 90% of the plant\'s output is sold to Haryana utilities under contract.',
+      },
+      {
+        q: 'What is a discount to replacement cost?',
+        a: 'It is the gap between the price of an existing asset and what it would cost to build the same thing new. A large discount is attractive because the buyer gets the same capacity for less and skips construction time and risk, which makes it the central valuation test for operating infrastructure.',
+      },
+      {
+        q: 'Was Jhajjar a distressed sale?',
+        a: 'No. Jhajjar runs, is modern, and sells 90% of its power under contract to Haryana utilities. Its owner, Apraava Energy, sold because its parent, CLP of Hong Kong, was rationalising its India portfolio. The discount comes from the gap between buying and building, not from damage.',
+      },
+    ],
+    about: [
+      'Indian thermal power acquisitions',
+      'Buying operating infrastructure below replacement cost',
+      'Bilateral deals versus auctions',
+    ],
+    mentions: [
+      { name: 'Jindal Power' },
+      { name: 'Apraava Energy' },
+      { name: 'Jhajjar Power' },
+      { name: 'Sev.en Global' },
+      { name: 'CLP Holdings' },
     ],
   },
 };
