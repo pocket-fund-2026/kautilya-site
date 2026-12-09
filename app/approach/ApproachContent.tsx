@@ -900,11 +900,16 @@ export default function ApproachContent() {
       />
 
       <section className="hero" data-fluid-light>
-        <div className="section-eyebrow">The Methodology</div>
+        <div className="section-eyebrow">Buy-Side M&amp;A Advisory in India · The Methodology</div>
         <h1 className="hero-headline">
           The right acquisition does not find you.<br />
           <em>You find it.</em>
         </h1>
+        <p className="hero-sub">
+          Kautilya is a buy-side M&amp;A advisory firm in India. We build proprietary acquisition
+          pipelines for private equity funds, search funds, family offices and holding companies, and
+          run the mandate from definition to close.
+        </p>
         <p className="hero-sub">
           Most buyers come to us after the same experience: months of deal flow that went
           nowhere, a term sheet that fell apart in diligence, or capital deployed into

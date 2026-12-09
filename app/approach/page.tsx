@@ -3,9 +3,9 @@ import ApproachContent from './ApproachContent';
 import { BUY_SIDE_FAQS } from './buySideFaqs';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Approach | Kautilya | M&A Methodology & Deal Sourcing' },
+  title: { absolute: 'Buy-Side M&A Advisory Services in India | Kautilya Approach' },
   description:
-    'From mandate definition to close: five-phase acquisition process with 10,000+ founders contacted, 99.83% transaction match rate, and diligence delivered in under 15 days.',
+    'Kautilya is a buy-side M&A advisory firm in India. Five-phase process from mandate to close: off-market sourcing, 10,000+ founders contacted, diligence delivered in under 15 days.',
   keywords: [
     'M&A methodology India', 'acquisition process', 'buy-side deal sourcing process',
     'lower middle market acquisition process', 'private equity deal sourcing methodology',
@@ -45,12 +45,12 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://www.kautilya-pe.com/approach', languages: { 'en': 'https://www.kautilya-pe.com/approach', 'x-default': 'https://www.kautilya-pe.com/approach' } },
   openGraph: {
-    title: 'Approach | Kautilya | M&A Methodology & Deal Sourcing',
+    title: 'Buy-Side M&A Advisory Services in India | Kautilya Approach',
     url: 'https://www.kautilya-pe.com/approach',
     description: 'Five-phase acquisition process: mandate definition, universe construction, targeted outreach, diligence, and close.',
   },
   other: {
-    'DC.title': 'Approach | Kautilya | M&A Methodology & Deal Sourcing',
+    'DC.title': 'Buy-Side M&A Advisory Services in India | Kautilya Approach',
     'DC.subject': 'M&A methodology, acquisition process, due diligence, deal sourcing',
     pagename: 'Kautilya — Approach',
     abstract: 'Five-phase buy-side acquisition methodology: mandate definition, universe construction, targeted outreach, forensic diligence, and close.',
@@ -191,7 +191,7 @@ const howToSchema = {
 const speakableSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Approach | Kautilya | M&A Methodology & Deal Sourcing',
+  name: 'Buy-Side M&A Advisory Services in India | Kautilya Approach',
   url: `${BASE}/approach`,
   dateModified: '2026-12-09',
   speakable: {
