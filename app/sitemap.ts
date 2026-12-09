@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${WWW}/approach`,
       changeFrequency: 'monthly',
       priority: 0.9,
-      lastModified: '2026-05-27',
+      lastModified: '2026-12-09',
       images: [`${WWW}/opengraph-image`],
     },
     {
@@ -89,7 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${WWW}/team/dev-shah`,
       changeFrequency: 'monthly',
       priority: 0.6,
-      lastModified: '2026-10-12',
+      lastModified: '2026-12-09',
       images: [`${WWW}/images/Dev.webp`],
     },
     // /careers now 307s to hirepeanalyst.com — a redirecting URL in the sitemap

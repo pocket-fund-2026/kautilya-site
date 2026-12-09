@@ -193,6 +193,7 @@ const speakableSchema = {
   '@type': 'WebPage',
   name: 'Approach | Kautilya | M&A Methodology & Deal Sourcing',
   url: `${BASE}/approach`,
+  dateModified: '2026-12-09',
   speakable: {
     '@type': 'SpeakableSpecification',
     cssSelector: ['h1', 'h2', 'h3', '.section-body', '.tab-title'],

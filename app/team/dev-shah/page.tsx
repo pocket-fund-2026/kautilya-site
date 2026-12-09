@@ -84,6 +84,28 @@ export default function DevShahPage() {
             Sourcely, a $4,000 student tool, in 2023. Kautilya has closed 8 deals and contacted more than 10,000
             founders off-market.
           </p>
+          <h2 className="section-title" style={{ fontSize: 22, marginTop: 40 }}>What Dev works on</h2>
+          <p className="section-body">
+            Dev leads every Kautilya mandate, from defining the acquisition thesis to closing the deal. Kautilya is a
+            buy-side M&amp;A advisory firm in Mumbai for private equity funds, search funds, family offices and holding
+            companies. It builds proprietary target lists, runs founder outreach, and coordinates forensic due diligence
+            across 8 workstreams.
+          </p>
+          <h2 className="section-title" style={{ fontSize: 22, marginTop: 32 }}>Track record</h2>
+          <p className="section-body">
+            Dev started with Sourcely, an AI student tool bought for $4,000, in 2023. Since then Kautilya has worked on
+            deals including Runify (a $110K mobile app, structured with $20K deployed at close), Dino Games (a $39K
+            cash-flow-positive mobile game), SmartPrompt (a $12K education platform) and a buy-side diligence on a
+            $21M managed-services business. Read the full case studies in the{' '}
+            <Link href="/portfolio">deal portfolio</Link>.
+          </p>
+          <h2 className="section-title" style={{ fontSize: 22, marginTop: 32 }}>Writing and guides</h2>
+          <p className="section-body">
+            Dev writes the guides on <Link href="/blog/buy-side-m-a-advisory-what-it-is-and-how-it-works">buy-side M&amp;A advisory</Link>,{' '}
+            <Link href="/blog/what-is-sell-side-ma-advisory">sell-side advisory</Link> and{' '}
+            <Link href="/blog/how-to-buy-a-business-with-no-money-down">buying a business with little cash</Link>, and
+            explains how the process works on the <Link href="/approach">approach page</Link>.
+          </p>
           <div style={{ display: 'flex', gap: 24, alignItems: 'center', flexWrap: 'wrap', marginTop: 36 }}>
             <Link href="/engage" className="cta-btn">
               Contact Dev
