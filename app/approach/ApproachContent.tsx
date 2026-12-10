@@ -104,6 +104,20 @@ export default function ApproachContent() {
               margin-bottom: 4px;
             }
 
+            .approach-page-methodology .hero-headline { text-wrap: balance; max-width: 900px; margin-bottom: 40px; }
+            .approach-page-methodology .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 64px; align-items: start; }
+            .approach-page-methodology .hero-grid .hero-sub { margin-bottom: 16px; }
+            .approach-page-methodology .hero-grid .hero-sub--accent { margin-bottom: 4px; }
+            .approach-page-methodology .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 32px; }
+            body .approach-page-methodology .hero .hero-btn { background: var(--brand-brown); color: #fff !important; padding: 14px 28px; border-radius: 999px; text-decoration: none; font-size: 14px; }
+            body .approach-page-methodology .hero .hero-link { color: var(--brand-teal) !important; font-size: 14px; }
+            .approach-page-methodology .hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0; }
+            .approach-page-methodology .hero-stats > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; background: rgba(255,255,255,.5); border: 1px solid rgba(56,41,33,.2); border-radius: 16px; padding: 22px 20px; }
+            .approach-page-methodology .hero-stats dd { margin: 0 0 8px; white-space: nowrap; font-size: clamp(25px, 6.5vw, 32px); line-height: 1.1; }
+            .approach-page-methodology .hero-stats dt { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; line-height: 1.5; }
+            body .approach-page-methodology .hero .hero-stats :is(dt, dd) { color: var(--brand-brown); }
+            @media (max-width: 1024px) { .approach-page-methodology .hero-grid { grid-template-columns: 1fr; gap: 40px; } }
+
             .approach-page-methodology .services-section {
               border-top: 1px solid var(--border-dim);
               border-bottom: 1px solid var(--border-dim);
@@ -905,6 +919,8 @@ export default function ApproachContent() {
           The right acquisition does not find you.<br />
           <em>You find it.</em>
         </h1>
+        <div className="hero-grid">
+          <div>
         <p className="hero-sub">
           Kautilya is a buy-side M&amp;A advisory firm in India. We build proprietary acquisition
           pipelines for private equity funds, search funds, family offices and holding companies, and
@@ -927,6 +943,18 @@ export default function ApproachContent() {
             process
           </Highlighter>.</em>
         </p>
+            <div className="hero-actions">
+              <Link href="/engage" className="hero-btn">Book a scoping call</Link>
+              <Link href="/portfolio" className="hero-link">See closed deals →</Link>
+            </div>
+          </div>
+          <dl className="hero-stats">
+            <div><dt>Deals closed for buyers</dt><dd>8</dd></div>
+            <div><dt>Businesses diligenced</dt><dd>$53.2M</dd></div>
+            <div><dt>Founders contacted</dt><dd>10,000+</dd></div>
+            <div><dt>Diligence delivered in</dt><dd>&lt;15 days</dd></div>
+          </dl>
+        </div>
       </section>
 
       <section className="services-section">

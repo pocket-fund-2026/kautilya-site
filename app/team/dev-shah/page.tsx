@@ -80,6 +80,7 @@ export default function DevShahPage() {
         .dsp-photo{width:260px;height:260px;border-radius:28px;object-fit:cover;border:1px solid rgba(56,41,33,.22);box-shadow:0 24px 60px -24px rgba(56,41,33,.35)}
         .dsp-role{font-size:11px;letter-spacing:3px;text-transform:uppercase;margin:6px 0 20px}
         .dsp-lede{font-size:18px;line-height:1.7;max-width:560px;margin:0}
+        body .page-hero .dsp-actions a.dsp-btn{background:var(--brand-brown);color:#fff!important;text-decoration:none;padding:13px 28px;border-radius:999px;font-size:14px}
         .dsp-actions{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:28px}
         .dsp-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:56px 0 8px}
         .dsp-stat{background:rgba(255,255,255,.45);padding:22px 20px;border:1px solid rgba(56,41,33,.22);border-radius:16px}
@@ -115,7 +116,7 @@ export default function DevShahPage() {
                 Sourcely, a $4,000 student tool, in 2023.
               </p>
               <div className="dsp-actions">
-                <Link href="/engage" className="cta-btn">Contact Dev</Link>
+                <Link href="/engage" className="dsp-btn">Contact Dev</Link>
                 <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="service-cta">LinkedIn →</a>
               </div>
             </div>
