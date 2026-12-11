@@ -15,6 +15,7 @@ export const BLOG_SLUGS = [
   'do-you-need-an-mba-for-a-search-fund-a-20-deal-buyer-vs-the-data',
   'should-you-start-a-search-fund',
   'is-a-500k-sde-business-too-small-to-buy',
+  'search-fund-budget-2026',
 ] as const;
 
 export type BlogSlug = (typeof BLOG_SLUGS)[number];
@@ -1171,6 +1172,56 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
       'Business acquisition',
       'Seller\'s discretionary earnings',
       'SBA 7(a) loan',
+    ],
+  },
+  'search-fund-budget-2026': {
+    title: 'Search Fund Budget: $330K to $643K for 24 Months',
+    subtitle: 'The Searcher’s Playbook: every line a searcher pays for, a lean and a full version, and what one dead deal does to your runway',
+    description: 'How much does a search fund cost? About $330,000 to $643,000 over 24 months in our solo budget template. See every line and what one dead deal costs.',
+    author: 'Kautilya',
+    datePublished: '2026-12-11',
+    category: 'Search Funds',
+    readTime: '8 min',
+    wordCount: 2580,
+    keywords: [
+      'search fund budget',
+      'search fund costs',
+      'search capital',
+      'search fund salary',
+      'search fund dead deal costs',
+      'how much does a search fund raise',
+      'self-funded search cost',
+      'search fund runway',
+    ],
+    faqs: [
+      {
+        q: 'How much does a search fund cost?',
+        a: 'In our template, one searcher spends about $330,000 (lean) to $643,000 (full) over 24 months. Salary and payroll are about half or more. The next biggest line is a reserve for one dead deal. That is about $45,000 on a small self-funded deal and $135,000 on a search fund-sized one.',
+      },
+      {
+        q: 'How much does a search fund raise?',
+        a: 'Stanford’s 2026 study covers US and Canadian searchers who launched in 2024 and 2025. They raised a median $550,000 each and $600,000 per fund. Outside the US and Canada, IESE’s 2026 median is $502,000 per fund. Solo searches raised $450,000 and partnerships $649,000.',
+      },
+      {
+        q: 'How much do search fund entrepreneurs pay themselves during the search?',
+        a: 'Stanford’s 2024 study found a mean search salary of $139,000 for searchers who launched in 2022 and 2023. The range was $60,000 to $250,000. IESE’s 2026 study of searchers outside the US and Canada found a median of $100,000.',
+      },
+      {
+        q: 'How much does a self-funded search cost?',
+        a: 'You pay no salary, but you still pay to find and check a deal. One searcher’s budget in Big Deal Small Business suggests $100,000 to $125,000 of cash for a local search. For a national search it is $200,000 to $225,000. That includes the equity you put into the deal, but not living costs.',
+      },
+      {
+        q: 'Does search capital pay for due diligence?',
+        a: 'Yes, in part. Stanford says search capital covers a modest salary, admin and deal costs such as travel, legal fees and some due diligence fees. If a deal dies, the fees you have paid are not recovered.',
+      },
+      {
+        q: 'How long should search capital last?',
+        a: 'Budget for 24 months. Stanford’s 2026 study says a deal typically takes around 20 months. IESE’s 2026 median is also 20 months for 2024-25 deals. In Stanford’s 2024 data, 49% of searches that ended in a deal took 20 months or more.',
+      },
+      {
+        q: 'What happens to search capital if no deal is found?',
+        a: 'It is lost. A Yale SOM note on searches that do not work out says the money invested in the search is gone. No further capital is raised to buy a company.',
+      },
     ],
   },
 };
