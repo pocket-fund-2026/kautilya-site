@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <title>Privacy Policy · WW2: Turning Point</title>
-<meta name="description" content="Privacy policy for the iOS game WW2: Turning Point.">
+<meta name="description" content="Privacy policy for the game WW2: Turning Point.">
 <style>
   :root { --bg: #ffffff; --fg: #1b1f22; --muted: #5a6168; --rule: #dde1e4; --accent: #8a6a1f; }
   @media (prefers-color-scheme: dark) { :root { --bg: #0e1416; --fg: #e8e4da; --muted: #a2a8ad; --rule: #2a3236; --accent: #e3c47c; } }
@@ -24,44 +24,59 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">WW2: Turning Point (iOS) · Effective 3 December 2026 · Applies to version 0.1.0 and later until this page says otherwise</p>
+  <p class="meta">WW2: Turning Point (iPhone, Mac, Windows and web) · Effective 11 December 2026 · Applies to version 0.1.0 and later until this page says otherwise</p>
 
   <h2>The short version</h2>
-  <p>Playing on your own, WW2: Turning Point does not collect any personal data. It has no accounts, no advertising, no analytics and no tracking, and it does not send your data to us or to anyone else.</p>
-  <p>The one exception is <a href="#online-versus">Online Versus</a>, where you play a match against other people over the internet. It is in TestFlight test builds from version 1.1.0, and it uses Google Firebase as described below.</p>
+  <p>You can play WW2: Turning Point on your own without an account, and your saved games stay on your device. The game has no advertising and does not track you across other companies' apps or websites. From version 1.1.0, the iPhone and Android apps <a href="#usage-counts">count how the game is used</a> with Google Analytics for Firebase.</p>
+  <p>The game also goes online for <a href="#online-versus">Online Versus</a>, where you play a match against other people over the internet, and for <a href="#accounts">accounts</a>, which are optional. Online Versus is part of version 1.1.0 (a multiplayer beta) on iPhone, Mac, Android, Windows and the web. Both use Google Firebase as described below.</p>
 
   <h2>What stays on your device</h2>
-  <p>The game saves the following on your iPhone, inside the app's own storage:</p>
+  <p>The game saves the following on your device (iPhone, Mac, Windows PC or browser), inside the game's own storage:</p>
   <ul>
     <li>your campaign save;</li>
     <li>story progress;</li>
     <li>settings such as difficulty, speed, map style, label size and haptics;</li>
-    <li>if you play Online Versus: your match record, your leaderboard name and your anonymous player ID.</li>
+    <li>if you play Online Versus: your match record, your leaderboard name and your anonymous player ID;</li>
+    <li>your medals and collection, and your tutorial progress.</li>
   </ul>
-  <p>Apart from what Online Versus sends (below), this data never leaves your device through the game, and we cannot see it. Deleting the app deletes it from your device. Your device's own backups (for example iCloud Backup, if you have it switched on) may include app data. Those backups are governed by Apple's terms and your settings, not by us.</p>
+  <p>Apart from what Online Versus and accounts send (below), this data never leaves your device through the game, and we cannot see it. Deleting the app deletes it from your device. Your device's own backups (for example iCloud Backup, if you have it switched on) may include app data. Those backups are governed by Apple's terms and your settings, not by us.</p>
 
   <h2>Network use</h2>
-  <p>Apart from Online Versus, the game runs offline. All maps, story text and images are bundled with the app, and the game makes no network requests of its own.</p>
+  <p>Playing on your own works offline. All maps, story text and images are bundled with the app. The game uses the internet for Online Versus, for accounts if you sign in and, in the iPhone and Android apps, to send the usage counts described below.</p>
   <p>Some screens contain links, such as the map-data credit and source notes on story cards. A link opens only when you tap it, and it opens outside the game. From then on, the website you visit has its own privacy practices.</p>
 
+  <h2 id="usage-counts">Usage counts (iPhone and Android apps)</h2>
+  <p>From version 1.1.0, we use Google Analytics for Firebase, a Google service, to count how many people use the game and how often (opens, sessions and screens). It receives app and device identifiers (a random app ID that the app creates for itself, plus an installation ID; on iPhone it may also use Apple's vendor ID, a number shared by all our apps on your device), basic details such as the device model, system version and app version, and a rough location (such as your country or city) worked out from your IP address, which Google masks. It never receives your name, email address, phone number or advertising ID.</p>
+  <p>Your account details, your saved games and your matches are never part of these counts. We do not use the counts for advertising and do not share them with advertisers. Google processes them for us: see <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
   <h2 id="online-versus">Online Versus</h2>
-  <p>Online Versus connects to the internet only when you host or join a match, open the online leaderboard, or finish a match after setting a leaderboard name. It uses two Google Firebase services, Authentication and Realtime Database (the database is located in Singapore), over encrypted connections. The following is sent:</p>
+  <p>Online Versus connects to the internet only when you host or join a match, open the online leaderboard, finish a match after setting a leaderboard name, or sign in to an account (see below). It uses two Google Firebase services, Authentication and Realtime Database (the database is located in Singapore), over encrypted connections. The following is sent:</p>
   <ul>
-    <li>an anonymous player ID that Firebase creates for you. There is no password, and you are not asked for an email address or your real name;</li>
+    <li>an anonymous player ID that Firebase creates for you. Playing as a guest needs no password, email address or real name (signing in to an account is described below);</li>
     <li>the match itself: the room code, the map and match settings, the country each player picks, the orders given during the match, and the game data the players' devices exchange to stay in step;</li>
     <li>only if you type a leaderboard name: that name, your totals (matches, wins, losses, draws and points) and the time of the last update. Other players can see these, so do not use your real name.</li>
   </ul>
-  <p>To provide these services Google also receives technical information such as your IP address. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. We do not use any of this for advertising, analytics or tracking.</p>
-  <p>Match records and leaderboard entries are not deleted automatically. To have yours removed, email us (below) with the room code or your leaderboard name.</p>
+  <p>To provide these services Google also receives technical information such as your IP address. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. We do not use any of this for advertising or tracking, and none of it is part of the usage counts.</p>
+  <p>Match records and leaderboard entries are not deleted automatically. Deleting your account (below) removes your leaderboard line. To have match records removed, or a leaderboard line if you have no account, email us (below) with the room code or your leaderboard name.</p>
+
+  <h2 id="accounts">Accounts (optional)</h2>
+  <p>You can sign in with Google or your phone number, and on iPhone and Mac also with Apple, to keep your progress and pick it up on another device. Signing in is optional, and the game plays the same without it. When you sign in:</p>
+  <ul>
+    <li>if you choose Apple or Google, the sign-in is handled by Apple or Google, and Firebase Authentication receives a sign-in token with your account's identifier and email address (for Apple, this may be a private relay address if you hide your email; with Google, it also receives the name and profile picture on your Google account). We use it only to sign you in and show you which account you are using. We do not see your Apple or Google password;</li>
+    <li>if you choose a phone number, it is sent to Google (Firebase Authentication), which texts you a one-time code. Your mobile network may charge for the text. Google also runs a security check (reCAPTCHA) on that step to prevent abuse, and it may receive technical information such as your IP address and device details;</li>
+    <li>your anonymous player ID becomes linked to your account, so your leaderboard line stays yours;</li>
+    <li>your saved progress is copied to Firebase Realtime Database (in Singapore), under your account: your campaign and conquest saves, story progress, medals and collection, tutorial progress, match record and leaderboard name. Only your own signed-in account can read or change it. We do not use it for anything except giving it back to you on your devices.</li>
+  </ul>
+  <p id="delete-account"><b>Deleting your account.</b> In the game, open Account and tap "Delete account". This removes your account, the progress saved in it and your leaderboard line, immediately. What is saved on your device stays on your device. Signing out leaves your account and your device's progress as they are. You can also email us (below) and we will delete it for you.</p>
 
   <h2>Share card and Photos</h2>
   <p>When a war ends, you can create a share card image. The image is made on your device. It goes somewhere only if you choose a destination in the iOS share sheet, and we never receive it. If you choose "Save Image", iOS asks for permission to add the image to your Photos library. The game only adds that one image and does not read your library.</p>
 
   <h2>Children</h2>
-  <p>Playing on your own collects no data from anyone, including children. Online Versus sends only what is listed above and does not ask for anyone's real name, age or contact details.</p>
+  <p>Playing on your own sends nothing except the usage counts described above, which do not include anyone's name or contact details. Online Versus sends only what is listed above. Accounts use an Apple or Google account or a phone number, so they are meant for people old enough to have their own, and we do not knowingly create accounts for children under 13. The leaderboard shows a name that you choose; abusive names are refused, and you can report one through the link in the game.</p>
 
   <h2>Third parties</h2>
-  <p>The game includes no third-party analytics, advertising or tracking software. Online Versus uses Google Firebase to run matches, as described above. If you test the game through TestFlight, Apple shares crash reports and any feedback you send with us under its TestFlight terms. Apple may collect data about downloads and crashes under its own privacy policy and your device settings. If you choose to share diagnostics with app developers in iOS Settings, Apple may pass crash reports to us. They do not identify you.</p>
+  <p>The game includes no advertising or tracking software. Its only analytics software is Google Analytics for Firebase, in the iPhone and Android apps, as described above. Online Versus and accounts use Google Firebase to run matches and to sign you in and save your progress. The Windows download is hosted on GitHub and the browser version on Google Firebase Hosting; when you download or open the game they receive ordinary technical information such as your IP address, under their own privacy policies. If you use the iPhone or Mac version, Apple may share crash reports and any feedback you send with us under its TestFlight terms. Apple may collect data about downloads and crashes under its own privacy policy and your device settings. If you choose to share diagnostics with app developers in iOS Settings, Apple may pass crash reports to us. They do not identify you.</p>
 
   <h2>Changes</h2>
   <p>If a future version changes any of this, for example by adding online features, this page will be updated before that version is released. The effective date above will change too.</p>
@@ -70,7 +85,7 @@
   <p>Questions about privacy: <a href="mailto:adityanegi2206@gmail.com">adityanegi2206@gmail.com</a></p>
 
   <hr>
-  <footer>© 2026 Aditya Negi · <a href="support.html">Support</a></footer>
+  <footer>© 2026 Aditya Negi · <a href="support.html">Support</a> · <a href="android-privacy-policy.html">Android privacy policy</a></footer>
 </main>
 </body>
 </html>
