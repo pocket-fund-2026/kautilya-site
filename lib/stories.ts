@@ -83,7 +83,7 @@ export const STORY_META: Record<StorySlug, StoryMeta> = {
   },
   'deal-sourcing': {
     title: 'My Morning Routine Is Looking at Acquire.com for 30 Minutes',
-    description: 'Five practical strategies Kautilya uses to filter quality off-market deals from marketplace noise, drawn from reviewing 30-50 deals every week.',
+    description: 'Five practical strategies Kautilya uses to filter quality off-market deals from marketplace noise, drawn from reviewing 10–30 deals every week.',
     author: 'Dev Shah',
     image: '/images/blogs/edition-acquire.webp',
   },

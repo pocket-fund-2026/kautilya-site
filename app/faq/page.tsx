@@ -79,7 +79,7 @@ const FAQ_SECTIONS: FaqSection[] = [
       {
         question: 'What is Kautilya?',
         answer:
-          'Kautilya is a buy-side advisory firm based in Mumbai. We build proprietary acquisition pipelines for buyers and take them from mandate to close: market mapping, off-market founder outreach, forensic due diligence, structuring and negotiation. We work only for buyers. We have closed 8 deals, reached more than 10,000 founders by cold call, email and direct mail, and look at 10–30 businesses every week.',
+          'Kautilya is a buy-side advisory firm based in Mumbai. We build proprietary acquisition pipelines for buyers and take them from mandate to close: market mapping, off-market founder outreach, forensic due diligence, structuring and negotiation. We work for buyers. We have closed 8 deals, reached more than 10,000 founders by cold call, email and direct mail, and look at 10–30 businesses every week.',
       },
       {
         question: 'Who is Kautilya for?',
