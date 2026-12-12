@@ -185,7 +185,7 @@ export default function Story200kDeals() {
           figures after buying it for $4K. Classic buy-side operator stuff.
         </p>
         <p>
-          We got pretty good at sourcing. Built a machine that threw 30&ndash;50 deals at us every
+          We got pretty good at sourcing. Built a machine that threw 10&ndash;30 deals at us every
           week. Most were garbage, but the reps added up.
         </p>
         <p>Then people started asking:</p>
@@ -363,7 +363,7 @@ export default function Story200kDeals() {
           later.
         </p>
         <p>
-          <strong>Deal flow quality.</strong> We see 30&ndash;50 deals/week. Sounds impressive.
+          <strong>Deal flow quality.</strong> We see 10&ndash;30 deals/week. Sounds impressive.
           Reality? 75%+ are overpriced, declining, or outright fake. The signal-to-noise problem is
           real. We&rsquo;re still figuring out how to filter faster without missing the gems.
         </p>
