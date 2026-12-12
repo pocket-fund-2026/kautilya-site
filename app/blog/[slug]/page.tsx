@@ -18,6 +18,7 @@ import BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData from '@/components/
 import BlogShouldYouStartASearchFund from '@/components/blogs/BlogShouldYouStartASearchFund';
 import BlogIsA500kSdeBusinessTooSmallToBuy from '@/components/blogs/BlogIsA500kSdeBusinessTooSmallToBuy';
 import BlogSearchFundBudget2026 from '@/components/blogs/BlogSearchFundBudget2026';
+import BlogWhatIsMicroPrivateEquity from '@/components/blogs/BlogWhatIsMicroPrivateEquity';
 
 const BASE = 'https://www.kautilya-pe.com';
 
@@ -39,6 +40,7 @@ const BLOG_COMPONENTS: Record<BlogSlug, React.ComponentType> = {
   'should-you-start-a-search-fund': BlogShouldYouStartASearchFund,
   'is-a-500k-sde-business-too-small-to-buy': BlogIsA500kSdeBusinessTooSmallToBuy,
   'search-fund-budget-2026': BlogSearchFundBudget2026,
+  'what-is-micro-private-equity-how-bootstrapped-buyouts-work': BlogWhatIsMicroPrivateEquity,
 };
 
 type Props = {

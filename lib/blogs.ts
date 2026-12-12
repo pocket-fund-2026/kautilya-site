@@ -16,6 +16,7 @@ export const BLOG_SLUGS = [
   'should-you-start-a-search-fund',
   'is-a-500k-sde-business-too-small-to-buy',
   'search-fund-budget-2026',
+  'what-is-micro-private-equity-how-bootstrapped-buyouts-work',
 ] as const;
 
 export type BlogSlug = (typeof BLOG_SLUGS)[number];
@@ -1223,5 +1224,34 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
         a: 'It is lost. A Yale SOM note on searches that do not work out says the money invested in the search is gone. No further capital is raised to buy a company.',
       },
     ],
+  },
+  'what-is-micro-private-equity-how-bootstrapped-buyouts-work': {
+    title: 'What Is Micro Private Equity? How Bootstrapped Buyouts Work',
+    description: 'Micro private equity is buying small businesses ($100K to $5M revenue) with a PE playbook. See how bootstrapped buyouts are structured, with real closed-deal numbers.',
+    author: 'Dev Shah',
+    datePublished: '2026-12-12',
+    category: 'Micro PE',
+    readTime: '7 min',
+    wordCount: 1100,
+    keywords: ['what is micro private equity', 'micro private equity fund', 'bootstrapped buyout', 'how bootstrapped buyouts work', 'buying a small business', 'seller financing earn-out', 'off-market deal sourcing', 'buy-side M&A advisory'],
+    faqs: [
+      {
+        q: 'What is a micro private equity fund?',
+        a: 'A buyer or fund that acquires and operates small businesses, typically with revenues between $100K and $5M, using a private equity process: a thesis, a systematic search, forensic diligence and structured pricing.',
+      },
+      {
+        q: 'How do bootstrapped buyouts work?',
+        a: 'The buyer pays a small amount at close and moves unproven value into earn-outs, deferred payments or retained equity, so the seller is paid from the business’s real future performance rather than from a fund’s capital.',
+      },
+      {
+        q: 'What is the difference between micro PE and a search fund?',
+        a: 'A search fund raises investor capital to fund a one to two year search for a single company that the searcher then runs. Micro PE is a broader approach to buying small businesses, often self-funded or seller-structured.',
+      },
+      {
+        q: 'How long does a micro PE acquisition take?',
+        a: 'Typically 30–90 days from engagement start to close. Kautilya has closed a deal in as few as 7 days and delivered full forensic diligence in under 15 days.',
+      },
+    ],
+    about: ['Micro private equity', 'Bootstrapped buyout', 'Business acquisition'],
   },
 };
