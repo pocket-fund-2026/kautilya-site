@@ -135,7 +135,7 @@ export default function EngageContent() {
       setFormData({ name: '', firm: '', email: '', countryCode: '+91', phone: '', criteria: '' });
     } catch {
       setSubmitState('error');
-      setSubmitMessage('Could not send right now. Please try again or email DealDesk@kautilya.pe.');
+      setSubmitMessage('Our form could not send this. Your details are still here.');
     } finally {
       setIsSubmitting(false);
     }
@@ -243,7 +243,19 @@ export default function EngageContent() {
                 {isSubmitting ? 'Sending...' : 'Submit'}
               </button>
               {submitState === 'success' && <p className="form-success">{submitMessage}</p>}
-              {submitState === 'error' && <p className="form-error form-error--submit">{submitMessage}</p>}
+              {submitState === 'error' && (
+                <p className="form-error form-error--submit">
+                  {submitMessage}{' '}
+                  <a
+                    href={`mailto:DealDesk@kautilya.pe?subject=${encodeURIComponent(`${seller ? 'Seller enquiry' : 'Acquisition enquiry'}: ${formData.name}`)}&body=${encodeURIComponent(
+                      `${formData.criteria}\n\n${formData.name}\n${formData.firm}\n${formData.email}\n${formData.phone ? `${formData.countryCode} ${formData.phone}` : ''}`,
+                    )}`}
+                    style={{ textDecoration: 'underline', fontWeight: 600 }}
+                  >
+                    Send it from your email instead
+                  </a>
+                </p>
+              )}
             </form>
             <div className="engage-alt">
               <p>Prefer to reach out directly?</p>
