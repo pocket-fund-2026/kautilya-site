@@ -1,9 +1,8 @@
 'use client';
 
-import { useState, type ChangeEvent, type FormEvent } from 'react';
+import { useEffect, useState, type ChangeEvent, type FormEvent } from 'react';
 
 const MIN_NAME_LENGTH = 2;
-// const MIN_CRITERIA_LENGTH = 15;
 
 const COUNTRY_CODES = [
   { code: '+91', label: 'IN +91', digits: 10 },
@@ -42,12 +41,17 @@ export default function EngageContent() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitState, setSubmitState] = useState<'idle' | 'success' | 'error'>('idle');
   const [submitMessage, setSubmitMessage] = useState('');
+  // Visitors from sellindianbusiness.com (or ?intent=seller) are owners, not acquirers.
+  const [seller, setSeller] = useState(false);
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    setSeller(q.get('utm_source') === 'sib' || q.get('intent') === 'seller');
+  }, []);
 
   const validateForm = (data: FormData): FormErrors => {
     const nextErrors: FormErrors = {};
     const trimmedName = data.name.trim();
     const trimmedEmail = data.email.trim();
-    // const trimmedCriteria = data.criteria.trim();
 
     if (!trimmedName) {
       nextErrors.name = 'Please enter your name.';
@@ -71,11 +75,9 @@ export default function EngageContent() {
       }
     }
 
-    // if (!trimmedCriteria) {
-    //   nextErrors.criteria = 'Please describe your acquisition criteria.';
-    // } else if (trimmedCriteria.length < MIN_CRITERIA_LENGTH) {
-    //   nextErrors.criteria = `Acquisition criteria must be at least ${MIN_CRITERIA_LENGTH} characters.`;
-    // }
+    if (!data.criteria.trim()) {
+      nextErrors.criteria = 'Please write a few lines so we can reply usefully.';
+    }
 
     return nextErrors;
   };
@@ -120,6 +122,7 @@ export default function EngageContent() {
           email: formData.email,
           phone: formData.phone.trim() ? `${formData.countryCode} ${formData.phone}` : 'N/A',
           acquisition_criteria: formData.criteria,
+          seller,
         }),
       });
 
@@ -145,8 +148,13 @@ export default function EngageContent() {
 
           <div className="engage-intake">
             <div className="section-eyebrow">Engage</div>
-            <h1 className="section-title">Have an acquisition thesis?</h1>
-            <p className="section-body">Tell us what you're looking for. We'll tell you how we'd find it.</p>
+            <h1 className="section-title">{seller ? 'Would you talk to a buyer?' : 'Have an acquisition thesis?'}</h1>
+            <p className="section-body">
+              {seller
+                ? 'Kautilya works for buyers, not sellers, so we do not run your sale or charge you. If you are open to an offer, tell us about your business.'
+                : "Tell us what you're looking for. We'll tell you how we'd find it."}
+            </p>
+            {seller && <p className="section-body"><a href="/engage">Looking to buy a business instead?</a></p>}
             <form className="engage-form" onSubmit={handleSubmit} noValidate>
               <div className="form-row">
                 <div className="form-group">
@@ -165,11 +173,11 @@ export default function EngageContent() {
                   {errors.name && <p id="engage-name-error" className="form-error">{errors.name}</p>}
                 </div>
                 <div className="form-group">
-                  <label className="form-label">Firm</label>
+                  <label className="form-label">{seller ? 'Business name' : 'Firm'}</label>
                   <input
                     type="text"
                     name="firm"
-                    placeholder="Your firm"
+                    placeholder={seller ? 'Your business' : 'Your firm'}
                     value={formData.firm}
                     onChange={handleInputChange}
                   />
@@ -219,10 +227,10 @@ export default function EngageContent() {
                 </div>
               </div>
               <div className="form-group">
-                <label className="form-label">Acquisition Criteria</label>
+                <label className="form-label">{seller ? 'About your business' : 'Acquisition Criteria'} <span className="required">*</span></label>
                 <textarea
                   name="criteria"
-                  placeholder="Describe your thesis, target profile, sector focus, deal size, geography, or any other parameters..."
+                  placeholder={seller ? 'What it does, city, years running, yearly sales, and why you would consider an offer' : 'Describe your thesis, target profile, sector focus, deal size, geography, or any other parameters...'}
                   value={formData.criteria}
                   onChange={handleInputChange}
                   aria-invalid={Boolean(errors.criteria)}
@@ -274,7 +282,7 @@ export default function EngageContent() {
           .engage-next-step-desc { font-size: 13px; line-height: 1.7; color: var(--text-secondary, #999); }
           @media (max-width: 768px) { .engage-next-steps-grid { grid-template-columns: 1fr; gap: 32px; } }
         `}} />
-        <div className="engage-next-steps">
+        {!seller && <div className="engage-next-steps">
           <h2 className="engage-next-steps-title">What Happens After You Submit</h2>
           <div className="engage-next-steps-grid">
             <div>
@@ -311,7 +319,7 @@ export default function EngageContent() {
               </p>
             </div>
           </div>
-        </div>
+        </div>}
       </div>
     </div>
   );
