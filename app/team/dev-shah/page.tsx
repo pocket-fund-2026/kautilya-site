@@ -89,6 +89,7 @@ export default function DevShahPage() {
         .dsp-sec{margin-top:64px}
         .dsp-sec h2{font-size:26px;margin:0 0 16px}
         .dsp-sec p{font-size:15px;line-height:1.85;max-width:720px}
+        .dsp-sec p+p{margin-top:16px}
         .dsp-deals{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:24px}
         .dsp-deal{text-decoration:none!important;background:rgba(255,255,255,.45);padding:20px 22px;border:1px solid rgba(56,41,33,.22);border-radius:16px;transition:transform .2s,border-color .2s}
         .dsp-deal:hover{transform:translateY(-2px);border-color:currentColor}
@@ -136,6 +137,21 @@ export default function DevShahPage() {
               buy-side M&amp;A advisory firm in Mumbai for private equity funds, search funds, family offices and holding
               companies. It builds proprietary target lists, runs founder outreach, and coordinates forensic due
               diligence across 8 workstreams.
+            </p>
+          </section>
+
+          <section className="dsp-sec">
+            <h2 className="section-title">How it started</h2>
+            <p className="section-body">
+              In May 2023 Dev and a partner, Elman Mansimov, bought Sourcely for $4,000, about 8x its monthly
+              recurring revenue. They had first seen it on Microns.io with a $7,000 offer on it and passed, then
+              found it again on Acquire.com at a lower price. Monthly recurring revenue went from $500 to $4.5K in five
+              months.{' '}
+              <Link href="/stories/sourcely">Read the Sourcely story</Link>.
+            </p>
+            <p className="section-body">
+              In October 2023 Pocket Fund began as a student-led $5,000 search fund for small online businesses, a
+              model that later grew into Kautilya. <Link href="/stories/pocket-fund">Read how Pocket Fund began</Link>.
             </p>
           </section>
 

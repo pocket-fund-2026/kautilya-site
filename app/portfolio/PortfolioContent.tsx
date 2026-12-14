@@ -295,6 +295,26 @@ export default function PortfolioContent() {
         </div>
       </div>
 
+      <div style={{ maxWidth: 820, margin: '0 auto', padding: '56px 24px' }}>
+        <h2 className="section-title" style={{ fontSize: 30, marginBottom: 8 }}>What we checked, and what it changed</h2>
+        <h3 className="section-title" style={{ fontSize: 24, margin: '36px 0 12px' }}>Runify: the revenue was in another currency</h3>
+        <p className="section-body" style={{ maxWidth: 'none', marginBottom: 16 }}>
+          The seller referred to about $3,000 of monthly recurring revenue. It turned out to be in Australian dollars, not US dollars. The buyer was taking on a three-month-old app, so the deal was built to pay for what had been proven: $20K in cash at close on a $110K price, with the rest tied to future revenue. <Link href="/stories/runify" style={{ color: "inherit", textDecoration: "underline" }}>Read the Runify case study</Link>.
+        </p>
+        <h3 className="section-title" style={{ fontSize: 24, margin: '36px 0 12px' }}>Dino Games: one title carved out of nine</h3>
+        <p className="section-body" style={{ maxWidth: 'none', marginBottom: 16 }}>
+          The game had about 8M Android installs and was one of nine titles in a studio portfolio. Installs did not set the price; verified revenue did. It closed at $39K, roughly 1.1x revenue, with platform and handover risk handled in the deal terms. <Link href="/stories/dino-games" style={{ color: "inherit", textDecoration: "underline" }}>Read the Dino Games case study</Link>.
+        </p>
+        <h3 className="section-title" style={{ fontSize: 24, margin: '36px 0 12px' }}>SmartPrompt: two deals killed first</h3>
+        <p className="section-body" style={{ maxWidth: 'none', marginBottom: 16 }}>
+          A first-time acquirer came with $50K and an open interest in AI and SaaS. We set go or no-go rules before looking, screened about 300 opportunities, walked away from two serious negotiations and closed the third at $12K. <Link href="/stories/smartprompt" style={{ color: "inherit", textDecoration: "underline" }}>Read the SmartPrompt case study</Link>.
+        </p>
+        <h3 className="section-title" style={{ fontSize: 24, margin: '36px 0 12px' }}>A $21M managed-services business: the margin was misleading</h3>
+        <p className="section-body" style={{ maxWidth: 'none', marginBottom: 16 }}>
+          The seller’s accounts showed a blended margin of about 32% and could not say why. We modelled 303 customer agreements, re-costed 51,063 hours and reconciled three systems. The recurring book on its own ran at about 45%. <Link href="/stories/msp-buy-side-diligence" style={{ color: "inherit", textDecoration: "underline" }}>Read the diligence case study</Link>.
+        </p>
+      </div>
+
       {/* Service Cards */}
       <div className="portfolio-services">
         <div className="engage-service-card">

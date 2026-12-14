@@ -590,6 +590,24 @@ export default function TeamContent() {
             </div>
           )}
 
+          <div className="reveal" style={{ maxWidth: 820, margin: '80px auto 0', textAlign: 'left' }}>
+            <h2 className="section-title" style={{ fontSize: '28px' }}>Who works on your mandate</h2>
+            <p className="section-body" style={{ maxWidth: 'none', marginBottom: 16 }}>
+              <Link href="/team/dev-shah" style={{ color: "inherit", textDecoration: "underline" }}>Dev Shah</Link> leads every mandate, and a dedicated analyst runs it day to
+              day. The work goes in five phases: agreeing what to buy, building the list of target companies,
+              contacting founders, diligence and structuring, then closing and handover.
+            </p>
+            <p className="section-body" style={{ maxWidth: 'none', marginBottom: 16 }}>
+              Diligence covers eight workstreams, including financial, commercial and technical checks. On a $21M
+              managed-services business, two analysts put in about 300 hours over roughly a month.{' '}
+              <Link href="/stories/msp-buy-side-diligence" style={{ color: "inherit", textDecoration: "underline" }}>See what that work found</Link>.
+            </p>
+            <p className="section-body" style={{ maxWidth: 'none', marginBottom: 16 }}>
+              The five phases are set out on our <Link href="/approach" style={{ color: "inherit", textDecoration: "underline" }}>approach page</Link>, and closed work is in the{' '}
+              <Link href="/portfolio" style={{ color: "inherit", textDecoration: "underline" }}>deal portfolio</Link>.
+            </p>
+          </div>
+
           {/* OPEN INVITE SECTION */}
           <div className="open-invite reveal" style={{ marginTop: '100px' }}>
             <h2 className="section-title" style={{ fontSize: '28px' }}>Careers with Kautilya</h2>
