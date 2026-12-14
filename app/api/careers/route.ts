@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { sendMail } from '@/lib/mail';
 
 const MAX_FILE_SIZE = 5 * 1024 * 1024; // 5 MB
 const ALLOWED_TYPES = [
@@ -43,18 +43,8 @@ export async function POST(req: NextRequest) {
     // Read file buffer
     const cvBuffer = Buffer.from(await cv.arrayBuffer());
 
-    const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST,
-      port: Number(process.env.SMTP_PORT) || 587,
-      secure: process.env.SMTP_SECURE === 'true',
-      auth: {
-        user: process.env.SMTP_USER,
-        pass: process.env.SMTP_PASS,
-      },
-    });
-
-    await transporter.sendMail({
-      from: `"Kautilya Careers" <${process.env.SMTP_USER}>`,
+    await sendMail({
+      from: 'Kautilya Careers',
       to: process.env.CAREERS_EMAIL || 'careers@kautilya-pe.com',
       cc: ['dev@pocket-fund.com', 'adityanegi@kautilya-pe.com'],
       replyTo: email,
@@ -74,7 +64,6 @@ export async function POST(req: NextRequest) {
         {
           filename: cv.name,
           content: cvBuffer,
-          contentType: cv.type,
         },
       ],
     });

@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { sendMail } from '@/lib/mail';
 
 export async function POST(req: NextRequest) {
   try {
@@ -23,18 +23,8 @@ export async function POST(req: NextRequest) {
     // Visitor input goes into an HTML email.
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 
-    const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST,
-      port: Number(process.env.SMTP_PORT) || 587,
-      secure: process.env.SMTP_SECURE === 'true',
-      auth: {
-        user: process.env.SMTP_USER,
-        pass: process.env.SMTP_PASS,
-      },
-    });
-
-    await transporter.sendMail({
-      from: `"Kautilya" <${process.env.SMTP_USER}>`,
+    await sendMail({
+      from: 'Kautilya',
       to: process.env.CONTACT_EMAIL || 'DealDesk@kautilya.pe',
       replyTo: email,
       subject: `${seller ? 'Seller enquiry' : 'Acquisition Thesis Inquiry'}: ${name}`,

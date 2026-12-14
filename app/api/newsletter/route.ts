@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { sendMail } from '@/lib/mail';
 
 const BEEHIIV_API_KEY = process.env.BEEHIIV_API_KEY;
 const BEEHIIV_PUBLICATION_ID = process.env.BEEHIIV_PUBLICATION_ID;
@@ -44,18 +44,8 @@ export async function POST(req: NextRequest) {
     // Internal notification is best-effort — a failure here shouldn't fail
     // the signup itself, since the subscriber is already in Beehiiv.
     try {
-      const transporter = nodemailer.createTransport({
-        host: process.env.SMTP_HOST,
-        port: Number(process.env.SMTP_PORT) || 587,
-        secure: process.env.SMTP_SECURE === 'true',
-        auth: {
-          user: process.env.SMTP_USER,
-          pass: process.env.SMTP_PASS,
-        },
-      });
-
-      await transporter.sendMail({
-        from: `"Kautilya India Deal Sheet" <${process.env.SMTP_USER}>`,
+      await sendMail({
+        from: 'Kautilya India Deal Sheet',
         to: process.env.NEWSLETTER_EMAIL || 'newsletter@kautilya-pe.com',
         subject: `Newsletter Signup: ${email}`,
         html: `
