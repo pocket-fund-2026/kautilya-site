@@ -5,7 +5,7 @@ import { BUY_SIDE_FAQS } from './buySideFaqs';
 export const metadata: Metadata = {
   title: { absolute: 'Buy-Side M&A Advisory Services in India | Kautilya Approach' },
   description:
-    'Kautilya is a buy-side M&A advisory firm in India. Five-phase process from mandate to close: off-market sourcing, 10,000+ founders contacted, diligence delivered in under 15 days.',
+    'Buy-side M&A advisory in India: a five-phase process from mandate to close, with off-market sourcing, 10,000+ founders contacted and diligence in under 15 days.',
   keywords: [
     'M&A methodology India', 'acquisition process', 'buy-side deal sourcing process',
     'lower middle market acquisition process', 'private equity deal sourcing methodology',

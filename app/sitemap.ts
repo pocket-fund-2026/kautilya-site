@@ -47,7 +47,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${WWW}/portfolio`,
       changeFrequency: 'monthly',
       priority: 0.9,
-      lastModified: '2026-09-28',
+      lastModified: '2026-12-14',
       images: [
         `${WWW}/images/portfolio-logos/inspire3.webp`,
         `${WWW}/images/portfolio-logos/borderless.webp`,
@@ -79,7 +79,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${WWW}/team`,
       changeFrequency: 'monthly',
       priority: 0.6,
-      lastModified: '2026-09-28',
+      lastModified: '2026-12-14',
       images: [
         `${WWW}/images/aum.webp`,
         `${WWW}/images/aditya.webp`,
@@ -89,7 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${WWW}/team/dev-shah`,
       changeFrequency: 'monthly',
       priority: 0.6,
-      lastModified: '2026-12-09',
+      lastModified: '2026-12-14',
       images: [`${WWW}/images/Dev.webp`],
     },
     // /careers now 307s to hirepeanalyst.com — a redirecting URL in the sitemap
@@ -132,7 +132,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${WWW}/blog/${slug}`,
       changeFrequency: 'monthly' as const,
       priority: 0.8,
-      lastModified: meta.datePublished,
+      lastModified: meta.dateModified ?? meta.datePublished,
     };
   });
 

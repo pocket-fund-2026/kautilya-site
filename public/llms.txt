@@ -197,6 +197,7 @@ Forensic due diligence is a transaction-level audit of a target business's finan
 - [Buying a Family-Owned Business in India: What First-Time Buyers Need to Know](https://www.kautilya-pe.com/blog/buying-family-owned-business-india): Succession dynamics, informal financial records, and diligence red flags specific to family-owned acquisition targets.
 - [Analyst Diaries: How I Built Kautilya's SEO From Zero](https://www.kautilya-pe.com/blog/analyst-diaries-kautilya-seo-from-zero): How Kautilya built SEO from zero for a buy-side firm: 30 competitors studied, three sites with separate jobs, how to read Search Console data, and early results.
 - [What Is Micro Private Equity? How Bootstrapped Buyouts Work](https://www.kautilya-pe.com/blog/what-is-micro-private-equity-how-bootstrapped-buyouts-work): Micro PE defined ($100K–$5M revenue), how bootstrapped buyouts are structured, with closed-deal numbers.
+- [How to Buy a Business With No Money Down](https://www.kautilya-pe.com/blog/how-to-buy-a-business-with-no-money-down): The cash a $1M to $5M business needs under the 2026 SBA rules, how a standby seller note works, and where the rest can come from.
 
 ## Newsletter Articles
 

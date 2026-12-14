@@ -4,7 +4,7 @@ import TeamContent from './TeamContent';
 export const metadata: Metadata = {
   title: { absolute: 'Team | Kautilya | M&A Advisory Specialists' },
   description:
-    'Meet the Kautilya team: analysts, operators, and M&A specialists who have sourced and closed acquisitions across SaaS, digital media, mobile apps, and professional services.',
+    'Meet the Kautilya team: analysts, operators and M&A specialists who source and close acquisitions across SaaS, digital media, mobile apps and services.',
   keywords: [
     'Kautilya team', 'M&A advisory team India', 'buy-side advisory analysts',
     'acquisition specialist India', 'due diligence analysts India',
