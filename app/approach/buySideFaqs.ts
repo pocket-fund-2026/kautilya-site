@@ -1,6 +1,11 @@
 // Facts below are taken only from statements already published on /approach, /faq and /portfolio.
 export const BUY_SIDE_FAQS: { question: string; answer: string }[] = [
   {
+    question: 'What does buy-side M&A support in India include?',
+    answer:
+      'Support for the acquirer at every step: defining what to buy, building a list of target companies, contacting founders directly, screening what comes back, running due diligence, structuring the offer and helping through closing and handover.',
+  },
+  {
     question: 'What does a buy-side M&A advisory firm in India do?',
     answer:
       'A buy-side advisor works for the acquirer, not the seller. Kautilya defines the acquisition mandate, builds a proprietary target universe, runs founder outreach, screens deals, coordinates forensic due diligence across 8 workstreams, helps structure and negotiate the offer, and supports closing and the handover afterwards.',

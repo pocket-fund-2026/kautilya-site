@@ -266,7 +266,7 @@ export default function BlogHowToBuyABusinessWithNoMoneyDown() {
 
       <article className="story-body">
 
-<p><strong>The short answer:</strong> You can’t buy with literally $0 of anyone’s money. A first acquisition with an SBA loan now needs 10% equity. Your own cash can be as low as <strong>5%</strong> if the seller carries the other 5%. Getting to <strong>$0 of your own cash</strong> means an investor puts it in, and they’ll own part of the business.</p>
+<p><strong>The short answer:</strong> You can’t buy a business with no money down if that means $0 of anyone’s money. A first acquisition with an SBA loan now needs 10% equity. Your own cash can be as low as <strong>5%</strong> if the seller carries the other 5%. Getting to <strong>$0 of your own cash</strong> means an investor puts it in, and they’ll own part of the business.</p>
 <p>You can take over a $2 million business that earns $500,000 a year with about $110,000 of your own money. That’s not a YouTube trick. It’s the standard SBA structure Mark Fleming’s firm uses on almost every first deal. What did stop working is the version the videos sell: zero down. That ended on 1 October 2026.</p>
 <p>This post is for the person still in a corporate job, with some savings, wondering whether buying a business is realistic. It mixes what Mark told us on <em>Inside Micro PE</em> (he has closed more than 20 acquisitions and advised on about 40 through his firm, Owner Actions) with the current SBA rules and our own numbers, so you can work out what you’d actually need.</p>
 

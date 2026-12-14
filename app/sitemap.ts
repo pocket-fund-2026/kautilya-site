@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${WWW}/approach`,
       changeFrequency: 'monthly',
       priority: 0.9,
-      lastModified: '2026-12-09',
+      lastModified: '2026-12-14',
       images: [`${WWW}/opengraph-image`],
     },
     {

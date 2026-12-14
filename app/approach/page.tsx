@@ -193,7 +193,7 @@ const speakableSchema = {
   '@type': 'WebPage',
   name: 'Buy-Side M&A Advisory Services in India | Kautilya Approach',
   url: `${BASE}/approach`,
-  dateModified: '2026-12-09',
+  dateModified: '2026-12-14',
   speakable: {
     '@type': 'SpeakableSpecification',
     cssSelector: ['h1', 'h2', 'h3', '.section-body', '.tab-title'],

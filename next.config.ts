@@ -68,6 +68,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: '/newsletter/how-to-buy-a-business-with-no-money-down', destination: '/blog/how-to-buy-a-business-with-no-money-down', permanent: true },
       // Domain redirects (apex/old hosts to www.kautilya-pe.com) are handled in Vercel project settings.
       // Careers moved off-domain to the hiring funnel (hirepeanalyst.com).
       // Temporary (307) on purpose: the JobPosting structured data and ~60 careers

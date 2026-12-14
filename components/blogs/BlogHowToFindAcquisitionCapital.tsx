@@ -351,6 +351,7 @@ export default function BlogHowToFindAcquisitionCapital() {
           banking systems restrict lending directly against the acquisition of shares, which
           removes the most obvious workaround before you reach it.
         </p>
+        <p>If you came here asking <a href="/blog/how-to-buy-a-business-with-no-money-down">how to buy a business with no money down</a>, note that the low-cash American version relies on SBA lending.</p>
         <p>So the American structure of roughly 10% buyer equity, 90% cheap amortising debt has no counterpart in most markets. What you have access to instead:</p>
         <ul className="constraint-list">
           <li><strong>Asset-backed lending</strong> against land, buildings, and machinery, which works only where the target owns hard assets and the seller permits the charge.</li>

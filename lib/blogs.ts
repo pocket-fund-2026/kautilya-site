@@ -373,7 +373,7 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
       'How a sell-side M&A advisor runs a company sale, what they charge, and how a buyer should handle the teaser, CIM, IOI, LOI and auction at each stage.',
     author: 'Dev Shah',
     datePublished: '2026-09-16',
-    dateModified: '2026-12-02',
+    dateModified: '2026-12-14',
     category: 'Seller Guides',
     readTime: '11 min',
     wordCount: 3250,
@@ -413,6 +413,10 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
       {
         q: 'What is sell-side advisory in India?',
         a: 'It is an M&A advisor representing the owner of an Indian company in a sale: valuation, marketing materials, confidential buyer outreach, negotiation and closing. The process matches the global one, but listed targets, very large deals, foreign buyers and schemes of arrangement bring SEBI, CCI, FEMA and NCLT rules into the timeline. Most unlisted private sales fall below those triggers.',
+      },
+      {
+        q: 'How do I hire an investment banker to sell a company in India?',
+        a: 'Shortlist two or three advisors who have closed sales of companies your size in your industry, ask each who would buy it and why, then compare written terms: retainer, success fee, exclusivity period and the tail clause. Sign only after speaking to past clients.',
       },
       {
         q: 'Does the sell-side advisor work for the buyer?',

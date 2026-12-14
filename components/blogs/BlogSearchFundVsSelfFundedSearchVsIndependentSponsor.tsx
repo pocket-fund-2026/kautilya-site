@@ -466,6 +466,7 @@ export default function BlogSearchFundVsSelfFundedSearchVsIndependentSponsor() {
 </ul>
 </div>
 
+        <p>If you are funding the purchase yourself, see <a href="/blog/how-to-buy-a-business-with-no-money-down">how to buy a business with no money down</a> and what still has to be paid in cash.</p>
         <p className="related-reading">Related reading: how a buyer is advised, in our guide to <Link href="/blog/buy-side-m-a-advisory-what-it-is-and-how-it-works">buy-side M&amp;A advisory</Link>, and the cash-light route in <Link href="/blog/how-to-buy-a-business-with-no-money-down">buying a business with no money down</Link>.</p>
 
         <div className="story-coda">

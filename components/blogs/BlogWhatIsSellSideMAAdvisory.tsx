@@ -238,18 +238,20 @@ export default function BlogWhatIsSellSideMAAdvisory() {
         <div className="subtitle">
           How sell-side advisors run a company sale, what they charge, and what a buyer should do at each stage
         </div>
-        <p className="blog-author-byline">By <a href="/team">Dev Shah</a>&nbsp;&nbsp;·&nbsp;&nbsp;16 September 2026&nbsp;&nbsp;·&nbsp;&nbsp;Updated 2 December 2026</p>
+        <p className="blog-author-byline">By <a href="/team">Dev Shah</a>&nbsp;&nbsp;·&nbsp;&nbsp;16 September 2026&nbsp;&nbsp;·&nbsp;&nbsp;Updated 14 December 2026</p>
         <div className="hero-line" />
       </div>
 
       {/* ── Body: uses .story-body, .constraint-list, .story-coda ── */}
       <article className="story-body">
         <p>
-          Sell side advisory (also called sell-side M&amp;A advisory) means hiring someone to
-          represent you when you sell your company — finding buyers, running negotiations, and
-          closing the deal. The advisor works for the seller, is usually paid a retainer plus a
-          success fee at closing, and is most useful when your company is large enough to attract
-          several competing buyers.
+          Sell side advisory in India means an M&amp;A advisor represents the owner of an Indian
+          company in selling it: valuing the business, approaching buyers, negotiating and closing
+          the deal. The advisor works for the seller and is usually paid a retainer plus a success
+          fee. It is a large market: India&apos;s M&amp;A deal value reached US$123.8 billion in 2025,
+          up 18% on 2024,{' '}
+          <a href="https://www.ey.com/en_in/insights/mergers-acquisitions/how-selective-investing-shaped-india-s-m-a-deals-in-2025" target="_blank" rel="noopener noreferrer">according to EY</a>. A full
+          advisory process is most useful when several buyers are likely to compete for your company.
         </p>
         <p>
           Most content on this topic is published by advisory firms as marketing for their own
@@ -459,6 +461,36 @@ export default function BlogWhatIsSellSideMAAdvisory() {
             </tbody>
           </table>
         </div>
+
+        <h2>How to Hire an Investment Banker to Sell a Company in India</h2>
+        <p>
+          To hire an investment banker to sell a company in India, shortlist two or three advisors
+          who have closed sales of companies your size in your industry, ask each one who would buy
+          your business and why, then compare written terms before signing: retainer, success fee,
+          exclusivity and the tail clause. For scale, India&apos;s M&amp;A deal value was US$123.8 billion
+          in 2025 (<a href="https://www.ey.com/en_in/insights/mergers-acquisitions/how-selective-investing-shaped-india-s-m-a-deals-in-2025" target="_blank" rel="noopener noreferrer">EY</a>), but that total
+          includes very large deals, so ask each advisor about closed sales near your size.
+        </p>
+        <div className="table-wrap">
+          <table className="deal-table">
+            <thead>
+              <tr><th>What to check</th><th>Good sign</th><th>Warning sign</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Closed sales</td><td data-label="Good sign">Names deals near your size and lets you speak to those sellers</td><td data-label="Warning sign">Lists only announcements or very large deals</td></tr>
+              <tr><td>Buyer list</td><td data-label="Good sign">Specific buyers with a reason for each</td><td data-label="Warning sign">A promise of a wide database</td></tr>
+              <tr><td>Who does the work</td><td data-label="Good sign">The senior person you met stays on your sale</td><td data-label="Warning sign">You are handed to a junior team after signing</td></tr>
+              <tr><td>Fees</td><td data-label="Good sign">Modest retainer, success fee paid at closing, both in writing</td><td data-label="Warning sign">Large upfront fee with little tied to closing</td></tr>
+              <tr><td>Exclusivity and tail</td><td data-label="Good sign">A fixed term, and a tail limited to buyers the advisor actually introduced</td><td data-label="Warning sign">Open-ended term, or a fee on any later sale</td></tr>
+              <tr><td>Conflicts</td><td data-label="Good sign">States whether it is paid by any buyer</td><td data-label="Warning sign">Collects fees from both sides without telling you</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          You do not have to hire a bank. For a smaller sale an M&amp;A advisor or business broker may
+          fit better, and with one buyer already at the table a lawyer and an independent valuation
+          can be enough. The comparison below sets out the difference.
+        </p>
 
         <h2>How Much Does a Sell-Side Advisor Cost?</h2>
         <p>
@@ -679,6 +711,10 @@ export default function BlogWhatIsSellSideMAAdvisory() {
             <p className="blog-faq-a">It is an M&amp;A advisor representing the owner of an Indian company in a sale: valuation, marketing materials, confidential buyer outreach, negotiation and closing. The process matches the global one, but listed targets, very large deals, foreign buyers and schemes of arrangement bring SEBI, CCI, FEMA and NCLT rules into the timeline. Most unlisted private sales fall below those triggers.</p>
           </div>
           <div className="blog-faq-item">
+            <div className="blog-faq-q">How do I hire an investment banker to sell a company in India?</div>
+            <p className="blog-faq-a">Shortlist two or three advisors who have closed sales of companies your size in your industry, ask each who would buy it and why, then compare written terms: retainer, success fee, exclusivity period and the tail clause. Sign only after speaking to past clients.</p>
+          </div>
+          <div className="blog-faq-item">
             <div className="blog-faq-q">Does the sell-side advisor work for the buyer?</div>
             <p className="blog-faq-a">No. The sell-side advisor is hired and paid by the seller, and the success fee usually rises with the sale price. Treat their numbers as the seller&apos;s case, and check every important figure against the underlying statements yourself.</p>
           </div>
@@ -736,6 +772,9 @@ export default function BlogWhatIsSellSideMAAdvisory() {
         <div className="sources-appendix">
           <div className="phase-label" style={{ marginBottom: 20 }}>Sources &amp; Method</div>
           <h3>Reference material</h3>
+          <ul>
+            <li>EY India, <a href="https://www.ey.com/en_in/insights/mergers-acquisitions/how-selective-investing-shaped-india-s-m-a-deals-in-2025" target="_blank" rel="noopener noreferrer">How selective investing shaped India&apos;s M&amp;A deals in 2025</a> (20 April 2026; accessed 14 December 2026). Source of the US$123.8 billion total and 18% growth.</li>
+          </ul>
           <ul>
             <li>Wikipedia, &ldquo;Lehman Formula&rdquo;, <a href="https://en.wikipedia.org/wiki/Lehman_Formula" target="_blank" rel="noopener noreferrer">en.wikipedia.org/wiki/Lehman_Formula</a> (accessed 17 October 2026). Source of the 5%/4%/3%/2%/1% tiers. The dollar fee column and the $5 million example are Kautilya&apos;s arithmetic on those tiers.</li>
           </ul>
