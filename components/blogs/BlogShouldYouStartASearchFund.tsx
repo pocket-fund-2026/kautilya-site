@@ -243,7 +243,7 @@ export default function BlogShouldYouStartASearchFund() {
 
 <p>Search fund series, Part 4. Previous: <Link href="/blog/search-fund-vs-self-funded-search-vs-independent-sponsor">Traditional, Self-Funded or Sponsored Search?</Link></p>
 <p><strong>Should you start a search fund? Only if a two-year search with roughly even odds of ending in a deal wouldn&apos;t sink you, you&apos;d be a believable CEO of the business you want to buy, and your family is on board.</strong> That&apos;s the short answer.</p>
-<p>The longer one starts with a number most search fund pitches leave out. Of the US and Canadian search funds launched between 2021 and 2024 that have finished searching, 48% bought a company. For funds launched between 2007 and 2010, it was 86%.</p>
+<p>The longer one starts with a number most search fund pitches leave out. Of the US and Canadian search funds launched between 2021 and 2024 that have finished searching, <a href="https://www.gsb.stanford.edu/faculty-research/case-studies/2026-search-fund-study-selected-observations" target="_blank" rel="noopener noreferrer">48% bought a company</a>. For funds launched between 2007 and 2010, it was 86%.</p>
 <p>So before you hand in your notice, give yourself ten minutes with the 20 questions below. They&apos;re built on the 2026 studies from Stanford, Yale and IESE, and on what we&apos;ve seen working with searchers.</p>
 
 <div className="key-takeaways">
@@ -261,20 +261,20 @@ export default function BlogShouldYouStartASearchFund() {
 <thead><tr><th>Group</th><th>Bought a company</th><th>Source</th></tr></thead>
 <tbody>
 <tr><td>Funds launched 2007 to 2010</td><td>86%</td><td>Stanford, 2026</td></tr>
-<tr><td>All concluded US and Canadian funds</td><td>58%</td><td>Stanford, 2026</td></tr>
+<tr><td>All concluded US and Canadian funds</td><td>58%</td><td><a href="https://www.gsb.stanford.edu/faculty-research/case-studies/2026-search-fund-study-selected-observations" target="_blank" rel="noopener noreferrer">Stanford, 2026</a></td></tr>
 <tr><td>Concluded funds launched 2021 to 2024</td><td>48%</td><td>Stanford, 2026</td></tr>
-<tr><td>Recent run rate (estimate)</td><td>About 40%</td><td>Yale SOM, 2026</td></tr>
-<tr><td>Concluded international searches</td><td>73%</td><td>IESE, 2026</td></tr>
+<tr><td>Recent run rate (estimate)</td><td>About 40%</td><td><a href="https://som.yale.edu/sites/default/files/2026-07/The%20Pernicious%20Effects%20of%20Falling%20Acquisition%20Rates%20in%20the%20ETA%20Ecosystem.pdf" target="_blank" rel="noopener noreferrer">Yale SOM, 2026</a></td></tr>
+<tr><td>Concluded international searches</td><td>73%</td><td><a href="https://www.iese.edu/media/research/pdfs/ST-0689-E" target="_blank" rel="noopener noreferrer">IESE, 2026</a></td></tr>
 </tbody>
 </table>
 </div>
-<p>Yale&apos;s researchers think the drop comes from more searchers going after the same businesses, better-informed sellers and acquisition capital that is harder to raise. Their maths is blunt. At a 70% acquisition rate, searching pays a little better than staying in a normal job. Below about 50%, it pays worse.</p>
+<p><a href="https://som.yale.edu/sites/default/files/2026-07/The%20Pernicious%20Effects%20of%20Falling%20Acquisition%20Rates%20in%20the%20ETA%20Ecosystem.pdf" target="_blank" rel="noopener noreferrer">Yale&apos;s researchers</a> think the drop comes from more searchers going after the same businesses, better-informed sellers and acquisition capital that is harder to raise. Their maths is blunt. At a 70% acquisition rate, searching pays a little better than staying in a normal job. Below about 50%, it pays worse.</p>
 <p>Mark Fleming made a similar point when he came on Inside Micro PE. Mark has closed more than 20 acquisitions through Owner Actions, and his view is that the number of searchers will keep growing while completed deals won&apos;t keep up, because banks and the SBA have tightened and credit decides how many buyers actually close.</p>
 <p>Outside North America the odds look better, though IESE&apos;s figure only counts searches that are already over.</p>
 <h2>How much do search fund CEOs make?</h2>
 <p><strong>Less than the headlines suggest, and the range is wide.</strong></p>
-<p>While you search, a traditional fund pays you a salary out of search capital. Stanford found searchers raised a median $550,000 each in 2024 and 2025 to cover that and their costs.</p>
-<p>After the deal, a 2026 Yale study of 181 CEOs whose companies were later sold found a median salary of $200,000 and a median payout at exit of $6.0 million before tax. About one in five got less than $1 million at exit. On salary, the middle half earned between $162,000 and $250,000, against a median $150,000 in their previous job, and 28% took a pay cut. Remember who&apos;s in that sample: people who bought a company and got to a sale. Searchers who never bought anything aren&apos;t counted.</p>
+<p>While you search, a traditional fund pays you a salary out of search capital. Stanford found searchers <a href="https://www.gsb.stanford.edu/faculty-research/case-studies/2026-search-fund-study-selected-observations" target="_blank" rel="noopener noreferrer">raised a median $550,000 each</a> in 2024 and 2025 to cover that and their costs.</p>
+<p>After the deal, <a href="https://som.yale.edu/sites/default/files/2026-08/How%20Are%20ETA%20CEOs%20Really%20Faring.pdf" target="_blank" rel="noopener noreferrer">a 2026 Yale study of 181 CEOs</a> whose companies were later sold found a median salary of $200,000 and a median payout at exit of $6.0 million before tax. About one in five got less than $1 million at exit. On salary, the middle half earned between $162,000 and $250,000, against a median $150,000 in their previous job, and 28% took a pay cut. Remember who&apos;s in that sample: people who bought a company and got to a sale. Searchers who never bought anything aren&apos;t counted.</p>
 <p>The finding we&apos;d pay most attention to is that the size of the business mattered more than the size of your stake. CEOs who bought a company with $2.5 million to $5 million of EBITDA took home a median $8.0 million, against $3.3 million for those who bought below $2.5 million. Self-funded CEOs owned far more of their companies, a median 75% against 18.5%, and still didn&apos;t come out ahead. Our comparison of <Link href="/blog/search-fund-vs-self-funded-search-vs-independent-sponsor">traditional vs self-funded search</Link> shows how each model splits the money.</p>
 <h2>The Searcher Readiness Scorecard</h2>
 <p>Give yourself 2 for a clear yes, 1 for partly (or yes, with a fix you can make in three months) and 0 for no. If you&apos;re self-funding, read &quot;salary&quot; as household income.</p>
@@ -302,7 +302,7 @@ export default function BlogShouldYouStartASearchFund() {
 </tbody>
 </table>
 </div>
-<p>Stanford&apos;s median from launch to deal is about 20 months, which is why question 5 says 24.</p>
+<p>Stanford&apos;s median from launch to deal is <a href="https://www.gsb.stanford.edu/insights/search-funds-keep-offering-proven-path-ownership" target="_blank" rel="noopener noreferrer">about 20 months</a>, which is why question 5 says 24.</p>
 <h3>Skills</h3>
 <div className="deal-table-wrap">
 <table className="deal-table">
@@ -356,7 +356,7 @@ export default function BlogShouldYouStartASearchFund() {
 </div>
 <p>If you dropped points on Time, take it seriously. In the 2026 figures, the gap between fast and slow searchers is bigger than the gap for partners or for experience.</p>
 <h2>How can you improve your odds?</h2>
-<p><strong>Mostly by moving faster than feels comfortable. Among funds launched from 2021 to 2024, searchers who signed an LOI within six months bought a company 74% of the time, against 48% for the group as a whole, and 65% if they signed within a year.</strong> IESE saw the same thing internationally: searchers who bought usually had a first LOI by month six, and those who didn&apos;t got there around month eight.</p>
+<p><strong>Mostly by moving faster than feels comfortable. Among funds launched from 2021 to 2024, searchers who signed an LOI within six months bought a company 74% of the time, against 48% for the group as a whole, and 65% if they signed within a year.</strong> <a href="https://www.iese.edu/media/research/pdfs/ST-0689-E" target="_blank" rel="noopener noreferrer">IESE saw the same thing internationally</a>: searchers who bought usually had a first LOI by month six, and those who didn&apos;t got there around month eight.</p>
 <p>Partners help too. Partnered searches bought a company 58% of the time against 43% for solo searchers. So does experience: people with more than two years of work behind them after graduating got to a deal 55% of the time, against 40% for those with a year or less. We looked at <Link href="/blog/do-you-need-an-mba-for-a-search-fund-a-20-deal-buyer-vs-the-data">whether you need an MBA for a search fund</Link> in a separate post.</p>
 <p>And expect deals to fall apart. Searchers who bought in 2024 and 2025 signed 2.5 LOIs on average for every deal they closed, and when an LOI fell through, 79% said something found in due diligence was part of the reason.</p>
 <p>Mark&apos;s own first deal shows why size matters. It was a small cleaning franchise run by his brother and sister-in-law. He&apos;d pointed out a lot of its problems before they bought it, but his brother was keen, they went ahead, and it turned out to be too small to run well. Owner Actions now models three to five businesses a day, and Mark reckons maybe 1% of what&apos;s out there is worth buying. His test for backing an operator is close to question 12: your resume should look like the resume of someone they&apos;d hire as CEO of that company.</p>

@@ -11,7 +11,7 @@ export default function NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell15
 
   const shareTwitter = useCallback(() => {
     const url = encodeURIComponent(window.location.href);
-    const text = encodeURIComponent("Why ITC Hotels' Stock Fell 5% on a ₹ 155 Crore Hotel Deal | Kautilya, via @microsearchfund");
+    const text = encodeURIComponent("ITC Hotels' Stock Fell 5% the Day of Its ₹ 155 Crore Hotel Deal | Kautilya, via @microsearchfund");
     window.open(`https://twitter.com/intent/tweet?url=${url}&text=${text}`, '_blank');
   }, []);
 
@@ -21,7 +21,7 @@ export default function NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell15
   }, []);
 
   const shareEmail = useCallback(() => {
-    const subject = encodeURIComponent("Why ITC Hotels' Stock Fell 5% on a ₹ 155 Crore Hotel Deal | Kautilya");
+    const subject = encodeURIComponent("ITC Hotels' Stock Fell 5% the Day of Its ₹ 155 Crore Hotel Deal | Kautilya");
     const body = encodeURIComponent(`Thought you'd find this useful: ${window.location.href}`);
     window.location.href = `mailto:?subject=${subject}&body=${body}`;
   }, []);
@@ -200,41 +200,41 @@ export default function NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell15
           <span className="meta-tag">Deal Teardowns</span>
           <span className="meta-tag">6 min read</span>
         </div>
-        <h1>Why ITC Hotels&apos; Stock Fell 5% on a ₹ 155 Crore Hotel Deal | Kautilya</h1>
+        <h1>ITC Hotels&apos; Stock Fell 5% the Day of Its ₹ 155 Crore Hotel Deal | Kautilya</h1>
         <p className="blog-author-byline">By <a href="/team">Kautilya PE</a>&nbsp;&nbsp;·&nbsp;&nbsp;2 December 2026</p>
         <div className="hero-line" />
       </div>
 
       <article className="story-body">
 
-<p>ITC Hotels&apos; stock fell about 5% most likely because investors judged how the cash was used, not its size. ITC paid ₹ 155 crore for GHK, owner of the Welcomhotel Ahmedabad it already managed. The deal is tiny against a ₹ 36,383 crore market value, and no RevPAR, occupancy or return figures were disclosed.</p>
+<p>ITC Hotels&apos; stock <a href="https://www.businesstoday.in/markets/stocks/story/itc-hotels-shares-tank-5-ghk-acquisition-q1-results-key-highlights-543368-2026-07-16" target="_blank" rel="noopener noreferrer">fell about 5% during trading on July 16, 2026</a>, the day it announced both this deal and its first-quarter results, so the fall cannot be pinned on the deal alone. Our reading is that investors also questioned how the cash was used, not its size. ITC paid <a href="https://www.itchotels.com/in/en/corporate/recent/ITC-Hotels-signs-definitive-agreement-for-strategic-acquisition-of-a-130-key-operating-hotel-in-Ahmedabad-vibrant-commercial-hub" target="_blank" rel="noopener noreferrer">₹ 155 crore</a> for GHK, owner of the Welcomhotel Ahmedabad it already managed. The deal is tiny against a ₹ 36,383 crore market value, and no RevPAR, occupancy or return figures were disclosed.</p>
 
 <div className="key-takeaways">
 <div className="phase-label">Key Takeaways</div>
 <ul><li>ITC bought 100% of GHK, owner of the 130-key Welcomhotel Ahmedabad, for ₹ 155 crore, about ₹ 1.19 crore per key.</li>
-<li>The stock fell about 5% on the July signing and about 3% on the September completion.</li>
+<li>The stock fell about 5% intraday on the July signing, which was also results day, and about 3% on the September completion.</li>
 <li>The deal is a managed-to-owned conversion: ITC swaps a fee for the hotel&apos;s whole profit, and takes on the risk.</li>
 <li>ITC says it is EPS-accretive in year one, but no return metrics were shown.</li></ul>
 </div>
 
 <h2>THE BIG IDEA</h2>
-<p><strong>ITC Hotels paid ₹ 155 crore to buy a hotel it was already running. It had managed the Welcomhotel in Ahmedabad for a fee for years; now it owns the building outright. The number is tiny for a company worth ₹ 36,000 crore, yet the stock fell about 5% when the deal was announced. The interesting question is not why ITC bought it. It is why the market disliked it.</strong></p>
+<p><strong>ITC Hotels paid ₹ 155 crore to buy a hotel it was already running. It had managed the Welcomhotel in Ahmedabad for a fee for years; now it owns the building outright. The number is tiny for a company worth ₹ 36,000 crore, yet the stock fell about 5% on the day the deal was announced. Quarterly results came out the same day, so the deal is only part of the story. The interesting question is why the market was cool on it.</strong></p>
 <div className="pull-quote">
-<p>The Welcomhotel Ahmedabad is a 130-room upper-upscale hotel on the Sabarmati Riverfront, owned by a company called GHK. ITC Hotels already operated it under a management contract, earning a fee. <strong>ITC bought 100% of GHK for ₹ 155 crore ($16.1M) on a cash-free, debt-free basis, converting a hotel it managed for a fee into one it owns outright.</strong> This is the smallest deal in this tracker, and a deliberately different kind: not an M&amp;A play or a PE buyout, but an operator taking ownership of an asset it already ran. The logic is the classic hotel playbook, manage first, then buy the ones worth owning, because an owner keeps the full profit and the property&apos;s appreciation, while a manager only takes a slice. It closed cleanly in six weeks. The one puzzle is the market&apos;s reaction: for a deal this immaterial, investors marked ITC down on both the signing and the close, an unusually cool response worth understanding.</p>
+<p>The Welcomhotel Ahmedabad is a 130-room upper-upscale hotel on the Sabarmati Riverfront, owned by a company called GHK. ITC Hotels already operated it under a management contract, earning a fee. <strong>ITC bought 100% of GHK for ₹ 155 crore ($16.1M) on a cash-free, debt-free basis, converting a hotel it managed for a fee into one it owns outright.</strong> This is the smallest deal in this tracker, and a deliberately different kind: not an M&amp;A play or a PE buyout, but an operator taking ownership of an asset it already ran. The logic is the classic hotel playbook, manage first, then buy the ones worth owning, because an owner keeps the full profit and the property&apos;s appreciation, while a manager only takes a slice. It closed cleanly in six weeks. The one puzzle is the market&apos;s reaction: for a deal this immaterial, investors marked ITC down on both the signing and the close, a cool response worth understanding. One caution: the July fall came on results day, so some of it may have nothing to do with the hotel.</p>
 </div>
 <ul className="constraint-list">
-<li><strong>The setup.</strong> The share purchase and subscription agreement was signed on July 16, 2026 and completed on September 1. ITC acquired 2,82,27,741 shares of GHK, a mix of 1,54,54,545 new shares subscribed and 1,27,73,196 bought from existing holders, giving it 100% and making GHK a wholly owned subsidiary.<ul className="constraint-list">
+<li><strong>The setup.</strong> The share purchase and subscription agreement was signed on July 16, 2026 and completed on September 1. ITC acquired <a href="https://www.businesstoday.in/markets/stocks/story/itc-hotels-shares-in-focus-on-completion-of-ghk-hospitality-acquisition-key-details-552706-2026-09-02" target="_blank" rel="noopener noreferrer">2,82,27,741 shares of GHK</a>, a mix of 1,54,54,545 new shares subscribed and 1,27,73,196 bought from existing holders, giving it 100% and making GHK a wholly owned subsidiary.<ul className="constraint-list">
 <li>In plain terms, a managed hotel versus an owned one: under a management contract, an operator runs the hotel for the owner and takes a fee, usually a percentage of revenue, without owning the building or bearing its ups and downs. An owner keeps the hotel&apos;s whole profit and any rise in the property&apos;s value, and carries the risk that goes with them.</li>
 </ul></li>
 <li><strong>The move.</strong> ITC was already the operator, so this was a conversion, not a new relationship. It paid about ₹ 1.19 crore per room, competitive for an upper-upscale hotel in a major Indian city, in Ahmedabad, a market ITC calls one of India&apos;s fastest-growing, lifted by GIFT City, the Dholera corridor and the world&apos;s largest cricket stadium. The company says the deal is earnings-accretive in its first full year. No competition-regulator clearance was needed at this size.</li>
-<li><strong>The point.</strong> Two lessons in one deal. For strategy: an operator converts a managed hotel to an owned one to capture the full economics, trading a small, safe fee for the whole profit and the property&apos;s appreciation, plus the risk. For deal-making: a small deal is not automatically well received, and the cool reaction here is a reminder that investors judge capital allocation on the return, not the size of the cheque.</li>
+<li><strong>The point.</strong> Two lessons in one deal. For strategy: an operator converts a managed hotel to an owned one to capture the full economics, trading a small, safe fee for the whole profit and the property&apos;s appreciation, plus the risk. For deal-making: a small deal is not automatically well received, and the cool reaction here fits the view that investors judge capital allocation on the return, not the size of the cheque.</li>
 </ul>
 <h3>The deal at a glance</h3>
 <div className="deal-table-wrap">
 <table className="deal-table">
 <thead><tr><th><strong>₹ 155 Cr</strong></th><th><strong>100%</strong></th><th><strong>130</strong></th><th><strong>~5%</strong></th></tr></thead>
 <tbody>
-<tr><td><strong>ENTERPRISE VALUE, ~$16.1M</strong></td><td><strong>OF THE HOTEL-OWNING COMPANY</strong></td><td><strong>KEYS, ~₹ 1.19 CR EACH</strong></td><td><strong>ITC STOCK FELL ON THE NEWS</strong></td></tr>
+<tr><td><strong>ENTERPRISE VALUE, ~$16.1M</strong></td><td><strong>OF THE HOTEL-OWNING COMPANY</strong></td><td><strong>KEYS, ~₹ 1.19 CR EACH</strong></td><td><strong>ITC STOCK FELL INTRADAY, ALSO RESULTS DAY</strong></td></tr>
 </tbody>
 </table>
 </div>
@@ -251,12 +251,12 @@ export default function NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell15
 <tr><td><strong>Enterprise value</strong></td><td>₹ 155 crore (~$16.1M), cash-free and debt-free. About ₹ 1.19 crore per key across the 130 rooms</td></tr>
 <tr><td><strong>Structure</strong></td><td>A 100% equity acquisition via a Share Purchase and Subscription Agreement, all cash: 1.55 crore new shares plus 1.28 crore bought from holders</td></tr>
 <tr><td><strong>The prior relationship</strong></td><td>ITC already ran the hotel under an Operating Services Agreement, so the deal converts a managed asset into an owned one</td></tr>
-<tr><td><strong>The hotel</strong></td><td>Upper-upscale, 130 keys, 8,500 sq ft of banqueting, a rooftop pool. FY26 revenue ₹ 35.16 crore, up from ₹ 31.23 crore</td></tr>
+<tr><td><strong>The hotel</strong></td><td>Upper-upscale, 130 keys, <a href="https://www.freepressjournal.in/business/itc-hotels-to-acquire-ahmedabad-property-for-155-crore-adds-130-key-welcomhotel-through-100-stake-buyout" target="_blank" rel="noopener noreferrer">8,500 sq ft of banqueting, a rooftop pool</a>. FY26 revenue <a href="https://www.businesstoday.in/markets/stocks/story/itc-hotels-shares-fall-3-amid-completion-of-ghk-hospitality-acquisition-552724-2026-09-02" target="_blank" rel="noopener noreferrer">₹ 35.16 crore, up from ₹ 31.23 crore</a></td></tr>
 <tr><td><strong>The location</strong></td><td>Ahmedabad, near the airport and the Narendra Modi Stadium, with GIFT City and the Dholera corridor as demand drivers</td></tr>
-<tr><td><strong>Signed → completed</strong></td><td>July 16, 2026 to September 1, 2026, 6:15 pm. No CCI filing was needed below the notification threshold</td></tr>
+<tr><td><strong>Signed → completed</strong></td><td>July 16, 2026 to September 1, 2026. No CCI filing was needed below the notification threshold</td></tr>
 <tr><td><strong>The guidance</strong></td><td>ITC says the deal is EPS-accretive in the first full year. No RevPAR, occupancy or return metrics were disclosed</td></tr>
-<tr><td><strong>The market reaction</strong></td><td>ITC Hotels stock fell ~5% on the July signing and ~3% on the September completion, an unusually cool response</td></tr>
-<tr><td><strong>The scale</strong></td><td>₹ 155 crore is immaterial against ITC Hotels&apos; ₹ 36,383 crore market value, so the reaction was about capital use, not size</td></tr>
+<tr><td><strong>The market reaction</strong></td><td>ITC Hotels stock fell ~5% intraday on the July signing, also the day of its Q1 FY27 results, and <a href="https://www.businesstoday.in/markets/stocks/story/itc-hotels-shares-fall-3-amid-completion-of-ghk-hospitality-acquisition-552724-2026-09-02" target="_blank" rel="noopener noreferrer">~3% on the September completion</a></td></tr>
+<tr><td><strong>The scale</strong></td><td>₹ 155 crore is immaterial against ITC Hotels&apos; ₹ 36,383 crore market value, so size alone does not explain the reaction</td></tr>
 <tr><td><strong>The broader push</strong></td><td>ITC recently also acquired The Zuri Kumarakom in Kerala, part of a wider move to grow its owned portfolio</td></tr>
 <tr><td><strong>Advisers</strong></td><td>CMS IndusLaw for ITC Hotels</td></tr>
 <tr><td><strong>Status (Sep 16, 2026)</strong></td><td>Completed. GHK is a wholly owned subsidiary; the first quarter with it consolidated is Q2 FY27</td></tr>
@@ -272,29 +272,30 @@ export default function NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell15
 <li><strong>The economics shift from a fee to the whole pie.</strong> As manager, ITC earned a percentage of revenue and bore none of the ownership risk. As owner, it keeps the full operating profit, benefits from higher room rates and occupancy, and gains any appreciation in the building, in a city with strong demand and little new supply. That is a materially larger economic stake, which is why an operator converts a managed hotel it is confident in.<ul className="constraint-list">
 <li>In plain terms, cost per key: the total price divided by the number of rooms, the standard way to compare hotel purchases. At ₹ 155 crore for 130 keys, ITC paid about ₹ 1.19 crore a room, a reasonable figure for an upper-upscale property in a Tier 1 city.</li>
 </ul></li>
-<li><strong>And the market, unusually, did not like it.</strong> For a deal worth less than half a percent of its market value, ITC&apos;s stock fell about 5% on the signing and another 3% on completion. That is a striking reaction to an immaterial purchase, and it says investors questioned the capital allocation, spending on a single owned hotel with no disclosed return metrics, not the size. The cool response, not the deal itself, is the most interesting thing here.</li>
+<li><strong>And the market, unusually, did not like it.</strong> For a deal worth less than half a percent of its market value, ITC&apos;s stock fell about 5% on the signing and another 3% on completion. The first fall has a second possible cause: ITC Hotels reported <a href="https://www.businesstoday.in/markets/stocks/story/itc-hotels-shares-tank-5-ghk-acquisition-q1-results-key-highlights-543368-2026-07-16" target="_blank" rel="noopener noreferrer">quarterly profit up 35% to ₹ 180.25 crore and flagged soft demand in April</a> the same day. Our reading is that investors also questioned the capital allocation, spending on a single owned hotel with no disclosed return metrics. That is an interpretation, not something the data proves.</li>
 </ul>
 <div className="pull-quote">
-<p><strong>Why it matters to you.</strong> Three portable lessons. If you operate an asset you do not own: converting a management contract into ownership captures the full economics of something you already understand, a lower-risk acquisition than buying a business you do not know. If you allocate capital: a small deal still has to clear the return bar, and the market will mark you down for spending on a low-return asset even when the amount is immaterial. And if you read a hotel deal: the cost per key tells you the price, but the absence of RevPAR or occupancy tells you what the buyer is not showing, which is often the return itself.</p>
+<p><strong>Why it matters to you.</strong> Three portable lessons. If you operate an asset you do not own: converting a management contract into ownership captures the full economics of something you already understand, a lower-risk acquisition than buying a business you do not know. If you allocate capital: a small deal still has to clear the return bar, and the market can mark you down for spending without showing the return, even when the amount is immaterial. And if you read a hotel deal: the cost per key tells you the price, but the absence of RevPAR or occupancy tells you what the buyer is not showing, which is often the return itself.</p>
 </div>
 <h2>FEATURED DEAL</h2>
 <h3>Why did ITC&apos;s stock fall on a ₹ 155 crore buy?</h3>
+<p>Two things hit the stock on July 16: the GHK deal and the June-quarter results. Nobody can split the 5% fall between them. What follows is our reading of the part the deal may explain.</p>
 <p><em>Real deal, signed July 16, 2026; completed September 1, 2026. Figures from ITC Hotels&apos; exchange filings and press reporting. No return metrics beyond &apos;EPS-accretive in the first full year&apos; were disclosed, standard for Indian hotel acquisitions. Not investment advice.</em></p>
 <p><strong>First, the puzzle</strong></p>
 <ul className="constraint-list">
 <li>₹ 155 crore is nothing to ITC Hotels. It is less than half a percent of the company&apos;s ₹ 36,383 crore market value, an amount a company this size would barely notice.</li>
 <li>The deal is also sensible on its face: ITC bought a hotel it already ran, in a growing city, at a competitive price per room, and called it earnings-accretive.</li>
-<li>Yet the stock fell about 5% on the signing and roughly 3% again on completion. For a purchase this immaterial and this logical, that is a genuinely cool reception, and it is worth understanding why.</li>
+<li>Yet the stock fell about 5% on the signing and roughly 3% again on completion. Results explain some of the first fall, perhaps most of it, but the second came on completion news. That is a cool reception, and it is worth understanding why.</li>
 </ul>
 <p><strong>The three-part answer</strong></p>
 <ul className="constraint-list">
-<li><strong>A small deal still has to clear the return bar.</strong> Investors judge an acquisition not by its size but by whether it earns more than the capital it uses. ITC put real cash into a single hotel, and the market was not persuaded the return justified it, especially with no RevPAR, occupancy or yield figures disclosed to make the case. When a company spends on an asset without showing the numbers that prove the return, investors fill the gap with doubt, however small the cheque.</li>
-<li><strong>Owning is riskier than managing, and the market noticed the shift.</strong> As a manager, ITC earned a safe fee with no capital at stake. As an owner, it now carries the hotel&apos;s full downside, occupancy swings, room-rate pressure, the capex an ageing property needs, concentrated in one asset in one city. Converting to ownership trades a low-risk fee for a higher-risk, higher-reward position, and some investors clearly preferred the asset-light fee. The dip is partly a vote for the safer model.</li>
-<li><strong>Capital-allocation signals matter more than deal economics.</strong> A ₹ 155 crore hotel will not move ITC&apos;s earnings much either way, so the market read the deal as a signal: will management keep spending shareholder cash buying single hotels off its own managed book? For a newly demerged, listed company still establishing its capital discipline, that signal carries weight beyond this one deal. The dip is less about Ahmedabad than about what it implies for the next ten.</li>
+<li><strong>A small deal still has to clear the return bar.</strong> Investors judge an acquisition not by its size but by whether it earns more than the capital it uses. ITC put real cash into a single hotel, and the market may not have been persuaded the return justified it, especially with no RevPAR, occupancy or yield figures disclosed to make the case. When a company spends on an asset without showing the numbers that prove the return, investors fill the gap with doubt, however small the cheque.</li>
+<li><strong>Owning is riskier than managing, and the market may have noticed the shift.</strong> As a manager, ITC earned a safe fee with no capital at stake. As an owner, it now carries the hotel&apos;s full downside, occupancy swings, room-rate pressure, the capex an ageing property needs, concentrated in one asset in one city. Converting to ownership trades a low-risk fee for a higher-risk, higher-reward position, and some investors may prefer the asset-light fee.</li>
+<li><strong>Capital-allocation signals matter more than deal economics.</strong> A ₹ 155 crore hotel will not move ITC&apos;s earnings much either way, so the market may have read the deal as a signal: will management keep spending shareholder cash buying single hotels off its own managed book? For a newly demerged, listed company still establishing its capital discipline, that signal carries weight beyond this one deal. If the deal did weigh on the stock, it was less about Ahmedabad than about what it implies for the next ten.</li>
 </ul>
 <p><em>The cool reception: ITC&apos;s stock fell on both the signing and the close of a deal too small to matter to its earnings. Sources: Upstox.</em></p>
 <div className="pull-quote">
-<p><strong>The signal most briefs miss.</strong> Do not read the stock dip as a verdict on this hotel; read it as a verdict on capital allocation. ₹ 155 crore cannot dent ITC&apos;s earnings, so the ~5% fall was not about the Welcomhotel&apos;s economics, it was investors questioning whether buying single owned hotels, with no return metrics shown, is the best use of a newly listed company&apos;s cash. When a tiny deal draws an outsized market reaction, the market is almost never reacting to the deal. It is reacting to what the deal says about how management will spend.</p>
+<p><strong>The signal most briefs miss.</strong> Do not read the stock dip as a verdict on this hotel. ₹ 155 crore cannot dent ITC&apos;s earnings, so the ~5% fall was not about the Welcomhotel&apos;s economics. It came on results day, and the deal raised a fair question on top: whether buying single owned hotels, with no return metrics shown, is the best use of a newly listed company&apos;s cash. When a tiny deal meets a big market move, first check what else came out that day. Then ask what the deal says about how management will spend.</p>
 </div>
 <h2>SECTOR SIGNAL</h2>
 <h3>Three things this deal confirms about Indian hospitality and owned-asset strategy</h3>
@@ -306,7 +307,7 @@ export default function NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell15
 </ul>
 <p><em>What the money buys: an upper-upscale hotel, in a prime riverfront location, with growing revenue. Sources: ITC Hotels filing.</em></p>
 <div className="pull-quote">
-<p><em><strong>Signal for advisors:</strong></em> <em>Two conversations this week. Any hotel operator running assets it does not own: converting a managed property to ownership captures the full economics of something you already understand, and ITC-GHK is the comp. And any client allocating capital in a listed company: a small deal still gets judged on return, so show the metrics that justify it, because the market will mark down capital spent without a visible payoff, however immaterial the sum.</em></p>
+<p><em><strong>Signal for advisors:</strong></em> <em>Two conversations this week. Any hotel operator running assets it does not own: converting a managed property to ownership captures the full economics of something you already understand, and ITC-GHK is the comp. And any client allocating capital in a listed company: a small deal still gets judged on return, so show the metrics that justify it, because the market can mark down capital spent without a visible payoff, however immaterial the sum.</em></p>
 </div>
 <h2>VALUATION PULSE</h2>
 <h3>Was ₹ 155 crore right for one hotel? Three ways to judge it, honestly</h3>
@@ -324,7 +325,7 @@ export default function NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell15
 <ul className="constraint-list">
 <li>What &apos;EPS-accretive&apos; means, and does not: it means the deal is expected to add to earnings per share in the first full year, so it should not dilute profit. It does not tell you the return on the capital, the yield, or how quickly the investment pays back, all of which stay undisclosed here.</li>
 </ul>
-<p><strong>The discipline.</strong> Judge this on what is shown, and be honest about what is not. The cost per key is competitive and the strategic logic, owning a hotel you already run in a growth city, is sound, so on the visible facts the deal is reasonable. But the return is genuinely not disclosed: no RevPAR, no occupancy, no yield, only a one-line promise of accretion. That opacity is standard for Indian hotel deals, but it is also, plausibly, part of why the market marked ITC down, because investors cannot verify the return and will not take it on trust. This is a defensible purchase whose economics are, by disclosure convention, taken partly on faith.</p>
+<p><strong>The discipline.</strong> Judge this on what is shown, and be honest about what is not. The cost per key is competitive and the strategic logic, owning a hotel you already run in a growth city, is sound, so on the visible facts the deal is reasonable. But the return is genuinely not disclosed: no RevPAR, no occupancy, no yield, only a one-line promise of accretion. That opacity is standard for Indian hotel deals, but it is also, plausibly, part of why the market was cool on the deal, because investors cannot verify the return. This is a defensible purchase whose economics are, by disclosure convention, taken partly on faith.</p>
 <div className="pull-quote">
 <p><strong>This issue.</strong> Watch three things. The Q2 FY27 results, the first with the Welcomhotel consolidated, which will start to show what the owned asset actually contributes. The capital-allocation pattern: whether ITC keeps buying single owned hotels off its managed book, and whether the market keeps marking those deals down, will say more than this one transaction. And any portfolio move: whether ITC eventually pools its owned hotels into a REIT or similar structure, which would make their economics public in a way a single subsidiary does not.</p>
 </div>
@@ -346,11 +347,11 @@ export default function NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell15
 <ul className="constraint-list">
 <li><strong>Step 1: Manage first, to learn the asset without risking capital.</strong> A management contract lets you run a property, see its real economics and judge its potential, without buying it. ITC operated the Welcomhotel for years before buying, so by the time it did, it knew exactly what it was getting. Use management as low-risk diligence: operate the asset, prove it out, then decide whether to own.</li>
 <li><strong>Step 2: Buy only where ownership beats the fee.</strong> Owning captures the full profit and appreciation but adds risk and ties up capital, so convert only where that trade is worth it, a strong hotel in a growing, supply-constrained market. ITC picked a property in a fast-growing city with little new supply, where an owned hotel can capture rising rates. Manage the many, own the few where the economics clearly favour it.</li>
-<li><strong>Step 3: Be ready to justify the return, not just the logic.</strong> A sound strategic rationale is not enough for the market; investors want the numbers that show the capital earns its keep. ITC gave the logic and a one-line accretion promise but no return metrics, and the stock fell. When you convert to ownership, show the yield and the payback, because capital allocation is judged on evidence, and its absence reads as doubt.</li>
+<li><strong>Step 3: Be ready to justify the return, not just the logic.</strong> A sound strategic rationale is not enough for the market; investors want the numbers that show the capital earns its keep. ITC gave the logic and a one-line accretion promise but no return metrics, and the stock got no support from the deal. When you convert to ownership, show the yield and the payback, because capital allocation is judged on evidence, and its absence reads as doubt.</li>
 </ul>
 <p><em>Where it leaves ITC: an owned asset in a growth city, EPS-accretive, but with the market&apos;s doubt and no return metrics shown. Sources: ITC Hotels filing.</em></p>
 <div className="pull-quote">
-<p><strong>Read this before you convert a managed asset to ownership.</strong> Three things decide whether it works: whether you know the asset well enough from operating it, whether owning genuinely beats the fee for that specific property, and whether you can show the return, not just the rationale. ITC scored on the first two, buying a hotel it knew in a growth market at a fair price per key, but stumbled on the third: with no return metrics disclosed, the market marked it down even on a trivial sum. The strategy is sound; the lesson is that capital allocation is judged on evidence. Not investment advice.</p>
+<p><strong>Read this before you convert a managed asset to ownership.</strong> Three things decide whether it works: whether you know the asset well enough from operating it, whether owning genuinely beats the fee for that specific property, and whether you can show the return, not just the rationale. ITC scored on the first two, buying a hotel it knew in a growth market at a fair price per key, but not on the third: no return metrics were disclosed, and the stock fell on both dates, though the first was also results day. The strategy is sound; the lesson is that capital allocation is judged on evidence. Not investment advice.</p>
 </div>
 <h2>LIVE MANDATE</h2>
 <p><strong>ACTIVE BUYER BRIEF · KPE-2026-001 · REPLY TO REFER</strong></p>
@@ -380,7 +381,7 @@ export default function NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell15
 </div>
 <div className="blog-faq-item">
 <div className="blog-faq-q">Why did ITC Hotels&apos; stock fall after the deal?</div>
-<p className="blog-faq-a">The stock fell about 5% on the July signing and about 3% on the September completion. The newsletter reads this as a verdict on capital allocation rather than on the hotel: no RevPAR, occupancy or return metrics were disclosed, owning is riskier than managing for a fee, and investors questioned whether buying single owned hotels is the best use of a newly listed company&apos;s cash.</p>
+<p className="blog-faq-a">The stock fell about 5% intraday on July 16, 2026, the day ITC Hotels announced the deal and its first-quarter results, and about 3% on the September completion. The July fall cannot be pinned on the deal alone. Our reading is that investors also questioned the use of cash: no RevPAR, occupancy or return metrics were disclosed, and owning is riskier than managing for a fee.</p>
 </div>
 <div className="blog-faq-item">
 <div className="blog-faq-q">What is the difference between a managed hotel and an owned hotel?</div>
@@ -399,7 +400,7 @@ export default function NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell15
 <div className="sources-appendix">
 <div className="phase-label" style={{ marginBottom: 20 }}>Sources &amp; Method</div>
 
-<p>Sources: ITC Hotels exchange filing (Jul 16, 2026) and completion filing (Sep 1, 2026) · BusinessToday, TradeBrains and InvestyWise (Sep 2026) · ScanX · Upstox · Screener.in · CMS IndusLaw deal note (Jul 29, 2026). Dollar figures per the sources&apos; conversion (~₹ 96 to the dollar). The ~₹ 1.19 crore-per-key figure is derived from the price and room count; the GHK revenue trend and the stock reactions are press-reported. No RevPAR, occupancy or return metrics were disclosed, standard for Indian hotel acquisitions, so no return can be computed. Booking platforms list 131 rooms against the official 130-key filing, a minor variance.</p>
+<p>Sources: ITC Hotels exchange filing (Jul 16, 2026) and completion filing (Sep 1, 2026) · BusinessToday, TradeBrains and InvestyWise (Sep 2026) · ScanX · Upstox · Screener.in · CMS IndusLaw deal note (Jul 29, 2026). Dollar figures per the sources&apos; conversion (~₹ 96 to the dollar). The ~₹ 1.19 crore-per-key figure is derived from the price and room count; the GHK revenue trend and the stock reactions are press-reported. The July fall is an intraday low on the day ITC Hotels also reported Q1 FY27 results. No RevPAR, occupancy or return metrics were disclosed, standard for Indian hotel acquisitions, so no return can be computed. Booking platforms list 131 rooms against the official 130-key filing, a minor variance.</p>
 
 <p>Related: <Link href="/newsletter">more deal teardowns</Link>.</p>
 

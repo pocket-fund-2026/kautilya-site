@@ -1011,6 +1011,7 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
     description: 'No MBA is needed to buy a business, but search fund investors still favour one. A 20-deal buyer\'s view, tested against IESE and Yale data.',
     author: 'Dev Shah',
     datePublished: '2026-11-21',
+    dateModified: '2026-12-15',
     category: 'Search Funds',
     readTime: '9 min',
     wordCount: 2436,
@@ -1048,7 +1049,7 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
       },
       {
         q: 'What experience do you need to buy a business with an SBA loan?',
-        a: 'Lenders want direct industry or solid management experience, good credit and enough cash; no degree is required. Mark Fleming looks for 10 to 15 years of work, 5 managing or selling, and industry experience.',
+        a: 'The SBA’s lending criteria don’t ask for a degree. Lenders look at credit, cash flow, equity and collateral, and they ask about your experience. Mark Fleming looks for 10 to 15 years of work, 5 managing or selling, and industry experience.',
       },
       {
         q: 'What percentage of searchers have an MBA?',
@@ -1069,6 +1070,7 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
     description: 'Should you start a search fund? Recent searchers buy a company about half the time. See the 2026 odds and CEO pay, then take our 20-question test.',
     author: 'Dev Shah',
     datePublished: '2026-11-28',
+    dateModified: '2026-12-15',
     category: 'Search Funds',
     readTime: '8 min',
     wordCount: 1742,

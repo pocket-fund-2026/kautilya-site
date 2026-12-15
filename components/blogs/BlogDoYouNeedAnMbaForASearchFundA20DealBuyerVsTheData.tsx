@@ -259,7 +259,7 @@ export default function BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData() 
 <ul><li><strong>Mark’s view:</strong> skip the MBA if you only want to buy a small business. Work in the industry you want to buy instead.</li>
 <li><strong>Fewer searchers have one.</strong> IESE puts the share at 71% in 2026, down from 89% in 2016, and at 60% in the newest cohort.</li>
 <li><strong>But MBA-led search funds have earned more.</strong> Yale’s 2026 study found a median IRR of about 28% for MBA-led companies and 1% for the 14 non-MBA-led ones, a small sample that doesn’t prove cause.</li>
-<li><strong>Lenders and sellers don’t ask for a degree.</strong> They want industry or management experience, credit and cash.</li>
+<li><strong>Lenders and sellers don’t ask for a degree.</strong> They look at experience, credit and cash.</li>
 <li><strong>Mark’s checklist instead:</strong> 10 to 15 years of work, 5 or more managing or selling, industry experience, and fast replies.</li></ul>
 </div>
 
@@ -288,21 +288,21 @@ export default function BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData() 
 <p><strong>Mark Fleming, Owner Actions</strong></p>
 </div>
 <p>The business was too small to run well, and the franchise required about $10,000 a month of mailers even through Covid, when the team couldn’t do the work. Mark says he would never do that deal again. His conclusion is that buying a business is “a highly specialized skill set” and most people only do it once. That’s why Owner Actions runs the search and the deal for its partners instead of expecting them to learn it in a classroom.</p>
-<p>Research points the same way. A Yale survey went to 880 MBA students who had taken an ETA course at 13 schools. Only 52 planned to launch a search fund straight after graduating, about 6% of them and roughly 1% of all MBA students there. Business school teaches the model; it produces few buyers.</p>
+<p>Research points the same way. <a href="https://som.yale.edu/sites/default/files/2025-04/Why%20MBA%20Students%20Do%20Not%20Pursue%20Entrepreneurship%20through%20Acquisition.pdf" target="_blank" rel="noopener noreferrer">A Yale survey</a> went to 880 MBA students who had taken an ETA course at 13 schools, and 369 answered. Only 52 planned to launch a search fund straight after graduating, about 6% of the 880 and roughly 1% of all MBA students there. Business school teaches the model; it produces few buyers.</p>
 <h2>What does the data say about MBAs in search funds?</h2>
-<p><strong>Most searchers still have an MBA, but fewer each year, and MBA-led search funds have earned more. In IESE’s 2026 study, 71% of searchers outside the US and Canada had an MBA, down from 89% in its 2016 study.</strong></p>
+<p><strong>Most searchers still have an MBA, but fewer each year, and MBA-led search funds have earned more. In <a href="https://www.iese.edu/media/research/pdfs/ST-0689-E" target="_blank" rel="noopener noreferrer">IESE’s 2026 study</a>, 71% of searchers outside the US and Canada had an MBA, down from 89% in its 2016 study.</strong></p>
 <div className="deal-table-wrap">
 <table className="deal-table">
 <thead><tr><th>IESE international study</th><th>Searchers with an MBA</th></tr></thead>
 <tbody>
-<tr><td>2016</td><td>89%</td></tr>
-<tr><td>2024</td><td>71%</td></tr>
+<tr><td><a href="https://www.iese.edu/media/research/pdfs/ST-0415-E.pdf" target="_blank" rel="noopener noreferrer">2016</a></td><td>89%</td></tr>
+<tr><td><a href="https://www.iese.edu/media/research/pdfs/ST-0658-E" target="_blank" rel="noopener noreferrer">2024</a></td><td>71%</td></tr>
 <tr><td>2026, all searchers</td><td>71%</td></tr>
 <tr><td>2026, newest cohort</td><td>60%</td></tr>
 </tbody>
 </table>
 </div>
-<p>On returns, the numbers lean against Mark, at least for traditional search funds. A 2026 Yale School of Management study used data from six serial investors on 155 exited search fund companies, about 92% of those Stanford counted as exited in its 2024 study:</p>
+<p>On returns, the numbers lean against Mark, at least for traditional search funds. <a href="https://som.yale.edu/sites/default/files/2026-02/A-Detailed-Analysis-of-ETA-CEO-Demographics-and-Financial-Outcomes.pdf" target="_blank" rel="noopener noreferrer">A 2026 Yale School of Management study</a> used data from six serial investors on 155 exited search fund companies, about 92% of those Stanford counted as exited in its 2024 study:</p>
 <div className="deal-table-wrap">
 <table className="deal-table">
 <thead><tr><th>Exited search fund companies</th><th>MBA-led</th><th>Non-MBA-led</th></tr></thead>
@@ -327,14 +327,14 @@ export default function BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData() 
 <table className="deal-table">
 <thead><tr><th>Route</th><th>Typical deal</th><th>Who has to say yes</th><th>Does an MBA matter?</th><th>What matters more</th></tr></thead>
 <tbody>
-<tr><td>Traditional search fund</td><td>Median price of $16M in 2024 and 2025 (Stanford)</td><td>Search investors, before you’ve found a company</td><td>In practice, yes</td><td>Earning investor trust before there’s a deal</td></tr>
+<tr><td>Traditional search fund</td><td>Median price of $16M in 2024 and 2025 (<a href="https://www.gsb.stanford.edu/faculty-research/case-studies/2026-search-fund-study-selected-observations" target="_blank" rel="noopener noreferrer">Stanford</a>)</td><td>Search investors, before you’ve found a company</td><td>In practice, yes</td><td>Earning investor trust before there’s a deal</td></tr>
 <tr><td>Self-funded search</td><td>Roughly $1M to $10M</td><td>A lender and a few investors, once you have a deal</td><td>Helpful, not expected</td><td>Savings, a signed LOI, lender-ready experience</td></tr>
 <tr><td>SBA-backed purchase or acquisition partner</td><td>$2M to $10M, mostly $2M to $5M (Mark’s range)</td><td>The bank, the seller, partners such as Owner Actions</td><td>No</td><td>Industry, management and sales experience</td></tr>
 </tbody>
 </table>
 </div>
 <p>New to the models? Start with What Is a Search Fund?, then compare them in Types of Search Funds.</p>
-<p>In an SBA deal the bank decides, and its checklist has no degree on it. BizBuySell’s guide to SBA acquisition loans says lenders want direct industry experience or, failing that, solid experience managing teams, budgets and operations. Credit, cash for the down payment and money left after closing count just as much. How much cash you need is in How to Buy a Business With No Money Down.</p>
+<p>In an SBA deal the bank decides, and <a href="https://www.law.cornell.edu/cfr/text/13/120.150" target="_blank" rel="noopener noreferrer">the SBA’s lending criteria</a> have no degree on them. They cover things like credit, cash flow, equity and collateral. A lender interviewed in <a href="https://som.yale.edu/sites/default/files/2025-04/Exploring%20and%20Understanding%20the%20U.S.%20Small%20Business%20Administration%207%28a%29%20Loan%20Program.pdf" target="_blank" rel="noopener noreferrer">Yale’s guide to SBA loans</a> says he also asks about the searcher’s experience and commitment. Cash for the down payment counts just as much. How much cash you need is in How to Buy a Business With No Money Down.</p>
 <h2>What does a 20-deal buyer look for instead of an MBA?</h2>
 <p><strong>Mark looks for people who can lead a team, sell and keep going, with real experience in the industry they’re buying into. Finance skills matter less, because his team handles them.</strong></p>
 <div className="deal-table-wrap">
@@ -358,7 +358,7 @@ export default function BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData() 
 <li><strong>Speed.</strong> There are more buyers than sellers, so a week to answer an email tells Mark a deal won’t happen. After three months, he says, about 30% to 40% of people show they aren’t serious.</li>
 </ul>
 <h2>Is an MBA worth it for entrepreneurship through acquisition?</h2>
-<p><strong>It can be if you’re early in your career and want a traditional search fund. Otherwise it usually costs more than it adds: 26 of the top 30 US programs now cost more than $200,000 over two years, before the salary you give up.</strong></p>
+<p><strong>It can be if you’re early in your career and want a traditional search fund. Otherwise it usually costs more than it adds: <a href="https://poetsandquants.com/2026/09/10/total-cost-at-the-top-30-mba-programs-in-the-u-s/" target="_blank" rel="noopener noreferrer">26 of the top 30 US programs</a> now cost more than $200,000 over two years, before the salary you give up.</strong></p>
 <p>It still makes sense if you have little operating experience and want investor backing, or want the network and future co-searchers it brings.</p>
 <div className="deal-table-wrap">
 <table className="deal-table">
@@ -370,7 +370,7 @@ export default function BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData() 
 </tbody>
 </table>
 </div>
-<p>The pressure can be stronger outside the US. Dev told Mark on the episode that at an INSEAD conference in Singapore, almost every ETA investor he met told him to get an MBA before they’d back him, though he had already made and exited small acquisitions. Mark’s reply: some funds only back Harvard and Stanford graduates, and that’s their filter, not a rule of buying a business. In India, with no SBA and RBI’s 2026 acquisition-finance rules limited to large acquirers, first deals run on equity, seller financing and relationships, so track record counts for more than a degree.</p>
+<p>The pressure can be stronger outside the US. Dev told Mark on the episode that at an INSEAD conference in Singapore, almost every ETA investor he met told him to get an MBA before they’d back him, though he had already made and exited small acquisitions. Mark’s reply: some funds only back Harvard and Stanford graduates, and that’s their filter, not a rule of buying a business. In India, with no SBA and <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13297" target="_blank" rel="noopener noreferrer">RBI’s 2026 acquisition-finance rules</a> limited to large acquirers, first deals run on equity, seller financing and relationships, so track record counts for more than a degree.</p>
 <h2>How do you start a search fund or buy a business without an MBA?</h2>
 <p><strong>Mark’s advice for this week: browse the listing sites, look at everything, and be honest about which businesses you’d be the right owner for.</strong></p>
 <ol>
@@ -406,7 +406,7 @@ export default function BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData() 
 </div>
 <div className="blog-faq-item">
 <div className="blog-faq-q">What experience do you need to buy a business with an SBA loan?</div>
-<p className="blog-faq-a">Lenders want direct industry or solid management experience, good credit and enough cash; no degree is required. Mark Fleming looks for 10 to 15 years of work, 5 managing or selling, and industry experience.</p>
+<p className="blog-faq-a">The SBA’s lending criteria don’t ask for a degree. Lenders look at credit, cash flow, equity and collateral, and they ask about your experience. Mark Fleming looks for 10 to 15 years of work, 5 managing or selling, and industry experience.</p>
 </div>
 <div className="blog-faq-item">
 <div className="blog-faq-q">What percentage of searchers have an MBA?</div>
@@ -420,9 +420,9 @@ export default function BlogDoYouNeedAnMbaForASearchFundA20DealBuyerVsTheData() 
 <ul>
 <li>IESE Business School, international search fund study (2016, 2024 and 2026 editions), for MBA share by cohort and partnered-search outcomes.</li>
 <li>Yale School of Management, 2026 study of 155 exited search fund companies, for MBA-led vs non-MBA-led IRR, and its survey of 880 MBA students at 13 schools.</li>
-<li>Stanford Graduate School of Business, search fund study (2024), for exited company counts and the 2024 and 2025 median price.</li>
+<li>Stanford Graduate School of Business, search fund study (2024 edition for exited company counts, 2026 edition for the 2024 and 2025 median price).</li>
 <li>Poets &amp; Quants, September 2026, for top-30 US MBA programme costs.</li>
-<li>BizBuySell, guide to SBA acquisition loans, for lender experience requirements.</li>
+<li>US federal rule 13 CFR 120.150 and Yale School of Management’s guide to SBA 7(a) loans, for what SBA lenders look at.</li>
 <li>Mark Fleming, President and CEO of Owner Actions, interviewed on <em>Inside Micro PE</em>; all quotes are from that episode: <a href="https://www.youtube.com/watch?v=wG9d0GdjmHM" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=wG9d0GdjmHM</a></li>
 </ul>
 

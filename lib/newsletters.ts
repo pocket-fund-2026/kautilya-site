@@ -1212,9 +1212,10 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
   },
   'disciplined-into-a-sale-why-a-1-growth-year-made-peoplestrong-buyable': {
     title: 'Disciplined into a sale: why a 1% growth year made PeopleStrong buyable',
-    description: 'Goldman Sachs paid about $130M for 84% of PeopleStrong after a loss-to-profit swing on 1% growth. How profitability made an Indian SaaS company sellable.',
+    description: 'Goldman Sachs paid about $130M for 84% of PeopleStrong after a loss-to-profit swing on 1% growth. Why that made it sellable, and why FY25 profit fell.',
     author: 'Kautilya PE',
     datePublished: '2026-11-18',
+    dateModified: '2026-12-15',
     dealDate: '2025-04-15',
     category: 'Deal Teardowns',
     readTime: '10 min',
@@ -1236,11 +1237,11 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
     faqs: [
       {
         q: 'How much did Goldman Sachs pay for PeopleStrong?',
-        a: 'Goldman Sachs Alternatives bought 84% of PeopleStrong for about $130 million (roughly ₹ 1,200 crore), plus part of the employee stock pool, from Multiples PE. The value is press-reported and is not stated in PeopleStrong\'s own release.',
+        a: 'Goldman Sachs Alternatives bought 84% of PeopleStrong for about $130 million (roughly ₹ 1,200 crore), plus part of the employee stock pool, from Multiples PE. Deal counsel Argus Partners and the press give that value; PeopleStrong\'s own release does not state it.',
       },
       {
         q: 'Why was PeopleStrong sellable if revenue grew only 1%?',
-        a: 'Profitability, not growth, made it sellable. In FY24 PeopleStrong swung from an ₹ 84 crore net loss to a ₹ 57 crore net profit on revenue of ₹ 274.5 crore, up just 1% from ₹ 271.7 crore. An EBITDA-positive business can be bought on its cash flows rather than on a bet about future growth.',
+        a: 'Profitability, not growth, helped make it sellable. In FY24 PeopleStrong swung from an ₹ 84 crore net loss to a ₹ 57 crore net profit on revenue of ₹ 274.5 crore, up just 1% from ₹ 271.7 crore. It also sold Wheebox that year, and the split is not public. In FY25 revenue grew 10% to ₹ 302 crore and profit fell to about ₹ 2 crore.',
       },
       {
         q: 'What return did Multiples PE make on PeopleStrong?',
@@ -1252,11 +1253,11 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
       },
       {
         q: 'What is a pre-deal carve-out?',
-        a: 'A pre-deal carve-out separates the parts of a company the buyer does not want before the sale, so the buyer acquires only the target business. In this deal, international and other assets were carved out so Goldman invested only in the core HR software business.',
+        a: 'A pre-deal carve-out separates the parts of a company the buyer does not want before the sale, so the buyer acquires only the target business. In this deal, the sellers\' counsel described complex pre-deal restructuring that included international assets, but the details are not public.',
       },
       {
         q: 'How does the PeopleStrong deal value the company?',
-        a: 'About $130M for 84% implies roughly $155M for the whole company, near 6x FY24 revenue of ₹ 274.5 crore, and around 20x earnings on ₹ 57 crore of net profit. The multiples are derived, not company-stated, and the deal value is press-reported, so they are directional.',
+        a: 'About $130M for 84% implies roughly $155M, or about ₹ 1,300 crore, for the whole company. That is near 5x FY24 revenue of ₹ 274.5 crore and around 23x FY24 net profit of ₹ 57 crore, but more than 600x FY25 net profit of about ₹ 2 crore. The multiples are derived, not company-stated.',
       },
       {
         q: 'What is an EBITDA-positive SaaS company?',
@@ -1338,10 +1339,11 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
     ],
   },
   'the-tiny-deal-the-market-disliked-why-itcs-stock-fell-155-crore': {
-    title: 'Why ITC Hotels\' Stock Fell 5% on a ₹ 155 Crore Hotel Deal | Kautilya',
-    description: 'Why did ITC Hotels\' stock fall about 5% on a ₹ 155 crore deal? It bought the Welcomhotel Ahmedabad it already ran. The market judged capital use, not size.',
+    title: 'ITC Hotels\' Stock Fell 5% the Day of Its ₹ 155 Crore Hotel Deal | Kautilya',
+    description: 'Why did ITC Hotels\' stock fall about 5% on a ₹ 155 crore deal? It bought a hotel it already ran, and reported results the same day.',
     author: 'Kautilya PE',
     datePublished: '2026-12-02',
+    dateModified: '2026-12-15',
     dealDate: '2026-07-16',
     category: 'Deal Teardowns',
     readTime: '6 min',
@@ -1366,7 +1368,7 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
       },
       {
         q: 'Why did ITC Hotels\' stock fall after the deal?',
-        a: 'The stock fell about 5% on the July signing and about 3% on the September completion. The newsletter reads this as a verdict on capital allocation rather than on the hotel: no RevPAR, occupancy or return metrics were disclosed, owning is riskier than managing for a fee, and investors questioned whether buying single owned hotels is the best use of a newly listed company\'s cash.',
+        a: 'The stock fell about 5% intraday on July 16, 2026, the day ITC Hotels announced the deal and its first-quarter results, and about 3% on the September completion. The July fall cannot be pinned on the deal alone. Our reading is that investors also questioned the use of cash: no RevPAR, occupancy or return metrics were disclosed, and owning is riskier than managing for a fee.',
       },
       {
         q: 'What is the difference between a managed hotel and an owned hotel?',
@@ -1384,9 +1386,10 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
   },
   'jindal-power-jhajjar-power-acquisition-teardown': {
     title: 'Jindal Power\'s Jhajjar Acquisition: Why a $1.2 Billion Plant Sold for Under $500 Million',
-    description: 'A $1.2B Haryana power plant sold for an estimated ₹3,500-4,000 Cr. Jindal Power won Jhajjar through exclusivity, not an auction. The price is a press estimate.',
+    description: 'A $1.2B Haryana power plant sold for about ₹3,900 Cr. How Jindal Power won Jhajjar in a competitive bid, then exclusivity, and why buying beat building.',
     author: 'Kautilya PE',
     datePublished: '2026-12-09',
+    dateModified: '2026-12-15',
     dealDate: '2025-10-10',
     category: 'Deal Teardowns',
     readTime: '10 min',
@@ -1410,19 +1413,19 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
     faqs: [
       {
         q: 'What did Jindal Power buy in the Jhajjar deal?',
-        a: 'Jindal Power bought 100% of Jhajjar Power, a 1,320 MW (2x660 MW) supercritical coal plant in Jhajjar, Haryana, commissioned in 2012, through its wholly owned subsidiary Jindal Jhajjar Power. The deal covered all equity and compulsorily convertible preference shares and also included Apraava Renewable Energy and the Kohima-Mariani transmission line.',
+        a: 'Jindal Power bought 100% of Jhajjar Power, a 1,320 MW (2x660 MW) supercritical coal plant in Jhajjar, Haryana, commissioned in 2012, through its wholly owned subsidiary Jindal Jhajjar Power. The deal covered all equity and compulsorily convertible preference shares. It completed in March 2026, and Apraava kept its renewables and transmission businesses.',
       },
       {
         q: 'How much did Jindal Power pay for Jhajjar Power?',
-        a: 'The price was never officially disclosed. Press estimates put it at about ₹3,500 to 4,000 crore, under $500 million, against an original build cost of about $1.2 billion in 2012. Every price-based figure in the teardown is therefore directional.',
+        a: 'About ₹3,900 crore in enterprise value, under $500 million, according to ICRA\'s July 2026 rating note on the seller, against an original build cost of about $1.2 billion. ICRA puts the proceeds Apraava received at about ₹2,900 crore. Neither company announced the price.',
       },
       {
-        q: 'Why did Jindal win the deal without an auction?',
-        a: 'Jindal signed an exclusivity agreement with Apraava earlier in 2025, beating a competing bid from the Czech investor Sev.en Global, and then negotiated one-on-one. Exclusivity avoided a bidding war that would have eroded the discount, and gave the seller speed and certainty.',
+        q: 'How did Jindal win the Jhajjar deal?',
+        a: 'Apraava ran a competitive bid process, and Jindal signed an exclusivity agreement earlier in 2025, ahead of the Czech investor Sev.en Global, then negotiated one-on-one. Exclusivity avoided a last-round bidding war that could have eroded the discount, and gave the seller certainty.',
       },
       {
         q: 'How was the Jhajjar acquisition financed?',
-        a: 'About ₹2,100 crore of acquisition debt, a ₹1,500 crore term loan plus notes, rated AA+, with the rest funded by Jindal. That is roughly 3.4x the plant\'s ₹620 crore EBITDA, and 90% of the plant\'s output is sold to Haryana utilities under contract.',
+        a: 'Partly with a reported ₹2,100 crore of acquisition debt, with the rest funded by Jindal. That would be roughly 3.3x the plant\'s ₹630 crore of FY2025 EBITDA. 90% of the plant\'s output is sold to Haryana utilities under contract.',
       },
       {
         q: 'What is a discount to replacement cost?',
@@ -1430,7 +1433,7 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
       },
       {
         q: 'Was Jhajjar a distressed sale?',
-        a: 'No. Jhajjar runs, is modern, and sells 90% of its power under contract to Haryana utilities. Its owner, Apraava Energy, sold because its parent, CLP of Hong Kong, was rationalising its India portfolio. The discount comes from the gap between buying and building, not from damage.',
+        a: 'No. Jhajjar runs, is modern, and sells 90% of its power under contract to Haryana utilities. Its owner, Apraava Energy, a joint venture of CLP and CDPQ, sold it to leave coal and focus on non-carbon businesses. The discount comes from the gap between buying and building, not from damage.',
       },
     ],
     about: [
