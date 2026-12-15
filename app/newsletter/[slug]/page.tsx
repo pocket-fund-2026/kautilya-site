@@ -176,7 +176,7 @@ function NewsletterJsonLd({ slug, meta }: { slug: string; meta: (typeof NEWSLETT
     name: fullTitle,
     description: meta.description,
     datePublished: meta.datePublished,
-    dateModified: meta.datePublished,
+    dateModified: meta.dateModified ?? meta.datePublished,
     articleSection: meta.category,
     keywords: (meta.keywords ?? []).join(', '),
     wordCount: meta.wordCount ?? 2200,

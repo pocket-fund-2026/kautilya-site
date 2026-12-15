@@ -12,7 +12,7 @@ export default function NewsletterSunPharmaOrganon() {
 
   const shareTwitter = useCallback(() => {
     const url = encodeURIComponent(window.location.href);
-    const text = encodeURIComponent('Sun Pharma is paying $11.75B for Organon — but only $3.68B of that is equity. The rest is debt Sun takes on, financed by an 11-bank syndicate that includes an Indian state bank for the first time. A deal-structure teardown');
+    const text = encodeURIComponent('Sun Pharma paid $11.75B for Organon — but only $3.99B of that is equity. Most of the rest is debt Sun takes on, financed by an 11-bank syndicate that includes an Indian state bank for the first time. A deal-structure teardown');
     window.open(`https://twitter.com/intent/tweet?url=${url}&text=${text}`, '_blank');
   }, []);
 
@@ -311,7 +311,7 @@ export default function NewsletterSunPharmaOrganon() {
         <div className="subtitle">
           How a Debt-Funded Mega-Deal Became India&apos;s Largest Overseas Pharma Buyout
         </div>
-        <p className="blog-author-byline">By <a href="/team">Dev Shah</a>&nbsp;&nbsp;·&nbsp;&nbsp;The India Deal Sheet, Issue #13&nbsp;&nbsp;·&nbsp;&nbsp;10 September 2026</p>
+        <p className="blog-author-byline">By <a href="/team">Dev Shah</a>&nbsp;&nbsp;·&nbsp;&nbsp;The India Deal Sheet, Issue #13&nbsp;&nbsp;·&nbsp;&nbsp;10 September 2026, updated 15 December 2026</p>
         <p className="currency-note">
           Currency note: this deal is denominated in dollars throughout; no rupee conversion is
           applied. Figures marked &ldquo;~&rdquo; are approximations disclosed in company filings
@@ -324,9 +324,9 @@ export default function NewsletterSunPharmaOrganon() {
       <article className="story-body">
         <div className="blog-hero-image">
           <Image
-            src={`${IMG_BASE}/sun-pharma-organon-equity-debt-split.webp`}
-            alt="Sun Pharma's $11.75 billion Organon deal breakdown: only $3.68 billion is equity buying the shares, the remaining ~$8.07 billion is Organon's assumed net debt that Sun Pharma takes on"
-            title="A $11.75B deal, but only $3.68B of it buys the shares"
+            src={`${IMG_BASE}/sun-pharma-organon-equity-value-split.webp`}
+            alt="Sun Pharma's $11.75 billion Organon deal breakdown: $3.99 billion is equity buying the shares, and most of the remaining $7.76 billion is Organon's debt that Sun Pharma takes on"
+            title="A $11.75B deal, but only $3.99B of it buys the shares"
             width={1536}
             height={691}
             priority
@@ -335,9 +335,16 @@ export default function NewsletterSunPharmaOrganon() {
         </div>
 
         <p>
+          <strong>Update, 15 December 2026:</strong> Sun Pharma{' '}
+          <a href="https://www.biospace.com/press-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company" target="_blank" rel="noopener noreferrer">completed the acquisition on 11 December 2026</a>,
+          earlier than the early-2027 date it had guided to. We have also corrected the equity value
+          from $3.68B, which counted only the shares outstanding, to the $3.99B total in{' '}
+          <a href="https://sunpharma.com/wp-content/uploads/2026/04/SEIntimationOrganon27042026.pdf" target="_blank" rel="noopener noreferrer">Sun Pharma&apos;s stock exchange filing</a>.
+        </p>
+        <p>
           Sun Pharma agreed to pay $11.75B for Organon, a Merck spin-off, in the largest overseas
-          acquisition an Indian pharma company has ever made. Only $3.68B of that is the shares;
-          the rest is Organon&apos;s debt, which Sun takes on. To fund it, State Bank of India
+          acquisition an Indian pharma company has ever made. Only $3.99B of that is the shares;
+          most of the rest is Organon&apos;s debt, which Sun takes on. To fund it, State Bank of India
           helped write the first outbound-takeover loan from an Indian state bank.
         </p>
         <p>
@@ -346,8 +353,8 @@ export default function NewsletterSunPharmaOrganon() {
           borrowings and a franchise in women&apos;s health and biosimilars that Sun had never
           built. Sun agreed to buy it for $11.75B all in cash, at $14.00 a share, roughly doubling
           its own revenue to $12.4B and vaulting into the top 25 pharma companies in the world. The
-          equity cheque is only $3.68B; the other two-thirds is assumed debt, raised through an
-          eleven-bank global syndicate. What makes it a landmark is not just the size. It is that
+          equity cheque is only $3.99B; the other two-thirds is mostly Organon&apos;s debt, and an
+          eleven-bank global syndicate helped fund the deal. What makes it a landmark is not just the size. It is that
           an Indian public-sector bank helped fund an outbound takeover for the first time, under
           an RBI reform only months old.
         </p>
@@ -355,18 +362,18 @@ export default function NewsletterSunPharmaOrganon() {
         <div className="key-takeaways">
           <div className="phase-label">Key Takeaways</div>
           <ul>
-            <li>Sun Pharma is paying $11.75B enterprise value for Organon — but the equity cheque is only $3.68B; the remaining ~$8.07B is assumed debt.</li>
+            <li>Sun Pharma is paying $11.75B enterprise value for Organon — but the equity cheque is only $3.99B; most of the rest is assumed debt.</li>
             <li>An eleven-bank global syndicate financed the deal, and for the first time an Indian public-sector bank (SBI) helped fund an outbound Indian takeover.</li>
             <li>The reported premium ranges from 24% to 103% depending on the reference date — because a pre-announcement leak had already moved Organon&apos;s stock.</li>
             <li>The combined company&apos;s leverage falls to ~2.3x net debt/EBITDA from Organon&apos;s standalone ~4x, and CRISIL reaffirmed Sun&apos;s AAA rating after modelling the deal.</li>
-            <li>Status as of this issue: shareholder-approved, US-cleared, fully financed — but not yet closed. The European Commission review is the last major gate before an expected early-2027 close.</li>
+            <li>Status: closed on December 11, 2026. Organon is now a wholly owned subsidiary of Sun Pharma.</li>
           </ul>
         </div>
 
         <h2>The Setup, the Move, and the Point</h2>
         <ul className="constraint-list">
-          <li><strong>The setup.</strong> The merger agreement was signed on April 26, 2026, and announced the next day. Sun&apos;s US holding company acquires Organon through a merger subsidiary; Organon survives as a wholly owned subsidiary. Shareholders receive $14.00 a share in cash, with a $120M break fee and an outside date of January 26, 2027. In plain terms, enterprise value: the price of the whole business, equity plus the debt the buyer inherits. Sun pays $3.68B for the shares and takes on about $8.07B of Organon&apos;s net debt, which is why an $11.75B deal needs roughly $13B of financing arranged around it.</li>
-          <li><strong>The move.</strong> US antitrust cleared without a second request on June 22, the financing was fully syndicated by June 30, Organon&apos;s shareholders approved on July 23, and on August 4 CRISIL reaffirmed Sun&apos;s AAA rating after assessing the deal. What is left is the European Commission and other non-US clearances, with the close expected in early 2027.</li>
+          <li><strong>The setup.</strong> The merger agreement was signed on April 26, 2026, and announced the next day. Sun&apos;s US holding company acquires Organon through a merger subsidiary; Organon survives as a wholly owned subsidiary. Shareholders receive $14.00 a share in cash, with a $120M break fee and an outside date of January 26, 2027. In plain terms, enterprise value: the price of the whole business, equity plus the debt the buyer inherits. Sun pays $3.99B for the shares and takes on Organon&apos;s net debt, about $8.07B at the end of 2025, which is why an $11.75B deal needs roughly $13B of financing arranged around it.</li>
+          <li><strong>The move.</strong> US antitrust cleared without a second request on June 22, the financing was fully syndicated by June 30, Organon&apos;s shareholders approved on July 23, and on August 4 CRISIL reaffirmed Sun&apos;s AAA rating after assessing the deal. The deal closed on December 11, 2026.</li>
           <li><strong>The point.</strong> Two lessons in one deal. For strategy: buying capability rather than volume is buying time, and Sun bought a top-three women&apos;s health franchise and a number-seven biosimilars business it could not have built inside a decade. For deal-making: in a leveraged acquisition the financing is the deal, and who will lend, on what terms, decides whether the price is even reachable.</li>
         </ul>
 
@@ -376,7 +383,7 @@ export default function NewsletterSunPharmaOrganon() {
             <div className="stat-label">Enterprise value</div>
           </div>
           <div className="stat-cell">
-            <div className="stat-num">$3.68B</div>
+            <div className="stat-num">$3.99B</div>
             <div className="stat-label">Of it is the equity</div>
           </div>
           <div className="stat-cell">
@@ -389,9 +396,9 @@ export default function NewsletterSunPharmaOrganon() {
           </div>
         </div>
         <p className="currency-note">
-          The shape of the price: a third buys the shares, two-thirds is debt Sun takes on. That is
-          why the financing, not the equity cheque, is the story. Sources: Organon proxy, company
-          releases.
+          The shape of the price: a third buys the shares, and most of the rest is debt Sun takes on.
+          That is why the financing, not the equity cheque, is the story. Sources: Sun Pharma stock
+          exchange filing, company releases.
         </p>
 
         <h2>Deal Radar: The Numbers</h2>
@@ -403,8 +410,8 @@ export default function NewsletterSunPharmaOrganon() {
             <tbody>
               <tr><td>Buyer</td><td>Sun Pharmaceutical Industries Ltd (NSE: SUNPHARMA), Mumbai, acquiring through a US holding company and a merger subsidiary</td></tr>
               <tr><td>Target</td><td>Organon &amp; Co. (NYSE: OGN), Jersey City. A Merck spin-off since 2021; women&apos;s health, biosimilars, general medicines</td></tr>
-              <tr><td>Deal value</td><td>$11.75B enterprise value, $14.00 a share, all cash. Equity value ~$3.68B on 262.6M shares</td></tr>
-              <tr><td>What Sun inherits</td><td>About $8.6B of Organon debt against $1.9B EBITDA, ~4x. Net debt ~$8.03B reconciles with the enterprise-to-equity bridge</td></tr>
+              <tr><td>Deal value</td><td>$11.75B enterprise value, $14.00 a share, all cash. Total equity value ~$3.99B</td></tr>
+              <tr><td>What Sun inherits</td><td>About $8.6B of Organon debt against $1.9B EBITDA, ~4x. Net debt ~$8.07B after $574M of cash, at December 31, 2025</td></tr>
               <tr><td>Premium</td><td>24% to the Friday close, 60% to the mid-January close, 103% to the April 9 &lsquo;unaffected&rsquo; close. All three are correct, for different reference dates</td></tr>
               <tr><td>Financing</td><td>~$13B arranged: a ~$12B bridge plus a $1B Sun commitment; roughly $3.9B cash and $9.25&ndash;9.75B debt. Syndicated across 11 banks by Jun 30</td></tr>
               <tr><td>The syndicate</td><td>Citi, JPMorgan and MUFG as original underwriters, plus SBI, HSBC, StanChart, ING, DBS, Crédit Agricole and Sumitomo Mitsui. SBI is the only Indian bank</td></tr>
@@ -412,27 +419,26 @@ export default function NewsletterSunPharmaOrganon() {
               <tr><td>Leverage</td><td>~2.3x net debt to EBITDA post-deal, from Organon&apos;s ~4x standalone. CRISIL reaffirmed Sun&apos;s AAA/Stable on Aug 4, 2026</td></tr>
               <tr><td>US antitrust</td><td>HSR filed May 21, 2026; waiting period expired clean Jun 22, with no second request</td></tr>
               <tr><td>Shareholder vote</td><td>Organon special meeting Jul 23, 2026; 74.51% of shares represented; approved. Confirmed by Sun Jul 24</td></tr>
-              <tr><td>Still pending</td><td>European Commission and other non-US antitrust and FDI clearances. Expected close early 2027, outside date Jan 26, 2027</td></tr>
+              <tr><td>Close</td><td>December 11, 2026, ahead of the early-2027 guidance and the January 26, 2027 outside date</td></tr>
               <tr><td>Cash flow</td><td>~$2.5B of projected annual free cash flow post-deal, earmarked for debt paydown</td></tr>
               <tr><td>Scale benchmark</td><td>Nearly 3x Sun&apos;s Ranbaxy deal (2014, ~$4B), its previous largest and the one management cites as the integration template</td></tr>
-              <tr><td>Status (Aug 24, 2026)</td><td>Shareholder-approved, US-cleared, fully financed. Not yet closed</td></tr>
+              <tr><td>Status (Dec 15, 2026)</td><td>Closed. Organon is a wholly owned subsidiary and its shares are to be delisted from the NYSE</td></tr>
             </tbody>
           </table>
         </div>
 
         <div className="blog-figure">
           <Image
-            src={`${IMG_BASE}/sun-pharma-organon-deal-timeline.webp`}
-            alt="Timeline of the Sun Pharma Organon deal: takeover talk begins January 2026, merger signed April 26 2026 for $11.75B all cash, US antitrust clears June 22 2026, shareholders approve July 23 2026, expected close early 2027 pending EU review"
-            title="Rumour to shareholder vote in six months; close still months away"
+            src={`${IMG_BASE}/sun-pharma-organon-timeline-to-close.webp`}
+            alt="Timeline of the Sun Pharma Organon deal: takeover talk begins January 2026, merger signed April 26 2026 for $11.75B all cash, US antitrust clears June 22 2026, shareholders approve July 23 2026, deal closes December 11 2026"
+            title="Rumour to close in eleven months"
             width={1536}
             height={628}
             sizes="(max-width: 768px) 100vw, 800px"
           />
         </div>
         <p className="currency-note">
-          Six months from rumour to shareholder approval, with the close still a European review
-          away. Sources: Organon proxy, Sun Pharma releases.
+          Six months from rumour to shareholder approval, and under five more to the close. Sources: Organon proxy, Sun Pharma releases.
         </p>
 
         <h2>What Actually Happened. Mumbai and Jersey City, 2026</h2>
@@ -457,7 +463,7 @@ export default function NewsletterSunPharmaOrganon() {
         <h2>Featured Deal: The 24% Premium That Was Really 103%</h2>
         <p>
           <em>How a leak distorts the headline number.</em> Real deal, signed April 26, 2026;
-          shareholder-approved July 23, 2026; expected to close early 2027. Figures from SEC
+          shareholder-approved July 23, 2026; closed December 11, 2026. Figures from SEC
           filings, the executed merger agreement and company releases. Not investment advice.
         </p>
 
@@ -581,9 +587,7 @@ export default function NewsletterSunPharmaOrganon() {
 
         <div className="pull-quote">
           <p>
-            <strong>This issue.</strong> Watch three things. The remaining clearances: the deal is
-            approved and funded but not closed, and the European Commission review is the last real
-            gate before the early-2027 close. The deleveraging: leverage is manageable at ~2.3x only
+            <strong>This issue.</strong> Watch two things now that the deal has closed. The deleveraging: leverage is manageable at ~2.3x only
             if the ~$2.5B of annual free cash flow shows up, so the first combined results after
             closing are the number to track. And the integration: at nearly 3x Ranbaxy&apos;s
             scale, this is the largest integration in Sun&apos;s history, and management has staked
@@ -602,7 +606,7 @@ export default function NewsletterSunPharmaOrganon() {
         <p>
           <strong>In plain terms, assumed debt:</strong> The target&apos;s own borrowings do not
           disappear at closing; the buyer inherits them. Here that is about $8 billion, which is
-          why the deal costs $11.75B in enterprise terms but only $3.68B in equity, and why
+          why the deal costs $11.75B in enterprise terms but only $3.99B in equity, and why
           arranging the borrowing was the hard part.
         </p>
 
@@ -618,7 +622,7 @@ export default function NewsletterSunPharmaOrganon() {
           />
         </div>
         <ul className="constraint-list">
-          <li><strong>The equity price is the small number; the financing is the large one.</strong> Sun writes a $3.68B equity cheque but has to arrange roughly $13B, because it is refinancing Organon&apos;s debt as well as paying shareholders. In a leveraged buyout the question is never only what you pay; it is who will lend the rest, and on what terms. Read the financing before the price.</li>
+          <li><strong>The equity price is the small number; the financing is the large one.</strong> Sun writes a $3.99B equity cheque but has to arrange roughly $13B, because it is refinancing Organon&apos;s debt as well as paying shareholders. In a leveraged buyout the question is never only what you pay; it is who will lend the rest, and on what terms. Read the financing before the price.</li>
           <li><strong>A syndicate spreads the risk that no single lender will carry.</strong> Three banks underwrote, then eight more joined to raise over $10B, because a loan this size is too large and too concentrated for one balance sheet. That SBI could take a place in that syndicate is the regulatory change that makes this deal a landmark, not just a large transaction.</li>
           <li><strong>The rating is the deal&apos;s external scorecard.</strong> Sun entered with an AAA and a near-net-cash balance sheet, and CRISIL reaffirmed it after modelling the acquisition. That reaffirmation is what tells the market the leverage is carriable; without it, the same debt on the same assets would read very differently.</li>
         </ul>
@@ -648,24 +652,24 @@ export default function NewsletterSunPharmaOrganon() {
 
         <h3>The three steps, using this deal</h3>
         <ul className="constraint-list">
-          <li><strong>Step 1: Separate the equity price from the enterprise price.</strong> What you pay shareholders and what the deal actually costs are two different numbers, and the gap is the target&apos;s debt. Sun&apos;s shareholders&apos; cheque was $3.68B, but the enterprise value was $11.75B, because about $8B of Organon&apos;s borrowings came with it. Size the financing to the enterprise value, not the equity.</li>
+          <li><strong>Step 1: Separate the equity price from the enterprise price.</strong> What you pay shareholders and what the deal actually costs are two different numbers, and the gap is the target&apos;s debt. Sun&apos;s shareholders&apos; cheque was $3.99B, but the enterprise value was $11.75B, because about $8B of Organon&apos;s borrowings came with it. Size the financing to the enterprise value, not the equity.</li>
           <li><strong>Step 2: Line up the lenders before you fix the price.</strong> Financing was reportedly arranged in the $10&ndash;14B range even at the non-binding stage, well before terms were final. You do not agree a leveraged deal and then look for the money; you confirm it is there first, because a price you cannot fund is not a price. Sun syndicated eleven banks to be certain.</li>
           <li><strong>Step 3: Make sure the combined balance sheet can carry it, and get that verified.</strong> A leveraged target only works on a buyer strong enough to absorb it: Organon&apos;s ~4x becomes ~2.3x inside Sun, and CRISIL reaffirmed the AAA. The external rating is not a formality; it is the independent confirmation that the plan to pay the debt down is credible. Secure it before you celebrate.</li>
         </ul>
 
         <div className="blog-figure">
           <Image
-            src={`${IMG_BASE}/sun-pharma-organon-deal-status.webp`}
-            alt="Deal status summary as of August 24 2026: shareholders approved and US antitrust cleared clean (done), financing fully syndicated and AAA rating reaffirmed (done), European and other clearances pending with close expected early 2027"
-            title="Where the deal stands: approved and funded, not yet closed"
+            src={`${IMG_BASE}/sun-pharma-organon-deal-closed.webp`}
+            alt="Deal status as of December 15 2026: shareholders approved and US antitrust cleared, financing fully syndicated and AAA rating reaffirmed, and the deal closed on December 11 2026"
+            title="Where the deal stands: closed"
             width={1536}
             height={414}
             sizes="(max-width: 768px) 100vw, 800px"
           />
         </div>
         <p className="currency-note">
-          Approved, cleared in the US and fully funded; the European review and the close are what
-          remain. Sources: Organon proxy, Sun Pharma filings.
+          Approved, funded and closed; the integration and paying down the debt are what remain.
+          Sources: Organon proxy, Sun Pharma filings and closing announcement.
         </p>
 
         <div className="pull-quote">
@@ -674,7 +678,7 @@ export default function NewsletterSunPharmaOrganon() {
             decide whether it works: whether you have sized the financing to the enterprise value
             rather than the equity, whether the money is committed before the price is fixed, and
             whether the combined balance sheet can carry the debt at a ratio the rating agencies
-            will bless. Sun answered all three, and still does not close until 2027, nor succeed
+            will bless. Sun answered all three and has closed, but it does not succeed
             until the cash flow pays the debt down. A leveraged deal is a promise about future
             cash, kept only quarter by quarter. Not investment advice.
           </p>
@@ -701,7 +705,7 @@ export default function NewsletterSunPharmaOrganon() {
 
           <div className="blog-faq-item">
             <div className="blog-faq-q">How much is Sun Pharma paying for Organon?</div>
-            <p className="blog-faq-a">Sun Pharma agreed to pay $11.75B in enterprise value for Organon, at $14.00 a share in an all-cash deal. Of that, only $3.68B is the equity paid to shareholders; the remaining ~$8.07B is Organon&apos;s net debt, which Sun assumes as part of the transaction.</p>
+            <p className="blog-faq-a">Sun Pharma agreed to pay $11.75B in enterprise value for Organon, at $14.00 a share in an all-cash deal. Of that, only $3.99B is the equity value; most of the rest is Organon&apos;s debt, which Sun takes on as part of the transaction.</p>
           </div>
           <div className="blog-faq-item">
             <div className="blog-faq-q">Why do different reports quote the premium as 24%, 60%, or 103%?</div>
@@ -716,8 +720,8 @@ export default function NewsletterSunPharmaOrganon() {
             <p className="blog-faq-a">Sun inherits about $8.6B of Organon&apos;s debt against $1.9B of EBITDA, roughly 4x leverage standalone. Once combined with Sun Pharma&apos;s near-debt-free balance sheet, the ratio falls to about 2.3x net debt to EBITDA. CRISIL reaffirmed Sun&apos;s AAA/Stable rating on August 4, 2026 after modelling the acquisition, and Sun projects about $2.5B of annual free cash flow earmarked for paying the debt down.</p>
           </div>
           <div className="blog-faq-item">
-            <div className="blog-faq-q">When is the Sun Pharma-Organon deal expected to close?</div>
-            <p className="blog-faq-a">As of this issue (status dated August 24, 2026), the deal is shareholder-approved, cleared by US antitrust regulators, and fully financed, but not yet closed. The remaining step is clearance from the European Commission and other non-US antitrust and FDI regulators, with close expected in early 2027 and an outside date of January 26, 2027.</p>
+            <div className="blog-faq-q">When did the Sun Pharma-Organon deal close?</div>
+            <p className="blog-faq-a">The deal closed on December 11, 2026, about seven and a half months after the merger agreement was signed on April 26, 2026. Organon is now a wholly owned subsidiary of Sun Pharma. The companies had guided to a close in early 2027.</p>
           </div>
         </div>
 
@@ -726,13 +730,16 @@ export default function NewsletterSunPharmaOrganon() {
           <div className="phase-label" style={{ marginBottom: 20 }}>Sources &amp; Method</div>
           <h3>Deal facts</h3>
           <ul>
-            <li>Organon &amp; Co. DEFM14A merger proxy and the April 26, 2026 merger agreement (SEC filings) · Sun Pharma releases and investor call (Apr&ndash;Aug 2026) · Organon release · CRISIL rating rationale (Aug 4, 2026) · Bloomberg · CNBC · Fierce Pharma · Outlook Business · Business Standard.</li>
+            <li>Organon &amp; Co. DEFM14A merger proxy and the April 26, 2026 merger agreement (SEC filings) · Sun Pharma releases and investor call (Apr&ndash;Dec 2026) · Organon release · CRISIL rating rationale (Aug 4, 2026) · Bloomberg · CNBC · Fierce Pharma · Outlook Business · Business Standard.</li>
           </ul>
           <h3>Kautilya&apos;s own calculations, not disclosed figures</h3>
           <p>
-            The deal is denominated in dollars; equity value is ~$3.68B on 262,609,433 shares at
-            $14.00. The ~6x EBITDA multiple and the ~$8.07B assumed-debt figure are derived from
-            the disclosures. The three premium figures (24%, 60%, 103%) are all correct for
+            The deal is denominated in dollars; total equity value is ~$3.99B, as stated
+            in Sun Pharma&apos;s April 27, 2026 stock exchange filing. The 262,609,433 shares
+            outstanding come to ~$3.68B at $14.00, which is the figure this issue first used. The
+            ~$8.07B net debt is Organon&apos;s $8.64B of debt less $574M of cash at December 31,
+            2025. Adding it to $3.99B gives about $12.06B, not $11.75B, and the filing does not
+            explain the difference. The ~6x EBITDA multiple is derived from the disclosures. The three premium figures (24%, 60%, 103%) are all correct for
             different reference dates across a leak-driven run-up. A February 2026 RBI reform is
             understood to permit the SBI financing, though the exact circular was not confirmed in
             sourcing.

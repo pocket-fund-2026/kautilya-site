@@ -31,6 +31,7 @@ export type NewsletterMeta = {
   description: string;
   author: string;
   datePublished: string;
+  dateModified?: string;
   dealDate: string;
   category: string;
   readTime: string;
@@ -518,14 +519,15 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
     title: "Sun Pharma's $11.75B Organon Acquisition, Explained",
     subtitle: "How a Debt-Funded Mega-Deal Became India's Largest Overseas Pharma Buyout",
     description:
-      "Sun Pharma is paying $11.75B for Organon, a Merck spin-off, in India's largest-ever overseas pharma acquisition. Only $3.68B is equity; the rest is assumed debt, financed by an 11-bank syndicate that includes an Indian state bank for the first time. Kautilya's deal-structure teardown of the price, the premium, and the financing.",
+      "Sun Pharma paid $11.75B for Organon, a Merck spin-off, in India's largest-ever overseas pharma acquisition. Only $3.99B is equity; most of the rest is assumed debt, financed by an 11-bank syndicate that includes an Indian state bank for the first time. Kautilya's deal-structure teardown of the price, the premium, and the financing.",
     author: 'Dev Shah',
     datePublished: '2026-09-10',
+    dateModified: '2026-12-15',
     dealDate: '2026-04-26',
     category: 'Deal Teardowns',
     readTime: '6 min',
     wordCount: 2500,
-    image: '/images/newsletter/sun-pharma-organon-acquisition/sun-pharma-organon-equity-debt-split.webp',
+    image: '/images/newsletter/sun-pharma-organon-acquisition/sun-pharma-organon-equity-value-split.webp',
     keywords: [
       // Deal-specific
       'Sun Pharma Organon acquisition',
@@ -566,7 +568,7 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
     faqs: [
       {
         q: 'How much is Sun Pharma paying for Organon?',
-        a: 'Sun Pharma agreed to pay $11.75B in enterprise value for Organon, at $14.00 a share in an all-cash deal. Of that, only $3.68B is the equity paid to shareholders; the remaining ~$8.07B is Organon\'s net debt, which Sun assumes as part of the transaction.',
+        a: 'Sun Pharma agreed to pay $11.75B in enterprise value for Organon, at $14.00 a share in an all-cash deal. Of that, only $3.99B is the equity value; most of the rest is Organon\'s debt, which Sun takes on as part of the transaction.',
       },
       {
         q: 'Why do different reports quote the premium as 24%, 60%, or 103%?',
@@ -581,8 +583,8 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
         a: 'Sun inherits about $8.6B of Organon\'s debt against $1.9B of EBITDA, roughly 4x leverage standalone. Once combined with Sun Pharma\'s near-debt-free balance sheet, the ratio falls to about 2.3x net debt to EBITDA. CRISIL reaffirmed Sun\'s AAA/Stable rating on August 4, 2026 after modelling the acquisition, and Sun projects about $2.5B of annual free cash flow earmarked for paying the debt down.',
       },
       {
-        q: 'When is the Sun Pharma-Organon deal expected to close?',
-        a: 'As of this issue (status dated August 24, 2026), the deal is shareholder-approved, cleared by US antitrust regulators, and fully financed, but not yet closed. The remaining step is clearance from the European Commission and other non-US antitrust and FDI regulators, with close expected in early 2027 and an outside date of January 26, 2027.',
+        q: 'When did the Sun Pharma-Organon deal close?',
+        a: 'The deal closed on December 11, 2026, about seven and a half months after the merger agreement was signed on April 26, 2026. Organon is now a wholly owned subsidiary of Sun Pharma. The companies had guided to a close in early 2027.',
       },
     ],
     about: [

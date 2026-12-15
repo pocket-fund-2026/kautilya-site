@@ -152,7 +152,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${WWW}/newsletter/${slug}`,
       changeFrequency: 'monthly' as const,
       priority: 0.8,
-      lastModified: meta.datePublished,
+      lastModified: meta.dateModified ?? meta.datePublished,
     };
   });
 
