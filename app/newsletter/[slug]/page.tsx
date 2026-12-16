@@ -21,6 +21,7 @@ import NewsletterDisciplinedIntoASaleWhyA1GrowthYearMadePeoplestrongBuyable from
 import NewsletterWhereTheMoneyActuallyGoesWhy2100CroreIsMostlyNotAPayout from '@/components/newsletters/NewsletterWhereTheMoneyActuallyGoesWhy2100CroreIsMostlyNotAPayout';
 import NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell155Crore from '@/components/newsletters/NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell155Crore';
 import NewsletterJindalPowerJhajjarPowerAcquisitionTeardown from '@/components/newsletters/NewsletterJindalPowerJhajjarPowerAcquisitionTeardown';
+import NewsletterThe8CroreFootholdWhyAWorthlessCompanyWasWorthRescuing from '@/components/newsletters/NewsletterThe8CroreFootholdWhyAWorthlessCompanyWasWorthRescuing';
 
 const BASE = 'https://www.kautilya-pe.com';
 
@@ -45,6 +46,7 @@ const NEWSLETTER_COMPONENTS: Record<NewsletterSlug, React.ComponentType> = {
   'where-the-money-actually-goes-why-2100-crore-is-mostly-not-a-payout': NewsletterWhereTheMoneyActuallyGoesWhy2100CroreIsMostlyNotAPayout,
   'the-tiny-deal-the-market-disliked-why-itcs-stock-fell-155-crore': NewsletterTheTinyDealTheMarketDislikedWhyItcsStockFell155Crore,
   'jindal-power-jhajjar-power-acquisition-teardown': NewsletterJindalPowerJhajjarPowerAcquisitionTeardown,
+  'the-8-crore-foothold-why-a-worthless-company-was-worth-rescuing': NewsletterThe8CroreFootholdWhyAWorthlessCompanyWasWorthRescuing,
 };
 
 type Props = {

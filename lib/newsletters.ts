@@ -19,6 +19,7 @@ export const NEWSLETTER_SLUGS = [
   'where-the-money-actually-goes-why-2100-crore-is-mostly-not-a-payout',
   'the-tiny-deal-the-market-disliked-why-itcs-stock-fell-155-crore',
   'jindal-power-jhajjar-power-acquisition-teardown',
+  'the-8-crore-foothold-why-a-worthless-company-was-worth-rescuing',
 ] as const;
 
 export type NewsletterSlug = (typeof NEWSLETTER_SLUGS)[number];
@@ -1447,6 +1448,50 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
       { name: 'Jhajjar Power' },
       { name: 'Sev.en Global' },
       { name: 'CLP Holdings' },
+    ],
+  },
+  'the-8-crore-foothold-why-a-worthless-company-was-worth-rescuing': {
+    title: 'Why did IIRIS rescue bankrupt Dion Global for ₹ 8 crore?',
+    description: 'A ₹ 8.03 crore plan gives IIRIS control of bankrupt, listed Dion Global. See what IIRIS says it gets, who gets paid and what old shareholders lose.',
+    author: 'Kautilya PE',
+    datePublished: '2026-12-16',
+    dealDate: '2026-07-24',
+    category: 'Deal Teardowns',
+    readTime: '6 min',
+    wordCount: 2005,
+    keywords: [
+      'Dion Global acquisition',
+      'IIRIS Consulting',
+      'Dion Global Solutions',
+      'IBC resolution plan',
+      'NCLT approval',
+      'insolvency acquisition India',
+      'listed shell acquisition',
+      'intangible value',
+      'fintech acquisition India',
+      'going-concern resolution',
+    ],
+    faqs: [
+      {
+        q: 'Who acquired Dion Global and for how much?',
+        a: 'Indus IntelliRisk and IntelliSense Services (IIRIS) won Dion Global through India\'s bankruptcy process. The approved resolution plan is valued at ₹ 8.03 crore. Under it, IIRIS subscribes to 50 lakh new shares of ₹ 10 each, about 94% of the planned share capital. It takes management control only after the plan is fully implemented.',
+      },
+      {
+        q: 'When did the NCLT approve the IIRIS resolution plan?',
+        a: 'The National Company Law Tribunal in New Delhi approved the plan on July 21, 2026. Dion\'s insolvency process began on August 18, 2020, and creditors had first approved the IIRIS plan in 2021.',
+      },
+      {
+        q: 'What happens to old Dion Global shareholders?',
+        a: 'Existing equity is being cancelled. The plan sets aside 50,000 new shares for public shareholders whose holding was below ₹ 2 lakh, measured as of June 30, 2019. That is under 1% of the planned 53,15,790 shares. On December 12, 2026, the board approved 48,740 shares for 11,054 retail shareholders. Check the company\'s exchange filings for your own entitlement.',
+      },
+      {
+        q: 'What is a resolution plan by fresh equity?',
+        a: 'The acquirer subscribes to newly issued shares of the insolvent company instead of buying old ones. That puts in capital and gives the buyer control. The company is not wound up, so the same legal entity carries on and, subject to securities rules, can keep its stock-market listing.',
+      },
+      {
+        q: 'How much did Dion Global\'s creditors recover?',
+        a: 'Very little on the headline numbers. The NCLT order shows admitted claims of about ₹ 578 crore against a plan value of ₹ 8.03 crore, a recovery of 1.39%. That figure uses an estimate of Dion\'s bank balance rather than the actual balance, and leaves out any money recovered from disputed past transactions, which also goes to financial creditors. The claims include ₹ 284.39 crore from related parties.',
+      },
     ],
   },
 };
