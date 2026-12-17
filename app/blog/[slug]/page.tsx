@@ -222,7 +222,7 @@ function BlogJsonLd({ slug, meta }: { slug: string; meta: (typeof BLOG_META)[Blo
     about: (meta.about ?? []).map((name) => ({ '@type': 'Thing', name })),
     speakable: {
       '@type': 'SpeakableSpecification',
-      cssSelector: ['h1', 'h2', '.story-body > p:first-child'],
+      cssSelector: ['h1', 'h2', '.story-body > p:first-of-type'],
     },
   };
 

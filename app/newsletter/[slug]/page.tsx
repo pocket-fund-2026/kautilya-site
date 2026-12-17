@@ -219,7 +219,7 @@ function NewsletterJsonLd({ slug, meta }: { slug: string; meta: (typeof NEWSLETT
     })),
     speakable: {
       '@type': 'SpeakableSpecification',
-      cssSelector: ['h1', 'h2', '.story-body > p:first-child'],
+      cssSelector: ['h1', 'h2', '.story-body > p:first-of-type'],
     },
   };
 
