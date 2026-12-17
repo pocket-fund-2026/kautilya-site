@@ -217,15 +217,6 @@ function NewsletterJsonLd({ slug, meta }: { slug: string; meta: (typeof NEWSLETT
       name: m.name,
       ...(m.sameAs ? { sameAs: m.sameAs } : {}),
     })),
-    ...(faqItems.length
-      ? {
-          hasPart: {
-            '@type': 'FAQPage',
-            '@id': `${BASE}/newsletter/${slug}#faq`,
-            mainEntity: faqLd.mainEntity,
-          },
-        }
-      : {}),
     speakable: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['h1', 'h2', '.story-body > p:first-child'],
