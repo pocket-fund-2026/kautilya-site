@@ -248,9 +248,9 @@ export default function BlogHowToFindAcquisitionCapital() {
           <strong>Acquisition capital is the money used to buy an existing business</strong>: the
           equity you or your investors put in, plus any debt or seller financing that covers the
           rest of the purchase price. It is different from growth capital, which funds a company you
-          already own. For an individual buyer it usually comes from search fund investors, family
-          offices and HNI investors, a seller who agrees to be paid over time, and, where lenders
-          allow it, a bank loan secured on assets or a personal guarantee.
+          already own. Outside the US, an individual buyer usually draws on their own savings, search
+          fund investors, family offices and HNI investors, a seller who agrees to be paid over time
+          and, where lenders allow it, a bank loan backed by assets or a personal guarantee.
         </p>
         <p>
           Most people trying to buy a business get the sequence backwards. They spend three
