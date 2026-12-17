@@ -245,6 +245,14 @@ export default function BlogHowToFindAcquisitionCapital() {
       {/* ── Body: uses .story-body, .pull-quote, .constraint-list, .story-coda ── */}
       <article className="story-body">
         <p>
+          <strong>Acquisition capital is the money used to buy an existing business</strong>: the
+          equity you or your investors put in, plus any debt or seller financing that covers the
+          rest of the purchase price. It is different from growth capital, which funds a company you
+          already own. For an individual buyer it usually comes from search fund investors, family
+          offices and HNI investors, a seller who agrees to be paid over time, and, where lenders
+          allow it, a bank loan secured on assets or a personal guarantee.
+        </p>
+        <p>
           Most people trying to buy a business get the sequence backwards. They spend three
           months building a deck, approach forty investors, collect polite refusals, and conclude
           that capital for acquisitions doesn&apos;t exist.
@@ -517,6 +525,10 @@ export default function BlogHowToFindAcquisitionCapital() {
         <div className="blog-faq">
           <div className="phase-label" style={{ marginBottom: 20 }}>Frequently Asked Questions</div>
 
+          <div className="blog-faq-item">
+            <div className="blog-faq-q">What is acquisition capital?</div>
+            <p className="blog-faq-a">The money used to buy an existing business: buyer and investor equity, plus any bank debt or seller financing that covers the rest of the price. Growth capital, by contrast, funds a business you already own.</p>
+          </div>
           <div className="blog-faq-item">
             <div className="blog-faq-q">How much capital do you need to buy a business?</div>
             <p className="blog-faq-a">It depends entirely on deal size and structure, but outside markets with mature acquisition-lending infrastructure, assume you&apos;ll be funding most of the purchase price with equity rather than debt. Model conservatively and confirm lending appetite before committing to a structure.</p>

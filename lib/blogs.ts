@@ -282,11 +282,13 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
       'Where acquisition capital actually comes from, what investors underwrite before they read your plan, and the work you must finish before your first investor conversation.',
     author: 'Dev Shah',
     datePublished: '2026-09-12',
+    dateModified: '2026-12-17',
     category: 'Buyer Guides',
     readTime: '10 min',
     wordCount: 2400,
     keywords: [
       // Primary
+      'acquisition capital',
       'how to find acquisition capital',
       'how to fund a business acquisition',
       'raising capital to buy a business',
@@ -329,6 +331,10 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
       'how to pitch investors for business acquisition',
     ],
     faqs: [
+      {
+        q: 'What is acquisition capital?',
+        a: 'The money used to buy an existing business: buyer and investor equity, plus any bank debt or seller financing that covers the rest of the price. Growth capital, by contrast, funds a business you already own.',
+      },
       {
         q: 'How much capital do you need to buy a business?',
         a: "It depends entirely on deal size and structure, but outside markets with mature acquisition-lending infrastructure, assume you'll be funding most of the purchase price with equity rather than debt. Model conservatively and confirm lending appetite before committing to a structure.",
