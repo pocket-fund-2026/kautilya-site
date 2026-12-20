@@ -199,6 +199,29 @@ Forensic due diligence is a transaction-level audit of a target business's finan
 - [What Is Micro Private Equity? How Bootstrapped Buyouts Work](https://www.kautilya-pe.com/blog/what-is-micro-private-equity-how-bootstrapped-buyouts-work): Micro PE defined ($100K–$5M revenue), how bootstrapped buyouts are structured, with closed-deal numbers.
 - [How to Buy a Business With No Money Down](https://www.kautilya-pe.com/blog/how-to-buy-a-business-with-no-money-down): The cash a $1M to $5M business needs under the 2026 SBA rules, how a standby seller note works, and where the rest can come from.
 
+## Blog Articles (Markdown)
+
+Plain-Markdown versions of every blog post, same content as the HTML page:
+
+- https://www.kautilya-pe.com/blog/buying-family-owned-business-india.md
+- https://www.kautilya-pe.com/blog/what-is-a-search-fund.md
+- https://www.kautilya-pe.com/blog/analyst-diaries-direct-mail-deal-origination.md
+- https://www.kautilya-pe.com/blog/how-to-find-acquisition-capital.md
+- https://www.kautilya-pe.com/blog/what-is-sell-side-ma-advisory.md
+- https://www.kautilya-pe.com/blog/what-is-pocket-deals.md
+- https://www.kautilya-pe.com/blog/what-is-a-private-placement-memorandum.md
+- https://www.kautilya-pe.com/blog/buy-side-m-a-advisory-what-it-is-and-how-it-works.md
+- https://www.kautilya-pe.com/blog/analyst-diaries-kautilya-seo-from-zero.md
+- https://www.kautilya-pe.com/blog/ebitda-multiples-in-india-what-businesses-actually-sell-for.md
+- https://www.kautilya-pe.com/blog/timeline-of-a-search-fund-from-raise-to-acquisition.md
+- https://www.kautilya-pe.com/blog/how-to-buy-a-business-with-no-money-down.md
+- https://www.kautilya-pe.com/blog/search-fund-vs-self-funded-search-vs-independent-sponsor.md
+- https://www.kautilya-pe.com/blog/do-you-need-an-mba-for-a-search-fund-a-20-deal-buyer-vs-the-data.md
+- https://www.kautilya-pe.com/blog/should-you-start-a-search-fund.md
+- https://www.kautilya-pe.com/blog/is-a-500k-sde-business-too-small-to-buy.md
+- https://www.kautilya-pe.com/blog/search-fund-budget-2026.md
+- https://www.kautilya-pe.com/blog/what-is-micro-private-equity-how-bootstrapped-buyouts-work.md
+
 ## Newsletter Articles
 
 - [How to Value a Founder-Owned Pharma Business in India](https://www.kautilya-pe.com/newsletter/torrent-jb-chemicals-pharma-valuation): What the 24.8x EBITDA Torrent-JB Chemicals deal means for founder-owned pharma businesses and how to close the valuation gap before engaging a bank.

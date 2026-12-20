@@ -66,6 +66,10 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  // /blog/<slug>.md serves the same Markdown as `Accept: text/markdown` on /blog/<slug> (see app/md-render).
+  async rewrites() {
+    return [{ source: '/blog/:slug([a-z0-9-]+).md', destination: '/md-render/blog/:slug' }];
+  },
   async redirects() {
     return [
       { source: '/newsletter/how-to-buy-a-business-with-no-money-down', destination: '/blog/how-to-buy-a-business-with-no-money-down', permanent: true },
