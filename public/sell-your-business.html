@@ -148,6 +148,9 @@ option{color:#0B485D}
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+h1,h2{text-wrap:balance}
+/* bottom-align fields, so a label that wraps does not push its box below its neighbour */
+#enquire label+input,#enquire label+select{margin-top:auto}
 option[value=""]{color:#4B5A60}
 button:disabled{opacity:.6}
 @media (max-width:640px){h1{font-size:34px!important}h2{font-size:28px!important}header img{height:44px!important;width:auto}header a[href^="mailto"]{display:none}}
