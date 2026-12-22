@@ -201,7 +201,7 @@ export default function NewsletterCoforgeEncora() {
           <span className="meta-tag">Indian IT &amp; ER&amp;D</span>
           <span className="meta-tag">10 min read</span>
         </div>
-        <h1>Coforge Bought Encora for $2.35B With Zero Cash</h1>
+        <h1>How Coforge Bought Encora for $2.35B With Zero Cash, and Why the Sellers Said Yes</h1>
         <div className="subtitle">
           How an All-Stock Preferential Allotment Handed the Sellers 21.8% of the Buyer
         </div>

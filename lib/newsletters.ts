@@ -352,10 +352,10 @@ export const NEWSLETTER_META: Record<NewsletterSlug, NewsletterMeta> = {
     ],
   },
   'coforge-encora-acquisition-explained': {
-    title: 'Coforge-Encora Acquisition: $2.35B Deal, Sellers Paid in Shares',
+    title: '$2.35B, Zero Cash: The Coforge Encora Acquisition',
     subtitle: 'How an All-Stock Preferential Allotment Handed the Sellers 21.8% of the Buyer',
     description:
-      "Coforge acquired Silicon Valley's Encora at a $2.35B enterprise value, paying the sellers entirely in new Coforge shares rather than cash. Advent International and Warburg Pincus walked away with 21.8% of Coforge and two board seats instead of a $1.89B check. Here's how the preferential allotment worked, why the sellers wanted stock, and what it signals about Indian IT M&A.",
+      "The Coforge Encora acquisition cost $2.35B and zero cash. See why the sellers took 21.8% of Coforge in shares, and whether 3.9x revenue was too much.",
     author: 'Dev Shah',
     datePublished: '2026-08-21',
     dealDate: '2025-12-26',
