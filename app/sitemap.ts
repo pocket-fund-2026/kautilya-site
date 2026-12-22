@@ -37,6 +37,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: [`${WWW}/opengraph-image`, `${WWW}/icon.png`],
     },
     {
+      url: `${WWW}/sell-your-business`,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+      lastModified: '2026-12-22',
+      images: [`${WWW}/sell/og.jpg`],
+    },
+    {
       url: `${WWW}/approach`,
       changeFrequency: 'monthly',
       priority: 0.9,

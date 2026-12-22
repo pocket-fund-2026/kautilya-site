@@ -19,6 +19,7 @@ export default function PrivacyPage() {
         <p>We collect information you voluntarily provide through our website forms:</p>
         <ul>
           <li><strong>Engage form:</strong> Name, firm, email, phone number, and acquisition criteria.</li>
+          <li><strong>Seller valuation form:</strong> Name, mobile number, city, industry, revenue range, sale timeline, and the advertising tags in the page address.</li>
           <li><strong>Careers form:</strong> Name, email, phone number, role preference, work mode, and CV attachment.</li>
         </ul>
         <p>
