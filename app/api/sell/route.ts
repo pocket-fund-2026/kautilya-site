@@ -23,6 +23,17 @@ export async function POST(req: NextRequest) {
       .map(([k, label]) => `<tr><td style="padding:8px 16px;font-weight:bold;">${label}</td><td style="padding:8px 16px;">${esc(get(k) || 'N/A')}</td></tr>`)
       .join('');
 
+    // Copy the lead to the Google Sheet (scripts/seller-sheet.gs). The email is the record, so a sheet failure never fails the form.
+    if (process.env.SHEET_WEBHOOK_URL) {
+      await fetch(process.env.SHEET_WEBHOOK_URL, {
+        method: 'POST',
+        signal: AbortSignal.timeout(8_000),
+        body: JSON.stringify([...FIELDS.map(([k]) => get(k)), get('source')]),
+      })
+        .then(async (r) => { const t = await r.text(); if (t !== 'ok') throw new Error(`${r.status} ${t.slice(0, 200)}`); })
+        .catch((e) => console.error('Seller sheet append failed:', e));
+    }
+
     await sendMail({
       from: 'Kautilya',
       to: process.env.CONTACT_EMAIL || 'DealDesk@kautilya.pe',
