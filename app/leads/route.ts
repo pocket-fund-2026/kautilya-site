@@ -12,7 +12,7 @@ const hash = (s: string) => createHash('sha256').update(s).digest();
 
 function allowed(header: string | null) {
   const password = process.env.LEADS_PASSWORD ?? '';
-  if (password.length < 16 || !header?.startsWith('Basic ')) return false; // unset or weak password: locked
+  if (password.length < 12 || !header?.startsWith('Basic ')) return false; // unset or weak password: locked
   const decoded = Buffer.from(header.slice(6), 'base64').toString();
   return timingSafeEqual(hash(decoded.slice(decoded.indexOf(':') + 1)), hash(password));
 }
