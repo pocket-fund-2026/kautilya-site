@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { sendMail } from '@/lib/mail';
+import { saveLead, type Lead } from '@/lib/leads';
 
 // Lead form on /sell-your-business (public/sell-your-business.html), the Google Ads landing page.
 const FIELDS = [
@@ -23,7 +24,11 @@ export async function POST(req: NextRequest) {
       .map(([k, label]) => `<tr><td style="padding:8px 16px;font-weight:bold;">${label}</td><td style="padding:8px 16px;">${esc(get(k) || 'N/A')}</td></tr>`)
       .join('');
 
-    // Copy the lead to the Google Sheet (scripts/seller-sheet.gs). The email is the record, so a sheet failure never fails the form.
+    // Record the lead first, so it survives an email failure. See /leads.
+    const lead = Object.fromEntries([...FIELDS.map(([k]) => [k, get(k)]), ['source', get('source')], ['received', new Date().toISOString()]]) as Lead;
+    const saved = await saveLead(lead).then(() => true, (e) => { console.error('Seller lead save failed:', e); return false; });
+
+    // Copy the lead to the Google Sheet (scripts/seller-sheet.gs). A sheet failure never fails the form.
     if (process.env.SHEET_WEBHOOK_URL) {
       await fetch(process.env.SHEET_WEBHOOK_URL, {
         method: 'POST',
@@ -39,6 +44,9 @@ export async function POST(req: NextRequest) {
       to: process.env.CONTACT_EMAIL || 'DealDesk@kautilya.pe',
       subject: `Seller lead: ${get('name')} (${get('city')}, ${get('revenue')})`,
       html: `<h2>New seller valuation request</h2><table style="border-collapse:collapse;font-family:sans-serif;font-size:14px;">${rows}</table>`,
+    }).catch((e) => {
+      if (!saved) throw e; // lost unless one of the two worked
+      console.error('Seller lead email failed:', e);
     });
     return NextResponse.json({ success: true });
   } catch (err) {

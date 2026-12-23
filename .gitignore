@@ -27,3 +27,4 @@ next-env.d.ts
 *.sw?
 #comment to redeploy on public
 .vercel
+.env*
