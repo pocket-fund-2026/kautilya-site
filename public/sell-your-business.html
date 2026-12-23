@@ -157,7 +157,7 @@ button:disabled{opacity:.6}
 @media (max-width:640px){h1{font-size:34px!important}h2{font-size:28px!important}header img{height:44px!important;width:auto}header a[href^="mailto"]{display:none}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KGENMTGL7K"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-KGENMTGL7K');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-KGENMTGL7K');gtag('config','AW-18648718471');</script>
 </head>
 <body>
 <div style="font-family: Poppins, system-ui, sans-serif; background: #FFFFFF; color: #1F2A30; line-height: 1.6; font-size: 16px" data-canvas-width="1280" data-canvas-height="2900" data-document-role="page" data-label="Seller landing page (Google Ads)">
@@ -312,6 +312,7 @@ button:disabled{opacity:.6}
       .then(function (r) { if (!r.ok) throw new Error(r.status); })
       .then(function () {
         gtag('event', 'generate_lead', { form_name: 'seller_valuation' });
+        gtag('event', 'conversion', { send_to: 'AW-18648718471/IlB1COPV39IdEIe5s7xF' }); // Google Ads "Submit lead form"
         form.reset();
         button.hidden = true;
         status.textContent = 'Thank you. We have your details and will contact you privately. Nobody else is told.';
