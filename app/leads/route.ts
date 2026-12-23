@@ -70,7 +70,7 @@ article header{display:flex;justify-content:space-between;gap:8px;align-items:st
 .when{margin:2px 0 10px;color:#5b6b70;font-size:13px}.contact{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 12px}.contact a{color:#0B485D;font-weight:600}
 dl{margin:0 0 12px}dl div{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid #eee}dt{color:#5b6b70}dd{margin:0;text-align:right}
 label{display:block;font-size:12px;font-weight:600;color:#5b6b70;margin-top:10px}
-input,select,textarea{display:block;width:100%;margin-top:4px;padding:9px 10px;font:inherit;border:1px solid #c9c2b5;border-radius:8px;background:#fff;color:#14282f}
+input,select,textarea{display:block;width:100%;margin-top:4px;padding:9px 10px;font:400 15px system-ui,sans-serif;border:1px solid #c9c2b5;border-radius:8px;background:#fff;color:#14282f}
 summary{cursor:pointer;margin-top:12px;color:#0B485D;font-weight:600}
 button{margin-top:14px;width:100%;padding:11px;border:0;border-radius:999px;background:#0B485D;color:#fff;font:600 15px system-ui,sans-serif;cursor:pointer}`;
 
