@@ -165,6 +165,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="search" type="application/opensearchdescription+xml" title="Kautilya" href="/opensearch.xml" />
         <link rel="alternate" type="application/rss+xml" title="Kautilya Stories" href="/rss.xml" />
         <meta name="theme-color" content="#ffffff" />
+        <Script id="gtm" strategy="afterInteractive">
+          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K2JZ3TWL');`}
+        </Script>
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-KGENMTGL7K" strategy="lazyOnload" />
         <Script id="ga-init" strategy="lazyOnload">
           {`
