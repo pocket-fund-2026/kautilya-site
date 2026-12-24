@@ -2,7 +2,7 @@ import { get as getBlob, list, put } from '@vercel/blob';
 
 // Seller leads live in a private Vercel Blob store, one JSON file per lead (no overwrites, so none get lost).
 const PREFIX = 'seller-leads/';
-export const LEAD_KEYS = ['name', 'phone', 'state', 'city', 'industry', 'revenue', 'timing', 'source'] as const;
+export const LEAD_KEYS = ['name', 'phone', 'country', 'state', 'city', 'industry', 'revenue', 'timing', 'source'] as const;
 export const STATUSES = ['New', 'Hot', 'Warm', 'Cold', 'Junk'] as const;
 export type Lead = { received: string; status?: string; note?: string } & Record<(typeof LEAD_KEYS)[number], string>;
 
