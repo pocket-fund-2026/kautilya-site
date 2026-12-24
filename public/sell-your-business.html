@@ -206,9 +206,18 @@ button:disabled{opacity:.6}
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px">
 <div style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
-<label for="f-city" style="font-size: 11px; font-weight: 600; letter-spacing: 0.22em; color: #A7CED9">CITY *</label>
-<input id="f-city" name="city" required maxlength="100" type="text" placeholder="e.g. Rajkot" style="height: 44px; background: transparent; border: 0; border-bottom: 1px solid #346B7E; color: #FFFFFF; font-size: 16px; padding: 0; width: 100%">
+<label for="f-state" style="font-size: 11px; font-weight: 600; letter-spacing: 0.22em; color: #A7CED9">STATE *</label>
+<select id="f-state" name="state" required autocomplete="address-level1" style="height: 44px; background: transparent; border: 0; border-bottom: 1px solid #346B7E; color: #FFFFFF; font-size: 16px; padding: 0; width: 100%">
+<option value="">Choose a state</option>
+</select>
 </div>
+<div style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<label for="f-city" style="font-size: 11px; font-weight: 600; letter-spacing: 0.22em; color: #A7CED9">CITY *</label>
+<input id="f-city" name="city" required maxlength="100" type="text" list="city-list" autocomplete="address-level2" placeholder="Type your city" style="height: 44px; background: transparent; border: 0; border-bottom: 1px solid #346B7E; color: #FFFFFF; font-size: 16px; padding: 0; width: 100%">
+<datalist id="city-list"></datalist>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
 <div style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <label for="f-industry" style="font-size: 11px; font-weight: 600; letter-spacing: 0.22em; color: #A7CED9">INDUSTRY *</label>
 <input id="f-industry" name="industry" required maxlength="100" type="text" placeholder="e.g. Auto components" style="height: 44px; background: transparent; border: 0; border-bottom: 1px solid #346B7E; color: #FFFFFF; font-size: 16px; padding: 0; width: 100%">
@@ -302,6 +311,54 @@ button:disabled{opacity:.6}
   var form = document.getElementById('enquire'), status = document.getElementById('form-status'), button = form.querySelector('button');
   // Keep the ad tags from the first landing URL, so the lead email says which ad it came from.
   var source = location.search.slice(1);
+  // Cities are suggestions only: an owner in a smaller town can type its name.
+  var cities = {
+    'Andaman and Nicobar Islands': 'Port Blair',
+    'Andhra Pradesh': 'Visakhapatnam, Vijayawada, Guntur, Tirupati, Nellore, Kurnool, Rajahmundry, Kakinada, Anantapur, Kadapa, Eluru, Ongole, Chittoor',
+    'Arunachal Pradesh': 'Itanagar, Naharlagun, Pasighat',
+    'Assam': 'Guwahati, Dibrugarh, Silchar, Jorhat, Tinsukia, Nagaon, Tezpur',
+    'Bihar': 'Patna, Gaya, Muzaffarpur, Bhagalpur, Darbhanga, Purnia, Begusarai, Hajipur',
+    'Chandigarh': 'Chandigarh',
+    'Chhattisgarh': 'Raipur, Bhilai, Durg, Bilaspur, Korba, Raigarh, Rajnandgaon',
+    'Dadra and Nagar Haveli and Daman and Diu': 'Silvassa, Daman, Diu',
+    'Delhi': 'New Delhi, Delhi',
+    'Goa': 'Panaji, Margao, Vasco da Gama, Mapusa, Ponda',
+    'Gujarat': 'Ahmedabad, Surat, Vadodara, Rajkot, Bhavnagar, Jamnagar, Gandhinagar, Morbi, Vapi, Ankleshwar, Bharuch, Anand, Nadiad, Mehsana, Junagadh, Gandhidham, Navsari, Valsad, Surendranagar, Himatnagar',
+    'Haryana': 'Gurugram, Faridabad, Panipat, Sonipat, Karnal, Ambala, Hisar, Rohtak, Yamunanagar, Panchkula, Manesar, Bahadurgarh, Rewari, Kurukshetra',
+    'Himachal Pradesh': 'Shimla, Baddi, Solan, Mandi, Dharamshala, Una, Kullu, Nahan',
+    'Jammu and Kashmir': 'Srinagar, Jammu, Anantnag, Baramulla, Kathua, Udhampur',
+    'Jharkhand': 'Ranchi, Jamshedpur, Dhanbad, Bokaro, Deoghar, Hazaribagh, Giridih, Ramgarh',
+    'Karnataka': 'Bengaluru, Mysuru, Mangaluru, Hubballi, Dharwad, Belagavi, Kalaburagi, Davanagere, Ballari, Shivamogga, Tumakuru, Udupi, Hosapete, Hassan',
+    'Kerala': 'Kochi, Thiruvananthapuram, Kozhikode, Thrissur, Kollam, Kannur, Palakkad, Alappuzha, Kottayam, Malappuram',
+    'Ladakh': 'Leh, Kargil',
+    'Lakshadweep': 'Kavaratti',
+    'Madhya Pradesh': 'Indore, Bhopal, Jabalpur, Gwalior, Ujjain, Dewas, Pithampur, Ratlam, Sagar, Satna, Rewa, Katni',
+    'Maharashtra': 'Mumbai, Pune, Nagpur, Thane, Navi Mumbai, Nashik, Chhatrapati Sambhajinagar (Aurangabad), Kolhapur, Solapur, Sangli, Ichalkaranji, Pimpri-Chinchwad, Vasai-Virar, Bhiwandi, Kalyan-Dombivli, Palghar, Panvel, Ahilyanagar (Ahmednagar), Satara, Jalgaon, Amravati, Akola, Latur, Nanded, Jalna',
+    'Manipur': 'Imphal, Thoubal',
+    'Meghalaya': 'Shillong, Tura',
+    'Mizoram': 'Aizawl, Lunglei',
+    'Nagaland': 'Dimapur, Kohima',
+    'Odisha': 'Bhubaneswar, Cuttack, Rourkela, Sambalpur, Berhampur, Balasore, Jharsuguda, Angul, Puri',
+    'Puducherry': 'Puducherry, Karaikal',
+    'Punjab': 'Ludhiana, Amritsar, Jalandhar, Mohali, Patiala, Bathinda, Mandi Gobindgarh, Hoshiarpur, Batala, Phagwara, Moga',
+    'Rajasthan': 'Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Bhilwara, Alwar, Bhiwadi, Kishangarh, Sikar, Pali, Neemrana, Sri Ganganagar',
+    'Sikkim': 'Gangtok, Namchi',
+    'Tamil Nadu': 'Chennai, Coimbatore, Madurai, Tiruppur, Salem, Tiruchirappalli, Erode, Hosur, Vellore, Tirunelveli, Thoothukudi, Karur, Namakkal, Sivakasi, Dindigul, Kanchipuram, Thanjavur',
+    'Telangana': 'Hyderabad, Secunderabad, Warangal, Karimnagar, Nizamabad, Khammam, Sangareddy, Mahbubnagar',
+    'Tripura': 'Agartala, Udaipur',
+    'Uttar Pradesh': 'Noida, Greater Noida, Ghaziabad, Lucknow, Kanpur, Agra, Varanasi, Meerut, Prayagraj, Bareilly, Aligarh, Moradabad, Gorakhpur, Saharanpur, Firozabad, Jhansi, Mathura, Muzaffarnagar, Hapur, Bhadohi',
+    'Uttarakhand': 'Dehradun, Haridwar, Rudrapur, Kashipur, Roorkee, Haldwani, Rishikesh',
+    'West Bengal': 'Kolkata, Howrah, Durgapur, Asansol, Siliguri, Haldia, Kharagpur, Bardhaman, Malda, Kalyani',
+    'Outside India': '',
+  };
+  var state = document.getElementById('f-state'), city = document.getElementById('f-city'), cityList = document.getElementById('city-list'), suggested = [];
+  Object.keys(cities).forEach(function (s) { state.add(new Option(s)); });
+  function showCities() {
+    if (suggested.includes(city.value)) city.value = ''; // picked for the previous state
+    suggested = cities[state.value] ? cities[state.value].split(', ') : [];
+    cityList.replaceChildren.apply(cityList, suggested.map(function (c) { return new Option('', c); }));
+  }
+  state.addEventListener('change', showCities);
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var data = Object.fromEntries(new FormData(form));

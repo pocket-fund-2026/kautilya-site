@@ -4,7 +4,7 @@ import { saveLead, type Lead } from '@/lib/leads';
 
 // Lead form on /sell-your-business (public/sell-your-business.html), the Google Ads landing page.
 const FIELDS = [
-  ['name', 'Name'], ['phone', 'Mobile / WhatsApp'], ['city', 'City'],
+  ['name', 'Name'], ['phone', 'Mobile / WhatsApp'], ['state', 'State'], ['city', 'City'],
   ['industry', 'Industry'], ['revenue', 'Annual revenue'], ['timing', 'When might they sell'],
 ] as const;
 
@@ -33,7 +33,8 @@ export async function POST(req: NextRequest) {
       await fetch(process.env.SHEET_WEBHOOK_URL, {
         method: 'POST',
         signal: AbortSignal.timeout(8_000),
-        body: JSON.stringify([...FIELDS.map(([k]) => get(k)), get('source')]),
+        // State goes last, so the sheet's existing columns do not shift.
+        body: JSON.stringify([...FIELDS.filter(([k]) => k !== 'state').map(([k]) => get(k)), get('source'), get('state')]),
       })
         .then(async (r) => { const t = await r.text(); if (t !== 'ok') throw new Error(`${r.status} ${t.slice(0, 200)}`); })
         .catch((e) => console.error('Seller sheet append failed:', e));
@@ -42,7 +43,7 @@ export async function POST(req: NextRequest) {
     await sendMail({
       from: 'Kautilya',
       to: process.env.CONTACT_EMAIL || 'DealDesk@kautilya.pe',
-      subject: `Seller lead: ${get('name')} (${get('city')}, ${get('revenue')})`,
+      subject: `Seller lead: ${get('name')} (${get('city')}, ${get('state')}, ${get('revenue')})`,
       html: `<h2>New seller valuation request</h2><table style="border-collapse:collapse;font-family:sans-serif;font-size:14px;">${rows}</table>`,
     }).catch((e) => {
       if (!saved) throw e; // lost unless one of the two worked
