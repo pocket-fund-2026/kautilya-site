@@ -665,10 +665,10 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
     description: 'Do you need buy-side M&A advisory? A neutral guide to what advisors do, the 7-step process, how retainers and success fees work, and when to skip one.',
     author: 'Dev Shah',
     datePublished: '2026-10-12',
-    dateModified: '2026-12-02',
+    dateModified: '2026-12-25',
     category: 'M&A Advisory',
     readTime: '10 min',
-    wordCount: 2322,
+    wordCount: 2500,
     keywords: [
       'buy-side M&A advisory',
       'what is buy-side M&A advisory',

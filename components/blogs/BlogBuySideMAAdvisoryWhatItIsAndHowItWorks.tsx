@@ -262,7 +262,7 @@ export default function BlogBuySideMAAdvisoryWhatItIsAndHowItWorks() {
         </div>
         <h1>Do You Need Buy-Side M&amp;A Advisory? What It Does, the 7 Steps and the Fees</h1>
         <div className="subtitle">A Plain-Language Guide for Business Buyers</div>
-        <p className="blog-author-byline">By <a href="/team">Dev Shah</a>&nbsp;&nbsp;·&nbsp;&nbsp;12 October 2026&nbsp;&nbsp;·&nbsp;&nbsp;Updated 2 December 2026</p>
+        <p className="blog-author-byline">By <a href="/team">Dev Shah</a>&nbsp;&nbsp;·&nbsp;&nbsp;12 October 2026&nbsp;&nbsp;·&nbsp;&nbsp;Updated 25 December 2026</p>
         <div className="hero-line" />
       </div>
 
@@ -333,8 +333,12 @@ export default function BlogBuySideMAAdvisoryWhatItIsAndHowItWorks() {
 </tbody>
 </table>
 </div>
-<h2>How Much Does a Buy-Side Advisor Cost?</h2>
-<p>Buy-side advisors are usually paid a monthly retainer plus a success fee at closing, and published percentages vary widely. Most engagements combine three things. A <strong>monthly retainer</strong> covers the advisor&apos;s time while they search. A <strong>success fee</strong> is paid when a deal closes, calculated as a percentage of the transaction value. A <strong>minimum fee</strong> sets a floor, so that a small deal does not pay less than the work costs.</p>
+<h3>Why hire a buy-side advisor instead of negotiating directly?</h3>
+<p>Hire one when you need access to owners you cannot reach, a second view on what the business is worth, or someone to keep talks moving when they get difficult. An advisor can also approach owners without naming you until interest is real. If you already know the owner and the deal is small and simple, negotiating directly with a lawyer and a chartered accountant beside you is often better value.</p>
+<h3>When should a buyer bring in an advisor?</h3>
+<p>If you need targets found, bring one in before outreach starts. If you already have a target, do it before you sign the letter of intent, because that is where price and structure are negotiated.</p>
+<h2>How Are Buy-Side Advisory Fees Structured, and What Do They Cost?</h2>
+<p>The buyer usually pays a buy-side advisor through a monthly retainer plus a success fee at closing, and published percentages vary widely. Most engagements combine three things. A <strong>monthly retainer</strong> covers the advisor&apos;s time while they search. A <strong>success fee</strong> is paid when a deal closes, calculated as a percentage of the transaction value. A <strong>minimum fee</strong> sets a floor, so that a small deal does not pay less than the work costs.</p>
 <p>Published figures vary a great deal, and nearly all come from US firms. One source puts retainers at $10,000 to $50,000 a month, another at $25,000 to $75,000. Headline success fees are often quoted at 0.5 to 2 percent of deal value, but the same sources show higher percentages on smaller deals: roughly 2 to 3 percent on deals of $10 million to $50 million, and an Indian advisory guide quotes 3 to 6 percent for $10 million to $25 million. Success fees usually make up 70 to 90 percent of an advisor&apos;s total pay on a buy-side mandate, and retainers are normally credited against them. Lower middle-market advisors also set minimum fees of roughly $35,000 to $50,000, which in practice rules out very small deals.</p>
 <p>I could not find a reliable published benchmark for Indian mid-market buy-side fees, so treat all of the above as indicative, and ask any advisor you speak to for their full fee schedule in writing.</p>
 <p>To see how it works, here is a simple illustration using round numbers. This is arithmetic, not a market quote. Suppose a buyer pays ₹100 crore for a company, the success fee is 1.5 percent, and the buyer paid a retainer of ₹5 lakh a month for six months.</p>
@@ -372,7 +376,8 @@ export default function BlogBuySideMAAdvisoryWhatItIsAndHowItWorks() {
 <div className="pull-quote">
 <p><em>This article explains how buy-side M&amp;A advisory generally works. It is not advice on any specific engagement letter, fee agreement, or deal. Have a lawyer and, ideally, an independent financial adviser review any actual agreement before signing it. Terms vary by advisor and by deal.</em></p>
 </div>
-<h2>Where to Start</h2>
+<h2>How Do You Get Started With a Buy-Side Advisor?</h2>
+<p>Start with a short written brief: the sector, size, location and profit level you want, what you will not take on, and your budget. Share it with the firms you are considering and ask each one for its full fee schedule in writing.</p>
 <p>Before speaking with any advisor, answer three questions. What exactly do you want to buy, in terms specific enough to search for? How much can you actually spend, including fees and the working capital the business will need after closing? And can you realistically do the sourcing yourself in the time you have?</p>
 
 <p>If you decide to hire help, compare firms on evidence rather than rankings. Our <Link href="/approach#buy-side-advisory-india">guide to buy-side advisory firms in India</Link> lists the shortlist questions to ask any firm, and you can <Link href="/engage">hire a buy-side advisor</Link> by submitting your acquisition criteria.</p>

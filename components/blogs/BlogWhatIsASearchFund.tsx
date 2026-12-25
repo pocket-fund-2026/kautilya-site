@@ -426,6 +426,14 @@ export default function BlogWhatIsASearchFund() {
           and are not covered here.
         </p>
         <p>
+          An independent sponsor is a different model: the sponsor raises money one deal at a time
+          and usually does not run the company afterwards. We compare{' '}
+          <Link href="/blog/search-fund-vs-self-funded-search-vs-independent-sponsor">
+            independent sponsors and search funds side by side
+          </Link>
+          , covering who pays, who owns what and who becomes CEO.
+        </p>
+        <p>
           If you want to see who is actually running these structures, WhoBoughtWho keeps a free{' '}
           <a href="https://whoboughtwho.com/category/search-fund" target="_blank" rel="noopener noreferrer">
             directory of search funds and their investors
