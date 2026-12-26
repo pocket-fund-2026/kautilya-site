@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Terms and Conditions',
-  description: 'Terms and conditions governing the use of Kautilya\'s website and advisory services.',
+  description: 'The terms and conditions that govern your use of the kautilya-pe.com website, its content and the buy-side M&A advisory services of Kautilya.',
   alternates: { canonical: 'https://www.kautilya-pe.com/terms' },
 };
 

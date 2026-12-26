@@ -1,3 +1,4 @@
+import { SEO_OVERRIDES } from '@/lib/seoOverrides';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { STORY_SLUGS, STORY_META, STORY_FAQ, STORY_HOWTO, type StorySlug } from '@/lib/stories';
@@ -17,9 +18,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const meta = STORY_META[slug as StorySlug];
   if (!meta) return {};
+  const seo = SEO_OVERRIDES[`stories/${slug}`];
   return {
-    title: meta.title,
-    description: meta.description,
+    title: seo?.title ? { absolute: seo.title } : meta.title,
+    description: seo?.description ?? meta.description,
     authors: [{ name: meta.author, url: `${BASE_URL}/team` }],
     creator: meta.author,
     keywords: [

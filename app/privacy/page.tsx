@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'How Kautilya collects, uses, and protects your personal information.',
+  description: 'How Kautilya collects, uses, shares and protects your personal information when you use kautilya-pe.com or contact our buy-side advisory team.',
   alternates: { canonical: 'https://www.kautilya-pe.com/privacy' },
 };
 

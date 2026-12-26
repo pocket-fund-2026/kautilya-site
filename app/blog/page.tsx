@@ -6,7 +6,7 @@ const BASE = 'https://www.kautilya-pe.com';
 export const metadata: Metadata = {
   title: { absolute: 'The Kautilya Blog | Buyer Guides & M&A Advisory Notes' },
   description:
-    'Buyer guides and acquisition frameworks from the Kautilya advisory team. Covering the search fund model, family-owned business acquisitions, and SME acquisitions in India.',
+    "Buyer guides and acquisition frameworks from the Kautilya advisory team: search funds, family-owned businesses and SME acquisitions in India.",
   category: 'Finance & M&A Advisory',
   keywords: [
     // Brand

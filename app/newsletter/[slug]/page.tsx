@@ -1,3 +1,4 @@
+import { SEO_OVERRIDES } from '@/lib/seoOverrides';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { NEWSLETTER_SLUGS, NEWSLETTER_META, type NewsletterSlug } from '@/lib/newsletters';
@@ -63,12 +64,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!meta) return {};
 
   const fullTitle = meta.subtitle ? `${meta.title}: ${meta.subtitle}` : meta.title;
-  const pageTitle = `${meta.title} | Kautilya`;
+  const seo = SEO_OVERRIDES[`newsletter/${slug}`];
+  const pageTitle = seo?.title ?? `${meta.title} | Kautilya`;
   const kw = meta.keywords ?? [];
 
   return {
     title: { absolute: pageTitle },
-    description: meta.description,
+    description: seo?.description ?? meta.description,
     category: 'Finance & M&A Advisory',
     authors: [{ name: meta.author, url: `${BASE}/team` }],
     creator: meta.author,

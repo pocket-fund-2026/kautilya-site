@@ -1,3 +1,4 @@
+import { SEO_OVERRIDES } from '@/lib/seoOverrides';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { BLOG_SLUGS, BLOG_META, type BlogSlug } from '@/lib/blogs';
@@ -60,12 +61,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? `${meta.title}: ${meta.subtitle}`
     : meta.title;
 
-  const pageTitle = meta.seoTitle ?? `${meta.title} | Kautilya`;
+  const seo = SEO_OVERRIDES[`blog/${slug}`];
+  const pageTitle = seo?.title ?? meta.seoTitle ?? `${meta.title} | Kautilya`;
   const kw = meta.keywords ?? [];
 
   return {
     title: { absolute: pageTitle },
-    description: meta.description,
+    description: seo?.description ?? meta.description,
     category: 'Finance & M&A Advisory',
     authors: [{ name: meta.author, url: `${BASE}/team` }],
     creator: meta.author,

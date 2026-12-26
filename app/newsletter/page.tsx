@@ -7,7 +7,7 @@ const BASE = 'https://www.kautilya-pe.com';
 export const metadata: Metadata = {
   title: { absolute: 'The Kautilya India Deal Sheet | Deal-Structure Teardowns' },
   description:
-    'Deal-structure teardowns from Kautilya\'s advisory desk — buyer, target, structure, and a scorecard for every Indian M&A deal worth studying. Read the archive or subscribe to The India Deal Sheet.',
+    "Deal-structure teardowns from Kautilya's advisory desk: buyer, target, structure and a scorecard for Indian M&A deals. Read or subscribe.",
   category: 'Finance & M&A Advisory',
   keywords: [
     'Kautilya newsletter', 'Kautilya deal teardown', 'India deal sheet newsletter',
