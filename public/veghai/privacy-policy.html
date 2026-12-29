@@ -30,15 +30,15 @@
 <nav><a href="support.html">Support</a></nav>
 
 <h1>VegHai privacy policy</h1>
-<p class="meta">Last updated 17 November 2026. This page describes VegHai version 1.0 for iPhone and Android.</p>
+<p class="meta">Last updated 29 December 2026. This page describes VegHai for iPhone and Android. The usage counting described below is in Android version 1.0.21 and later.</p>
 
 <div class="box">
 <h2 style="border:0;margin-top:.8rem">The short version</h2>
 <ul>
   <li>Your food rules, the people at your table, your trips and flights, and your saved answers stay on your phone. We never receive them.</li>
   <li>VegHai reads labels on your phone. Photos and label text are not sent to us or to any server we run.</li>
-  <li>There is no account in the app, and no advertising or analytics of our own. On Android, Google&rsquo;s ML Kit library sends Google some diagnostics (see &ldquo;What leaves your phone&rdquo; below).</li>
-  <li>Three things use the internet: a one-time download of the reading model from Hugging Face, barcode lookups in Open Food Facts when a barcode is in view of the camera while you scan, or in a photo you take, and, on Android only, diagnostics that Google's text-recognition library sends to Google.</li>
+  <li>There is no account in the app and no advertising. We count how many people use the app and which screens they open. That count includes a device identifier, which is not used to track you across other apps (see &ldquo;Usage counts&rdquo; below). On Android, Google&rsquo;s ML Kit library sends Google some diagnostics (see &ldquo;What leaves your phone&rdquo; below).</li>
+  <li>Four things use the internet: a one-time download of the reading model from Hugging Face, barcode lookups in Open Food Facts when a barcode is in view of the camera while you scan, or in a photo you take, and, on Android only, diagnostics that Google's text-recognition library sends to Google, and the usage counts described below.</li>
   <li>If you choose to email us about a wrong answer, we receive that email. Nothing is sent unless you press send.</li>
 </ul>
 </div>
@@ -106,7 +106,9 @@
 <p>Everything the app stores stays on your phone until you remove it or delete the app. Deleting the app deletes what it stored. If you back up your phone with iCloud or with Android backup, the backup may include the app&rsquo;s data. That is a copy in your own account under your own phone settings, not something we can see. If your phone downloaded the reading model, deleting the app removes it too.</p>
 
 <h2>Children</h2>
-<p>VegHai is not made for children. We do not collect personal data from anyone, children included. On Android, the Google ML Kit diagnostics described above are sent for every install, whoever is using the phone.</p>
+<h3>Usage counts</h3>
+<p>VegHai uses Google Analytics for Firebase to count how many people use it and which screens they open. Google receives: the names of screens opened, that a search or the card was used (never what you typed), when the app is first opened and how long it is in use, an identifier for this installation of the app, basic device and app information, and an approximate location worked out from your IP address. It never receives your food rules, names, photos, label text, barcodes or flights. We use no advertising identifier and do not track you across other apps. To ask us to delete this data, email us.</p>
+<p>VegHai is not made for children. We do not ask anyone for their name or contact details. On Android, the Google ML Kit diagnostics described above are sent for every install, whoever is using the phone, as are the usage counts.</p>
 
 <h2>A note on the answers</h2>
 <p>VegHai is not for allergies and makes no medical claims. A label cannot show everything, and the app says so. The <a href="support.html">support page</a> explains what the answers mean.</p>
