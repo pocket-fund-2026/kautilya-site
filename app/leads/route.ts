@@ -5,7 +5,7 @@ import { endSession, html, loggedIn, loginPage, ownForm, SECURITY } from '@/lib/
 // Password-protected view, editing and Excel download of the /sell-your-business leads.
 export const dynamic = 'force-dynamic';
 
-const HEADINGS = ['Received (IST)', 'Name', 'Mobile / WhatsApp', 'Country', 'State', 'City', 'Industry', 'Annual revenue', 'When might they sell', 'Ad / campaign tags', 'Status', 'Notes'];
+const HEADINGS = ['Received (IST)', 'Name', 'Mobile / WhatsApp', 'Country', 'State', 'City', 'Industry', 'Annual revenue', 'When might they sell', 'Ad / campaign tags', 'Referring site', 'First page', 'Location (from IP)', 'Status', 'Notes'];
 const row = (l: Lead) => [
   new Date(l.received).toLocaleString('sv-SE', { timeZone: 'Asia/Kolkata' }).slice(0, 16),
   ...LEAD_KEYS.map((k) => l[k] ?? ''),
@@ -15,6 +15,17 @@ const row = (l: Lead) => [
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
 const LABELS = { name: 'Name', phone: 'Mobile / WhatsApp', country: 'Country', state: 'State', city: 'City', industry: 'Industry', revenue: 'Annual revenue', timing: 'When might they sell' } as const;
+
+function cameFrom(l: Lead) {
+  const tags = new URLSearchParams(l.source);
+  if (['gclid', 'gbraid', 'wbraid', 'gad_source'].some((k) => tags.has(k))) return 'Google ad';
+  if (tags.has('utm_source')) return [tags.get('utm_source'), tags.get('utm_medium')].filter(Boolean).join(' / ');
+  if (tags.has('fbclid')) return 'Facebook / Instagram';
+  if (tags.has('li_fat_id')) return 'LinkedIn ad';
+  if (!l.referrer) return l.source || 'Direct or unknown';
+  const host = URL.canParse(l.referrer) ? new URL(l.referrer).hostname.replace(/^www\./, '') : l.referrer;
+  return /^google\./.test(host) ? 'Google search' : host;
+}
 
 // Optional here: older leads have neither, and some countries have no states.
 const OPTIONAL = ['country', 'state'];
@@ -26,7 +37,10 @@ function card(l: Lead & { id: string }) {
   const fields = Object.entries(LABELS)
     .map(([k, label]) => `<label>${label}<input name="${k}" value="${esc(l[k as keyof typeof LABELS] ?? '')}" maxlength="300"${OPTIONAL.includes(k) ? '' : ' required'}></label>`)
     .join('');
-  const facts = [['Location', [l.city, l.state, l.country].filter(Boolean).join(', ')], ['Industry', l.industry], ['Revenue', l.revenue], ['Timing', l.timing], ['Came from', /(^|&)(gclid|gbraid|wbraid|gad_)/.test(l.source) ? 'Google ad' : l.source || 'Direct']];
+  const facts = [['Location', [l.city, l.state, l.country].filter(Boolean).join(', ')], ['Industry', l.industry], ['Revenue', l.revenue], ['Timing', l.timing], ['Came from', cameFrom(l)], ...[
+    ['Campaign', new URLSearchParams(l.source).get('utm_campaign')], ['Search keyword', new URLSearchParams(l.source).get('utm_term')],
+    ['First page', l.landing], ['Location (from IP)', l.ipLocation],
+  ].filter((f): f is [string, string] => !!f[1])];
   return `<article class="${esc(status)}">
 <header><h2>${esc(l.name)}</h2><span class="badge">${esc(status)}</span></header>
 <p class="when">${esc(received)} IST</p>
@@ -72,7 +86,7 @@ export async function GET(req: Request) {
       HEADINGS.map((value) => ({ value, type: String, fontWeight: 'bold' as const })),
       ...leads.map(row).map((r) => r.map((value) => ({ value, type: String }))),
     ];
-    const file = await writeExcelFile(data, { columns: [18, 24, 20, 18, 22, 18, 22, 18, 20, 60, 12, 50].map((width) => ({ width })) }).toBuffer();
+    const file = await writeExcelFile(data, { columns: [18, 24, 20, 18, 22, 18, 22, 18, 20, 60, 40, 30, 30, 12, 50].map((width) => ({ width })) }).toBuffer();
     return new Response(new Uint8Array(file), {
       headers: {
         ...SECURITY,

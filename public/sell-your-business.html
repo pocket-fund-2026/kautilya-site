@@ -514,11 +514,10 @@ button:disabled{opacity:.6}
 </footer>
 
 </div>
+<script src="/attribution.js"></script>
 <script>
 (function () {
   var form = document.getElementById('enquire'), status = document.getElementById('form-status'), button = form.querySelector('button');
-  // Keep the ad tags from the first landing URL, so the lead email says which ad it came from.
-  var source = location.search.slice(1);
   // Cities are suggestions only: an owner in a smaller town can type its name.
   var cities = {
     'Andaman and Nicobar Islands': 'Port Blair',
@@ -580,7 +579,10 @@ button:disabled{opacity:.6}
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var data = Object.fromEntries(new FormData(form));
-    data.source = source;
+    var first = window.ktFirstVisit || { source: location.search.slice(1) };
+    data.source = first.source;
+    data.referrer = first.referrer;
+    data.landing = first.landing;
     button.disabled = true;
     status.textContent = 'Sending…';
     fetch('/api/sell', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
