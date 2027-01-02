@@ -17,6 +17,7 @@ export const BLOG_SLUGS = [
   'is-a-500k-sde-business-too-small-to-buy',
   'search-fund-budget-2026',
   'what-is-micro-private-equity-how-bootstrapped-buyouts-work',
+  'how-to-find-a-business-to-buy-when-it-isnt-for-sale',
 ] as const;
 
 export type BlogSlug = (typeof BLOG_SLUGS)[number];
@@ -1265,5 +1266,47 @@ export const BLOG_META: Record<BlogSlug, BlogMeta> = {
       },
     ],
     about: ['Micro private equity', 'Bootstrapped buyout', 'Business acquisition'],
+  },
+  'how-to-find-a-business-to-buy-when-it-isnt-for-sale': {
+    title: 'How to Find a Business to Buy When It Isn’t for Sale',
+    subtitle: 'What we do to get a buyer from a vague idea to a real conversation with an owner',
+    description: 'Want a business that isn’t for sale? Pick one narrow niche, build your own list of 1,000 to 2,000 companies in it, and write to the owners yourself.',
+    author: 'Kautilya',
+    datePublished: '2027-01-02',
+    category: 'Deal Sourcing',
+    readTime: '7 min',
+    wordCount: 1985,
+    keywords: [
+      'how to find a business to buy',
+      'business not for sale',
+      'how to find off-market businesses',
+      'off-market deal sourcing',
+      'how to contact business owners',
+      'cold email business owners',
+      'how to pick an acquisition niche',
+      'how to build an acquisition target list',
+    ],
+    faqs: [
+      {
+        q: 'Is it legal to cold email a business owner in the US?',
+        a: 'Generally, yes. There are rules, though. If your email counts as commercial under the CAN-SPAM Act, your subject line can’t mislead and your sender details can’t be false. Include a postal address and make it clear that it’s an ad. Give people a way to opt out, and act on it within 10 business days. Other countries have their own rules, so check before you email owners there.',
+      },
+      {
+        q: 'Should I send letters or emails first?',
+        a: 'Try both. You can’t tell up front which one an owner will answer, and it may differ from one industry to the next.',
+      },
+      {
+        q: 'What if my niche has fewer than 500 companies?',
+        a: 'Add a nearby region, or a second niche that sits close to the first. A small list can still work. You just have to research every company on it properly, since you can’t afford to waste one.',
+      },
+      {
+        q: 'Can I hand the outreach to someone else?',
+        a: 'A lot of it, yes. An intern or an analyst can take the list, the letters, the follow-ups and the research. But once an owner replies, the calls are yours. So are the visits and every decision on price.',
+      },
+      {
+        q: 'Should I use a broker or listing sites as well?',
+        a: 'If you have time, yes. They’ll show you what’s for sale today and what sellers are asking. What you won’t find there are the owners who haven’t thought about selling yet, and they’re who this guide is about.',
+      },
+    ],
   },
 };

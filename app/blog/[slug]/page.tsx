@@ -20,6 +20,7 @@ import BlogShouldYouStartASearchFund from '@/components/blogs/BlogShouldYouStart
 import BlogIsA500kSdeBusinessTooSmallToBuy from '@/components/blogs/BlogIsA500kSdeBusinessTooSmallToBuy';
 import BlogSearchFundBudget2026 from '@/components/blogs/BlogSearchFundBudget2026';
 import BlogWhatIsMicroPrivateEquity from '@/components/blogs/BlogWhatIsMicroPrivateEquity';
+import BlogHowToFindABusinessToBuyWhenItIsntForSale from '@/components/blogs/BlogHowToFindABusinessToBuyWhenItIsntForSale';
 
 const BASE = 'https://www.kautilya-pe.com';
 
@@ -42,6 +43,7 @@ const BLOG_COMPONENTS: Record<BlogSlug, React.ComponentType> = {
   'is-a-500k-sde-business-too-small-to-buy': BlogIsA500kSdeBusinessTooSmallToBuy,
   'search-fund-budget-2026': BlogSearchFundBudget2026,
   'what-is-micro-private-equity-how-bootstrapped-buyouts-work': BlogWhatIsMicroPrivateEquity,
+  'how-to-find-a-business-to-buy-when-it-isnt-for-sale': BlogHowToFindABusinessToBuyWhenItIsntForSale,
 };
 
 type Props = {
